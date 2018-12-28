@@ -1,1 +1,1 @@
-What is this?
+## This is a courtesy sidebar, but it's purpose hasn't justified itself to me yet.

@@ -1,7 +1,20 @@
-Welcome to the **spring2019-gamedev-morning** wiki!
+# INTERMEDIATE GAME DEVELOPMENT
+## TT- 10AM CLASS
 
-## **THIS WILL NOT HAPPEN TO YOU* ----V**
+### Class Resources
+[Course Outline (Google Doc)](https://docs.google.com/document/d/1_DTHn4qIaiv8O_fselQ-exDhbKiIYXqADlDgxbNxiDI/edit?usp=sharing) <br>
+Programming?
+<br>
+["The Door Problem" by Liz England](http://www.lizengland.com/blog/2014/04/the-door-problem/)<br>
+Unity 50 Best Practices (annotated)<br>
+### Software Resources
+Unity<br>
+Blender 2.8<br>
+Visual Studio Code<br>
+[Instant Meshes (Retopology)](https://github.com/wjakob/instant-meshes)<br>
+Substance Painter (Student trial version)<br>
+Gimp<br>
+Krita<br>
+Audacity<br>
 
-![](https://forum.unity.com/attachments/149080/)
 
-*No guarantees, but we're in this together.  I'll do my best to pull you out of it if need be.

@@ -2,7 +2,7 @@
 ## TT- 10AM CLASS
 
 ### Class Resources
-[Course Outline (Google Doc)](https://docs.google.com/document/d/1_DTHn4qIaiv8O_fselQ-exDhbKiIYXqADlDgxbNxiDI/edit?usp=sharing) <br>
+[Course Outline (Google Doc)](https://docs.google.com/document/d/1vPsIbCeiEIubtzXsKm5C3mQTIbbgBx2n-fEz9baQ_KU/edit?usp=sharing) <br>
 Programming?
 <br>
 ["The Door Problem" by Liz England](http://www.lizengland.com/blog/2014/04/the-door-problem/)<br>

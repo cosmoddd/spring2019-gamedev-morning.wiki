@@ -8,8 +8,8 @@
 [Unity 50 Best Practices (annotated)](https://docs.google.com/document/d/1knxU1ZkpMxn030CFPBQmJ7w2IOpy4jAn5X4ssTqret0/edit?usp=sharing)
  Great for the long-term if you keep using Unity.<br>
 ### Software Resources
-[Unity 2018.3](https://unity3d.com/get-unity/download)<br>
-Blender 2.8<br>
+[Unity 2018.3 Personal](https://unity3d.com/get-unity/download)  Install usning UNITY HUB.<br>
+[Blender 2.8 beta](https://builder.blender.org/download/)  Get The Blender 2.8 beta and NOT 2.79.  <br>
 Visual Studio Code<br>
 [Instant Meshes (Retopology)](https://github.com/wjakob/instant-meshes)<br>
 Substance Painter (Student trial version)<br>

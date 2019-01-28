@@ -5,9 +5,10 @@
 [Course Outline (Google Doc)](https://docs.google.com/document/d/1vPsIbCeiEIubtzXsKm5C3mQTIbbgBx2n-fEz9baQ_KU/edit?usp=sharing) <br>
 <br>
 ["The Door Problem" by Liz England](http://www.lizengland.com/blog/2014/04/the-door-problem/)<br>
-Unity 50 Best Practices (annotated)<br>
+[Unity 50 Best Practices (annotated)](https://docs.google.com/document/d/1knxU1ZkpMxn030CFPBQmJ7w2IOpy4jAn5X4ssTqret0/edit?usp=sharing)
+ Great for the long-term if you keep using Unity.<br>
 ### Software Resources
-Unity<br>
+[Unity 2018.3](https://unity3d.com/get-unity/download)<br>
 Blender 2.8<br>
 Visual Studio Code<br>
 [Instant Meshes (Retopology)](https://github.com/wjakob/instant-meshes)<br>

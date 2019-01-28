@@ -8,7 +8,7 @@
 ### Software Resources
 [Unity 2018.3 Personal](https://unity3d.com/get-unity/download)  Install using UNITY HUB.<br>
 [Blender 2.8 beta](https://builder.blender.org/download/)  Get The Blender 2.8 beta and NOT 2.79.  <br>
-[Visual Studio Code](https://code.visualstudio.com/) Lightweight, flexible code editing that hooks into Unity's API seamlessly (in most cases).<br>
+[Visual Studio Code](https://code.visualstudio.com/) Lightweight, flexible code editing that hooks into Unity's API (in most cases).<br>
 [Gimp](https://www.gimp.org/)  Free Photo & Image Manipulation<br>
 [Krita](https://krita.org/en/)  Free Painting Tool<br>
 [Audacity](https://www.audacityteam.org/)  Free Audio Editing Tool<br>

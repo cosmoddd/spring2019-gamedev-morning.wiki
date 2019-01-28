@@ -1,1 +1,1 @@
-### What?
+### Sidebar without a purpose (for now).

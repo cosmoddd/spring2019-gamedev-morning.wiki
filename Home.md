@@ -1,6 +1,16 @@
 ![](https://i.imgur.com/aKIilZd.jpg)#
 ## Tuesday - Thursday - 10AM-12:45PM Room 825
+Class Slack: https://fall2018intermediate2.slack.com
+
+ - we will use this to communicate instead of e-mail
+- click the "signup" link at the bottom of the page, use your @nyu.edu email address
+- use your preferred first name / last name
+- highly recommended to get the Windows / OSX desktop app: https://slack.com/downloads/
 ***
+ ### HOW TO MAKE YOUR DEVLOG PAGE
+- click the green "New Page" button in the upper-right
+- title your new wiki page with your name, e.g. "Devlog: Robert"
+- you are expected to update and maintain this devlog every week thro
 ### Class Resources
 [Course Outline (Google Doc)](https://docs.google.com/document/d/1vPsIbCeiEIubtzXsKm5C3mQTIbbgBx2n-fEz9baQ_KU/edit?usp=sharing) <br>
 ["The Door Problem" by Liz England](http://www.lizengland.com/blog/2014/04/the-door-problem/)<br>

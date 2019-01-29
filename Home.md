@@ -1,4 +1,4 @@
-![](https://i.imgur.com/aKIilZd.jpg)#
+![](https://i.imgur.com/aKIilZd.jpg)
 ## Tuesday - Thursday - 10AM-12:45PM Room 825
 Class Slack: https://fall2018intermediate2.slack.com
 

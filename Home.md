@@ -7,6 +7,8 @@ Class Slack: https://fall2018intermediate2.slack.com
 - use your preferred first name / last name
 - highly recommended to get the Windows / OSX desktop app: https://slack.com/downloads/
 ***
+**[How To Upload Your Game To Itch.io via WebGL](https://docs.google.com/presentation/d/1QftsyvJcZOqQ2Gj3yvnNYLYK0187NpRHPtRa43u12Pw/edit?usp=sharing)**
+***
  ### HOW TO MAKE YOUR DEVLOG PAGE
 - click the green "New Page" button in the upper-right
 - title your new wiki page with your name, e.g. "Devlog: Robert"
@@ -14,6 +16,7 @@ Class Slack: https://fall2018intermediate2.slack.com
 ### Class Resources
 [Course Outline (Google Doc)](https://docs.google.com/document/d/1vPsIbCeiEIubtzXsKm5C3mQTIbbgBx2n-fEz9baQ_KU/edit?usp=sharing) <br>
 ["The Door Problem" by Liz England](http://www.lizengland.com/blog/2014/04/the-door-problem/)<br>
+
 
 ### Software Resources
 [Unity 2018.3 Personal](https://unity3d.com/get-unity/download)  Install using UNITY HUB.  **Include WEBGL functionality in your installation.**<br>

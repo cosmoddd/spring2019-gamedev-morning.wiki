@@ -1,7 +1,7 @@
 ***
 # WEEK 1 HOMEWORK, due Monday February 4th, 11:59pm
 ### PREP: download and install [Blender3D 2.8](https://builder.blender.org/download/) and [Visual Studio Code](https://code.visualstudio.com/) before Tuesday... 
-### HANDOUT: complete "intro to code: variables" (pending delivery from RY)
+### [HANDOUT: complete "intro to code: variables"](https://drive.google.com/open?id=11TCX_GAqiGSna1Ofx4G8PjbLQ6QUDkbx) 
 - we will go over this next week in-class, but it is NOT for a grade... it is to review code + gauge your comfort level with code
 - you can do this with a classmate, but make sure you understand each other's answers, don't just copy responses
 ### DEVLOG 01: read ["the door problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/) and write 100+ words on your devlog page and answer these questions:

@@ -1,1 +1,1 @@
-### Sidebar without a purpose (for now).
+### [HOMEWORK (UPDATED WEEKLY)](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/HOMEWORK)

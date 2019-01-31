@@ -1,1 +1,4 @@
-hi
+DEVLOG 01:
+Creative director sounds best for me. This position is at the top of the hierarchy and has the most significant overall influence on the actual design of the game in my opinion. Besides, they do not have to the tedious work like coding, 3d modeling by themselves although they are probably experts in those fields.
+
+Community manager sounds worst for me. Because they have to deal with their audiences/customers directly, and often receive a lot of complaints and criticisms. Usually time it's not their fault for the poorly designed game or mistakes made by game developers, by they are people customers blaming.  

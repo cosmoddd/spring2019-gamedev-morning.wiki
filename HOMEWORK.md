@@ -17,7 +17,9 @@
 - to reiterate **static camera ONLY! no player controllers or input allowed!**
 - build out to WebGL, upload to itch.io
 - examples: https://je1067.itch.io/apartment-exercise / https://beckett-m.itch.io/nyc-location
+- **[BONUS:  How to Set Up Post-Processing Stack (AKA COOL CAMERA FX)](https://www.youtube.com/watch?v=QgSteDwgqfA)**
  ***
+
 **Post Your ASSIGNMENT WEBGL PAGE BELOW**
 <br>
 [Greg's Lemon Tree](https://gheffernan.itch.io/thee-tree-with-lemon-still-life)

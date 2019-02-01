@@ -7,6 +7,7 @@ Creative Director, Designer, Writer, Gameplay Programmer, UI Designer, and Level
 The role that sounds the worst to me, however, is Core Engine Programmer. I would simply be incredibly bored or frustrated by their jobs. Core engine programmers need to manage the basic systems and optimize code, which sounds exhausting to me.
 
 > Which role(s) was surprising, boring, easy, hard, cheap, expensive, superfluous, essential ____?
+
 Monetization Designer was a surprising role. While I don't typically enjoy games that monetize further than necessary, I think a decent monetization designer who knows what they're doing could figure out a way to monetize a game without detracting from the experience, so it's interesting to learn that it's a role that people have in the industry.
 
 **HOMEWORK**

@@ -11,6 +11,7 @@ The role that sounds the worst to me, however, is Core Engine Programmer. I woul
 Monetization Designer was a surprising role. While I don't typically enjoy games that monetize further than necessary, I think a decent monetization designer who knows what they're doing could figure out a way to monetize a game without detracting from the experience, so it's interesting to learn that it's a role that people have in the industry.
 
 **HOMEWORK**
+
 [Room Exercise](https://annamariakoshy.itch.io/room-exercise)
 ***
 

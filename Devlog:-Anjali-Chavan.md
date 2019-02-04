@@ -1,10 +1,12 @@
 **Week 1 // The Door Problem**
 
 The most appealing of the positions listed on the article were the Designer and Art Director.  
-The designer seems like something I would enjoy, as I normally spend an extensive amount of time planning and mapping out aspects of the game before beginning, and it is one of my favorite parts of the game design process. The Producer role sounds appealing for similar reasons. The Art Director is also appealing as I enjoy design and putting together a cohesive aesthetic. 
-	The job of a QA tester, however, the seems extremely tedious and unappealing to me. The idea of trying to recreate every scenario that someone playing your game may come across sounds incredibly frustrating. Customer Support is also a role that I would not like to have. Not only would walking people through problems take a lot of patience, it could be extremely thankless as well.
 
-	I have a great appreciation for FX artists, as I feel that much of the “juice” in games can be attributed to the details they contribute. The Audio Engineer is intriguing for the same reason, as I feel like games would have a lot less depth without them. Although I said I find the position of the QA Tester unappealing, I also feel that it is one of the most vital roles to play in ensuring that a game is ready for release.
+The designer seems like something I would enjoy, as I normally spend an extensive amount of time planning and mapping out aspects of the game before beginning, and it is one of my favorite parts of the game design process. The Producer role sounds appealing for similar reasons. The Art Director is also appealing as I enjoy design and putting together a cohesive aesthetic. 
+	
+The job of a QA tester, however, the seems extremely tedious and unappealing to me. The idea of trying to recreate every scenario that someone playing your game may come across sounds incredibly frustrating. Customer Support is also a role that I would not like to have. Not only would walking people through problems take a lot of patience, it could be extremely thankless as well.
+	
+I have a great appreciation for FX artists, as I feel that much of the “juice” in games can be attributed to the details they contribute. The Audio Engineer is intriguing for the same reason, as I feel like games would have a lot less depth without them. Although I said I find the position of the QA Tester unappealing, I also feel that it is one of the most vital roles to play in ensuring that a game is ready for release.
 
  
 	

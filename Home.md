@@ -21,7 +21,7 @@ Class Slack: [https://spring19inter-u3s6522.slack.com](https://spring19inter-u3s
 ### Software Resources
 [Unity 2018.3 Personal](https://unity3d.com/get-unity/download)  Install using UNITY HUB.  **Include WEBGL functionality in your installation.**<br>
 [Blender 2.8 beta](https://builder.blender.org/download/)  Get The Blender 2.8 beta and NOT 2.79.  <br>
-[Visual Studio Code](https://code.visualstudio.com/) Lightweight, flexible code editing that hooks into Unity's API (in most cases).<br>
+[Visual Studio Code](https://code.visualstudio.com/) Lightweight, flexible code editing that hooks into Unity's API (in most cases).  [-> Possible .net 4.5 Bug Hack Workaround In Current Version](https://forum.unity.com/threads/unable-to-locate-net-framework-4-5.554395/#post-3860221)<br>
 [Gimp](https://www.gimp.org/)  Free Photo & Image Manipulation<br>
 [Krita](https://krita.org/en/)  Free Painting Tool<br>
 [Audacity](https://www.audacityteam.org/)  Free Audio Editing Tool<br>

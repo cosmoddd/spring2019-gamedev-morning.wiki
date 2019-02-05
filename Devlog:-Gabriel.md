@@ -1,1 +1,7 @@
-Placeholder
+The essence of the Door problem to me is that game development features complicated elements of both design and production; that for every decision you make you need to not only consider the design ramifications of it and how it fits into the larger design of the game but also the practical and logistical concerns associated with the "Door". Game development is incredibly complex and multi-faceted and keeping both sight of the bigger picture and the smaller details is a challenge. 
+
+Looking over all the ways that different workers in the game industry interact through the Door problem is interesting, and is a succinct way of demonstrating the different roles they serve. 
+
+I feel I have the most interest in how the door problem through the context of Level Design and Writing; although I know that Game Writing is a thankless job. Level design interests me because I feel it encompasses the broad concepts of player experience while other jobs focus on bringing that level into reality. I also enjoy contextualizing players actions through clever writing. The worst roles I see here are mostly administrative, as I spent enough time stage-managing to be sick of micromanaging others. 
+
+It's hard to say how important all of these different roles are, but I have no doubt that they all exist in different respects during the course of game development, even if they do not actually have their own job title. Something I hadn't considered was the Tools Programmer, whose entire job is to make the jobs of the other designers easier. I don't think I've ever heard of a UX / Usability Researcher before.

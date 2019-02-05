@@ -1,3 +1,30 @@
+# WEEK 2 homework, due Monday February 11th, 11:59pm
+
+
+## devlog: watch [“3D Graphics: Crash Course CS #27”](https://youtube.com/watch?v=TEAtmCYYKZA)
+write 100+ words total, answering the following:
+- Why do we rely on triangles instead of quads (squares) in 3D graphics?
+- What’s the difference between Painter’s Algorithm vs Z-Buffer?
+- Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
+- Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+
+## complete the vector math handout given out during Lab Section.  We'll go over it in class on Monday 2/11 (count on it).  
+
+## develop: a small 2-3 minute "treasure hunt" game prototype
+- **follow the instructions here:** https://github.com/radiatoryang/fall2018_gamedev2_afternoon/wiki/LAB:-Treasure-Hunt
+- Code basic keyboard movement, with text clues appearing when near landmarks (have at least 4 clues)
+- Prototype functionality with gray cubes / sphere before art-passing in Blender / 3d Modeler of Choice
+- Spend 1-2+ hours making stuff in Blender / 3d Modeler of Choice, even if you feel like you’re bad at it:
+     - Model a [“Coffee Mug”](https://www.youtube.com/watch?v=6i6s_OV1bgs) in Blender / 3d Modeler of Choice (if you can make something better without a tutorial, then do that).  **The linked video helps you learn the ins and outs of Blender**
+     - Model at least 4 more objects in Blender / 3d Modeler of Choice: 3 landmarks and 1 treasure object
+- camera perspective can be 2.5D "top down" / or a "third person" mode, up to you?
+     - if you know how, you can write camera code... OR you can just parent the camera to your player object, that's easier
+- examples from previous semesters: 
+[Mid-Life Crisis](https://mguimaraes42.itch.io/treasure-hunt?secret=dN2RrBArpjNjIxgNv2qdaI6gUA) | [Martian Treasure Hunt](https://katesmith.itch.io/martian-treasure-hunt)
+
+**paste links to your WebGL player on itch.io below here!
+***
+
 ***
 # WEEK 1 HOMEWORK, due Monday February 4th, 11:59pm
 ### PREP: download and install [Blender3D 2.8](https://builder.blender.org/download/) and [Visual Studio Code](https://code.visualstudio.com/) before Tuesday... 

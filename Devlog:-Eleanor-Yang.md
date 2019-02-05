@@ -9,14 +9,14 @@ For Monetization Design, I am just bad at economics and accounting in general.
 
 - Which role(s) was surprising, boring, easy, hard, cheap, expensive, superfluous, essential 
 
-Surprising: Legal <br>   **probably the most important of them all, imho**
-Boring: QA Tester <br>  **tedious, but oddly meditative if you're in the right mindset**
-Easy: Community Manager <br>  **easy...until the community gets out of hand.**
-Hard: Systems Designer <br>  **agreed**
-Cheap: Localization <br>   **surprisingly expensive**
-Expensive: Tools Programmer <br>  **appropriately expensive**
+Surprising: Legal    **probably the most important of them all, imho**<br>
+Boring: QA Tester   **tedious, but oddly meditative if you're in the right mindset**<br>
+Easy: Community Manager   **easy...until the community gets out of hand.**<br>
+Hard: Systems Designer   **agreed**<br>
+Cheap: Localization    **surprisingly expensive**<br>
+Expensive: Tools Programmer  **appropriately expensive** <br>
 Superfluous: Player <br>           
-Essential: Player <br>             **I see what you did there...**
+Essential: Player            **I see what you did there...**<br>  
 
 
 ---

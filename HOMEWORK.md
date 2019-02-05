@@ -36,3 +36,4 @@
 <br>[Anjali's Cafe](https://anjalic.itch.io/blank-slate)
 <br>[Rue's City Now](https://occult.itch.io/cathedral)
 <br>[Winlyn's Courthouse](https://cynrael.itch.io/week-1)
+<br>[Eleanor's Street View](https://jiaxi-yang.itch.io/eleanors-canal-st)

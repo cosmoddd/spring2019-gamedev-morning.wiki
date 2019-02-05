@@ -8,7 +8,7 @@ write 100+ words total, answering the following:
 - Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
 - Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 
-## complete the vector math handout given out during Lab Section.  We'll go over it in class on Monday 2/11 (count on it).  
+## complete the vector math handout given out during Lab Section.  We'll go over it in class on Monday 2/11.  
 
 ## develop: a small 2-3 minute "treasure hunt" game prototype
 - **follow the instructions here:** https://github.com/radiatoryang/fall2018_gamedev2_afternoon/wiki/LAB:-Treasure-Hunt

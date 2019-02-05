@@ -12,3 +12,5 @@ Monetization Designer was a surprising role. While I don't typically enjoy games
 
 ***
 
+**The mobile studio DOTS in NYC is ALL about that monetization design.  -G**  
+

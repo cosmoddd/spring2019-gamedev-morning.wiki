@@ -8,6 +8,8 @@ The job of a QA tester, however, the seems extremely tedious and unappealing to 
 	
 I have a great appreciation for FX artists, as I feel that much of the “juice” in games can be attributed to the details they contribute. The Audio Engineer is intriguing for the same reason, as I feel like games would have a lot less depth without them. Although I said I find the position of the QA Tester unappealing, I also feel that it is one of the most vital roles to play in ensuring that a game is ready for release.
 
+**It's essential, but you can treat any playtest (Thursday) as your free QA testing lab.  -g**
+
  
 	
 

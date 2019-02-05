@@ -29,3 +29,4 @@
 <br>[Junlin Li's Arch](https://jesustoroni.itch.io/inter-dev-hw1-arch)
 <br>[Genric's "House"/Subway Station](https://dataecto.itch.io/subway-station)
 <br>[Logan's Dormroom](https://salty68.itch.io/logans-dormroom)
+<br>[Zaiyun's Guggenheim](https://linzaiyun.itch.io/guggenheim)

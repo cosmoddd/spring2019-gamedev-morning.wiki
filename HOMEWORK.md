@@ -15,7 +15,7 @@ write 100+ words total, answering the following:
 - Code basic keyboard movement, with text clues appearing when near landmarks (have at least 4 clues)
 - Prototype functionality with gray cubes / sphere before art-passing in Blender / 3d Modeler of Choice
 - Spend 1-2+ hours making stuff in Blender / 3d Modeler of Choice, even if you feel like you’re bad at it:
-     - Model a [“Coffee Mug”](https://www.youtube.com/watch?v=6i6s_OV1bgs) in Blender / 3d Modeler of Choice (if you can make something better without a tutorial, then do that).  **The linked video helps you learn the ins and outs of Blender**
+     - Model a [“Coffee Mug”](https://www.youtube.com/watch?v=6i6s_OV1bgs) in Blender / 3d Modeler of Choice (if you can make something better without a tutorial, then do that, or use the mug as a starting point and goooo wiiiild with your mug / beverage container).  **The linked video helps you learn the ins and outs of Blender**
      - Model at least 4 more objects in Blender / 3d Modeler of Choice: 3 landmarks and 1 treasure object
 - camera perspective can be 2.5D "top down" / or a "third person" mode, up to you?
      - if you know how, you can write camera code... OR you can just parent the camera to your player object, that's easier

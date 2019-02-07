@@ -64,3 +64,4 @@ write 100+ words total, answering the following:
 <br>[Rue's City Now](https://occult.itch.io/cathedral)
 <br>[Winlyn's Courthouse](https://cynrael.itch.io/week-1)
 <br>[Eleanor's Street View](https://jiaxi-yang.itch.io/eleanors-canal-st)
+<br>[Jamie's Library](https://huron.itch.io/jamies-bobst)

@@ -2,23 +2,26 @@
 2/11/19
 
 _Why do we rely on triangles instead of quads (squares) in 3D graphics?_
+
 Because points/lines are made on the X,Y, and Z axis, triangles (or Tris) can be made and meshed together to create graphics. The 3 points are a good minimum number.
 
 _What’s the difference between Painter’s Algorithm vs Z-Buffer?_
+
 Painter's simply puts objects in layers, and render them from farthest to nearest.
 Z-Buffer does the same thing but different. It doesn't need to sort the objects in order from distance, but it checks the distance each object is from by checking its pixel distance.
 
 
 _Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?_
+
 This table that is on the computer I am typing on. The surface of the table itself has its surface normal going upwards on the X axis, with its underside going down the opposite. The legs is a mix of both X, Y and Z, as its tris would be facing all different kinds of direction (At least I hope this explanation makes sense. I assume that the table in game has its table at a front facing position, where I can see the entire table top in front of me)
 
 
 _Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"_
+
 I never understood anti-aliasing, even if Its very prominent. I think the simple explanation that edges get rounded really blew my mind there. Although its funny, because the jagged edges of PS1 styled games has become quite an iconic look.
 
 ![](http://www.metalgearinformer.com/wp-content/uploads/2014/01/Fox-Engine-Solid-Snake-new-versus-old.jpg)
 _From 1998 to 2015. The MGS1 Snake model is, nostalgically enough, used in the modern games _
-
 **Devlog 1: Doors, Doors, Doors**
 2/5/19
 

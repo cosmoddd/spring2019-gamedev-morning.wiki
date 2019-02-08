@@ -21,7 +21,10 @@ _Pick a part of the video where you thought either "wow that makes so much sense
 I never understood anti-aliasing, even if Its very prominent. I think the simple explanation that edges get rounded really blew my mind there. Although its funny, because the jagged edges of PS1 styled games has become quite an iconic look.
 
 ![](http://www.metalgearinformer.com/wp-content/uploads/2014/01/Fox-Engine-Solid-Snake-new-versus-old.jpg)
+
 _From 1998 to 2015. The MGS1 Snake model is, nostalgically enough, used in the modern games _
+
+
 **Devlog 1: Doors, Doors, Doors**
 2/5/19
 

@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/aKIilZd.jpg)
 ## Tuesday - Thursday - 10AM-12:45PM Room 825
-Class Slack: [https://spring19inter-u3s6522.slack.com](https://spring19inter-u3s6522.slack.com)
+Class Slack: [https://spring19gamedev.slack.com](https://spring19gamedev.slack.com)
 
  - we will use this to communicate instead of e-mail
 - click the "signup" link at the bottom of the page, use your @nyu.edu email address

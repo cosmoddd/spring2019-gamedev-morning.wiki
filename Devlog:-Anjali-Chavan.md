@@ -2,6 +2,8 @@
 
 _* Why do we rely on triangles instead of quads (squares) in 3D graphics?_
 
+A polygon count that is too high will drop the frame rate to one that is not perceived as smooth. Triangles have 3 points so they always create a single plane, which is ideal for simplicity and keeping the polygon count low. 
+
 _* What’s the difference between Painter’s Algorithm vs Z-Buffer?_
 
 _* Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?_

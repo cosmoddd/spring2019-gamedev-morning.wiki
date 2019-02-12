@@ -1,4 +1,24 @@
-### Week 1_190129
+### Week 2_190212
+**- Why do we rely on triangles instead of quads (squares) in 3D graphics?**
+
+Because triangles have three vertices, which are the minimum points required to define a plane. Quads can either potentially define no plane, or take extra calculation power. 
+
+**- What’s the difference between the Painter’s Algorithm vs Z-Buffer?**
+
+For the Painter's Algorithm, the computer will first arrange all polygons in order from far to near, and then fill out all pixels of each polygon. Therefore, some pixels might be filled twice under this approach. However, for Z-Buffer, the computer does not need the sorting process. Instead, it will compare and determine the closest distance of each pixel and fill it with the corresponding color. In this case, each pixel is only filled once.
+
+**- Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?**
+
+A desk surface in video games will have a surface normal of Vector3 (0, 1, 0), pointing upwards. Because it's horizontal, and its rendered/visible surface is on the top of the mesh. Therefore its surface normal should be pointing outside of the mesh, which is upward in this case. 
+
+**- Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"**
+
+I am wondering why does Z-Buffer pick ∞ as the starting point and gradually move inwards instead of doing a ray-casting from the display as we do in Unity. 
+
+
+---
+
+### Week 1_190204
 - Which industry role(s) sound the best and/or worst to you?
 
 I prefer Art Director the most and hate Monetization Designer the most. My preference on Art Director comes from my art background. For me, this position seems to be a good balance between art and game design, for this person need to have an in-depth understanding about the game (how it works, what kinds of gameplay it’s going for etc.) and concept art. I appreciate this kind of work because what initially attracted me about games is largely game arts. And after learning more about game arts and creating some by myself, I now believe that great game artworks need to cooperate closely with gameplay. 

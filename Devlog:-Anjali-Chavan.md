@@ -1,3 +1,13 @@
+**Week 2 // 3D Graphics: Crash Course**
+
+_* Why do we rely on triangles instead of quads (squares) in 3D graphics?_
+
+_* What’s the difference between Painter’s Algorithm vs Z-Buffer?_
+
+_* Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?_
+
+_* Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"_
+
 **Week 1 // The Door Problem**
 
 The most appealing of the positions listed on the article were the Designer and Art Director.  

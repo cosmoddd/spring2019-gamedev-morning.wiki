@@ -24,6 +24,8 @@ write 100+ words total, answering the following:
 
 **paste links to your WebGL player on itch.io below here!
 ***
+https://dataecto.itch.io/scavenger-hunt-assignment
+Genric's (sorry im on mobile)
 
 ***
 # WEEK 1 HOMEWORK, due Monday February 4th, 11:59pm

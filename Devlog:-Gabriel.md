@@ -1,3 +1,21 @@
+# **Why do we rely on triangles instead of quads (squares) in 3D graphics?**
+Triangles are efficient as with just 3 points, a plane can be drawn through them. It is the simplest form of a plane, and the simpler the mesh, the easier it is for the computer to render. 
+
+**# What’s the difference between Painter’s Algorithm vs Z-Buffer?**
+The Painter's Algorithm works from the background to the foreground. It determines the distance of each polygon and then fills them individually. 
+
+Z-Buffer doesn't sort polygons and is more efficient as a result. 
+
+# **Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?**
+The surface normal of an object is a vector that is perpendicular to an object's face, so for the wall to the right of me (a plane), it would be a straight line going left.
+
+**# Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"**
+Anti-aliasing, to be honest. It was always a term I was familiar with but never really understood until having watched this video. 
+
+
+
+-
+
 The essence of the Door problem to me is that game development features complicated elements of both design and production; that for every decision you make you need to not only consider the design ramifications of it and how it fits into the larger design of the game but also the practical and logistical concerns associated with the "Door". Game development is incredibly complex and multi-faceted and keeping both sight of the bigger picture and the smaller details is a challenge. 
 
 Looking over all the ways that different workers in the game industry interact through the Door problem is interesting, and is a succinct way of demonstrating the different roles they serve. 

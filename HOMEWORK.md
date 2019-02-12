@@ -33,6 +33,7 @@ Genric's (sorry im on mobile)
 <br>[Zaiyun LowPolyHunt](https://linzaiyun.itch.io/treasurehunt)
 <br>[Eleanor's Breakfast Hunt](https://jiaxi-yang.itch.io/breakfasthunt)
 <br>[Colin's Subway crisis](https://ballin-colin.itch.io/nyc-treasure-hunt-a-tragedy)
+<br>[Gabe's Doof Hunt](https://productofboredom.itch.io/blender-project)
 
 ***
 # WEEK 1 HOMEWORK, due Monday February 4th, 11:59pm

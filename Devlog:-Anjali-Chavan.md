@@ -12,7 +12,7 @@ _* Look at a physical surface near you. What is it? If it were in a video game, 
 
 _* Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"_
 
-It was really interesting to understand exactly what I was seeing whenever I would play 3D RPGs and glitch through a surface.
+It was really interesting to understand exactly what I was seeing whenever I would play 3D RPGs and glitch through a surface. I had never considered that the back of surfaces were left without rendering for efficiency.  
 
 **Week 1 // The Door Problem**
 

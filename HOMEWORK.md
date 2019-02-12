@@ -26,6 +26,7 @@ write 100+ words total, answering the following:
 ***
 https://dataecto.itch.io/scavenger-hunt-assignment
 Genric's (sorry im on mobile)
+<br>[Logan's Mini Adventure](https://salty68.itch.io/mini-treasure-hunt)
 
 ***
 # WEEK 1 HOMEWORK, due Monday February 4th, 11:59pm

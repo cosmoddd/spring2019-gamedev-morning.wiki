@@ -1,4 +1,6 @@
-## Week 2: 
+## Week 2: 3D Graphics
+
+> 
 
 ## Week 1: The Door Problem
 

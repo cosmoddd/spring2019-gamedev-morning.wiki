@@ -36,6 +36,7 @@ Genric's (sorry im on mobile)
 <br>[Gabe's Doof Hunt](https://productofboredom.itch.io/blender-project)
 <br>[Jamie's Wack Church Drift](https://huron.itch.io/jamies-wack-church-drift)
 <br>[Rilee's Piece of Garbage Forest](https://rileehorowitz.itch.io/forest-treasure-hunt)
+<br>[Parker's Nightmare] (https://thenerdgiant.itch.io/treasure-hunt)
 ***
 # WEEK 1 HOMEWORK, due Monday February 4th, 11:59pm
 ### PREP: download and install [Blender3D 2.8](https://builder.blender.org/download/) and [Visual Studio Code](https://code.visualstudio.com/) before Tuesday... 

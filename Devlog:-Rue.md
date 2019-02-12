@@ -1,3 +1,13 @@
+## Week 2: 3D Graphics Crash Course
+* Why do we rely on triangles instead of quads (squares) in 3D graphics?
+Triangles have three vertices, or the minimum amount necessary to define a plane. It's all a matter of simplicity and optimizing processing power.
+* What’s the difference between Painter’s Algorithm vs Z-Buffer?
+Z-Buffer is faster than the Painter's Algorithm due to its methods which I don't know how to succinctly explain even with watching the video. Generally, I understood that Z-Buffer does not need to sort the polygons, while the Painter's Algorithm does. I assume this means higher efficiency, but I don't know what it does to quality.
+* Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
+I don't quite understand this question, I'm sorry. The closest surface to me is a desk surface, which I assume would have a Vector3 surface normal of (0, 1, 0), as that is what Eleanor said when I went to other people's answers to reference for this question, but I'm afraid I don't quite understand the concept through the video and my subsequent Google searches.
+* Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+A lot of times in this video, I thought about Sonic 06 glitches, and thought, "Oh, that's how it happened."
+
 ## Week 1: The Door Problem
 
 I feel like the roles that are most interesting to me are the roles which I know I could perform well. As per usual, my eye was automatically drawn to the Concept Artist position, as I consistently enjoy learning more about what concept artists do in their day-to-day jobs. It's the most appealing position of the industry in my eyes, but I know that it's not for everyone. For me, though, the problems that come from "we need ideas on how this should look" and "we need a visual concept of who/what this is" are exciting. The Character Artist position is similarly appealing to me for the same reasons. Outside of the art field, however, I feel like the Level Designer position is also a draw for me -- though, in the context of how it can apply itself to the feel of the game. **I'd curious to hear you elaborate on this in class discussion**.  The least interesting positions in my book are the ones that fall outside of the curve of "working directly on the game". It's kind of like the animation industry; I wouldn't want to be a Project Manager because despite the title they actually have less of a hands-on impact on the game than their subordinates.  

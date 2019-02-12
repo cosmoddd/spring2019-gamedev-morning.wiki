@@ -1,10 +1,10 @@
-2/2/2019:
+##2/2/2019:
    Homework - Arch: https://jesustoroni.itch.io/inter-dev-hw1-arch
   
 
 
 
-1/30/2019:
+##1/30/2019:
    DevLog #1
 
          1.1)In my perspective, sound artist and composers sound the best to me. As a person who is very passionate about music and audio, I find that these elements are quintessential to establish connections with player's emotions. Every animation, every movement, every dialogue, every scene in a game needs sound, and sound artist and composers are the people who are responsible for these things. Of course, every sound is created through imaginations and experiences: Boot stepping sound is slow when the character is walking and rapid when he is sprinting; the movement is subtle when the character is being sneaky and aggressive when he is being attacked; the soundtrack is smooth when the character is relaxed and intense when he is stressed... These are all very crucial details for a successful game to be able to communicate with its players. 
@@ -15,5 +15,5 @@
 
 
 
-1/29/2019: 
+##1/29/2019: 
    Homework: https://jesustoroni.itch.io/test-webgl-game

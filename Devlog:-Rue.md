@@ -1,11 +1,11 @@
 ## Week 2: 3D Graphics Crash Course
-_Why do we rely on triangles instead of quads (squares) in 3D graphics?_
+<br>_Why do we rely on triangles instead of quads (squares) in 3D graphics?_
 <br>Triangles have three vertices, or the minimum amount necessary to define a plane. It's all a matter of simplicity and optimizing processing power.
-_What’s the difference between Painter’s Algorithm vs Z-Buffer?_
+<br>_What’s the difference between Painter’s Algorithm vs Z-Buffer?_
 <br>Z-Buffer is faster than the Painter's Algorithm due to its methods which I don't know how to succinctly explain even with watching the video. Generally, I understood that Z-Buffer does not need to sort the polygons, while the Painter's Algorithm does. I assume this means higher efficiency, but I don't know what it does to quality.
-_Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?_
+<br>_Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?_
 <br>I don't quite understand this question, I'm sorry. The closest surface to me is a desk surface, which I assume would have a Vector3 surface normal of (0, 1, 0), as that is what Eleanor said when I went to other people's answers to reference for this question, but I'm afraid I don't quite understand the concept through the video and my subsequent Google searches.
-_Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"_
+<br>_Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"_
 <br>A lot of times in this video, I thought about Sonic 06 glitches, and thought, "Oh, that's how it happened."
 
 ## Week 1: The Door Problem

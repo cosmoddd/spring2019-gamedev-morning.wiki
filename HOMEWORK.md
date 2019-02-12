@@ -38,6 +38,7 @@ Genric's (sorry im on mobile)
 <br>[Rilee's Piece of Garbage Forest](https://rileehorowitz.itch.io/forest-treasure-hunt)
 <br>[Parker's Nightmare](https://thenerdgiant.itch.io/treasure-hunt)
 <br>[Winlyn's PB&J](https://cynrael.itch.io/week-2)
+<br>[Annamaria's Fish Tank](https://annamariakoshy.itch.io/treasure-hunt)
 ***
 # WEEK 1 HOMEWORK, due Monday February 4th, 11:59pm
 ### PREP: download and install [Blender3D 2.8](https://builder.blender.org/download/) and [Visual Studio Code](https://code.visualstudio.com/) before Tuesday... 

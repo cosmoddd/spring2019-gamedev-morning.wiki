@@ -28,7 +28,7 @@ https://dataecto.itch.io/scavenger-hunt-assignment
 Genric's (sorry im on mobile)
 <br>[Logan's Mini Adventure](https://salty68.itch.io/mini-treasure-hunt)
 <br>[rue likes anime rpgs and that's okay](https://occult.itch.io/blenderproject)
-
+<br>[Luke Tried to Make a Space Game and Regrets his life Choices](https://lukebrockmann.itch.io/spaceboi)
 
 ***
 # WEEK 1 HOMEWORK, due Monday February 4th, 11:59pm

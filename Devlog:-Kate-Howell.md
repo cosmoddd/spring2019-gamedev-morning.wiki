@@ -1,3 +1,15 @@
+## Homework Week Two- 3D Modeling Crash Course
+### Why do we rely on triangles instead of quads (squares) in 3D graphics?
+Triangles better represent complex shapes, polygons, and are the simplest form of a plane. With just 3 coordinates, a plane can be drawn through them, with 2 points only a line can be drawn. The simpler the mesh, the easier for the computer to render.
+
+### What’s the difference between Painter’s Algorithm vs Z-Buffer?
+The painter's algorithm renders polygons in the background first and works its way to the foreground. Z-buffer renders the polygons in any order, storing the distance of each polygon by pixel and favoring the lesser number.
+
+### Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why? 
+The surface normal is a vector that is perpendicular to the surface of the object, so the surface normal of my desk would be a line straight up. 
+### Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+I have always seen the anti-aliasing option in video games and never understood what that meant. The way edges are rendered makes a lot more sense to me now. 
+
 ## Homework Week One- The Door Problem
 
 The most appealing roles to me are AI programmer (_Something I'm interested in_), Designer(_My main career choice_), Systems Designer(_One of my favorite parts of making games_), Community Manager(_Ive always felt like companies don't pay enough attention to their community_), and Player(_Duh_). 

@@ -31,6 +31,7 @@ Genric's (sorry im on mobile)
 <br>[Luke Tried to Make a Space Game and Regrets his life Choices](https://lukebrockmann.itch.io/spaceboi)
 <br>[Kate's less pretty Temple Raft](https://crownella.itch.io/temple-raft)
 <br>[Zaiyun LowPolyHunt](https://linzaiyun.itch.io/treasurehunt)
+<br>[Eleanor's Breakfast Hunt](https://jiaxi-yang.itch.io/breakfasthunt)
 
 ***
 # WEEK 1 HOMEWORK, due Monday February 4th, 11:59pm

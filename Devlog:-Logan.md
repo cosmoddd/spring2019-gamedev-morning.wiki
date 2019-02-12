@@ -1,6 +1,20 @@
 ## Week 2: 3D Graphics
 
-> 
+> Why do we rely on triangles instead of quads (squares) in 3D graphics?
+
+Simply put, triangles are used because of their simplicity. With their three points in space, they can define a plain. Two points isn't enough and it isn't guaranteed to be true for shapes with four or more points
+
+>What’s the difference between Painter’s Algorithm vs Z-Buffer?
+
+When using a Painter's Algorithm, it detects the order of the polygons. Once it does, the algorithm starts filling in the pixels from the furthest polygon to the closest, similar to that of a painter. A Z-Buffer doesn't need to reorder the polygons based on distance. Instead, it goes through the list and detects the lower of the two values in the polygons. Since pixels start with a value of infinity, the first will always win. As it moves down the list, lower values will over take higher values.
+
+>Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
+
+The desk I'm sitting at would have a long face along the X-axis of where items typically go. The legs go down the Y-axis, although with how thick they are, could stretch out in the X and Z axis as well.
+
+>Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+
+While I understand that it's a faster process, Z-Buffering sounds like it's prone to making more problems, since textures and polygons can overlap. Of course, there are probably solutions around this that I don't know about.
 
 ## Week 1: The Door Problem
 

@@ -6,6 +6,8 @@ A polygon count that is too high will drop the frame rate to one that is not per
 
 _* What’s the difference between Painter’s Algorithm vs Z-Buffer?_
 
+The Painter's Algorithm works from the background to the foreground by calculating the distance of each polygon and then filling them in one by one. Z-Buffer doesn't need to sort polygons and is therefore faster.
+
 _* Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?_
 
 _* Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"_

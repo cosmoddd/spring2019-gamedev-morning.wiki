@@ -1,5 +1,6 @@
 **Devlog 3:D**
 2/13/19
+
 _Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?_
 Significant process is being made in between each process that is not reflected on the editor window (Materials assigned, lighting, general orientation). I think the simplest reason why we don't make renders as often anymore is because Blender has a more real time editor, allowing us to see many changes right away.
 

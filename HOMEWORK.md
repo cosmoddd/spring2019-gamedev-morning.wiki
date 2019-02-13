@@ -12,7 +12,7 @@
 ## handout: "if statements"... we'll go over it in class on Tuesday
 
 ## develop: a Rube Goldberg machine with 7 phases / stages
-- follow the instructions here: https://github.com/radiatoryang/fall2018_gamedev2_afternoon/wiki/LAB:-Rube-Goldberg-Machine
+- follow the instructions here: https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/LAB---Rube-Goldberg-Machine
 - it should begin when we press [SPACE]
 - you must have at least 3 camera changes, using physics triggers
 - model at least four (4) 3D objects in Blender, and at least 2 of those objects must use Mesh Colliders

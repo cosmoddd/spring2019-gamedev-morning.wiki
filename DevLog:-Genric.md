@@ -2,15 +2,19 @@
 2/13/19
 
 _Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?_
+
 Significant process is being made in between each process that is not reflected on the editor window (Materials assigned, lighting, general orientation). I think the simplest reason why we don't make renders as often anymore is because Blender has a more real time editor, allowing us to see many changes right away.
 
 _Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities._
+
 I notice the Bevel, Material Assigner, and the lighting tool are within this program. If it aint broken, don't fix it.
 
 _What year is 3DS 4 from? Google / name two 3D games from that year._
+
 3DS 4 is from the long gone year of 1994. Daytona USA and Killer Instinct are 3D modeled games that came out that year, for arcades specifically.
 
 _Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?_
+
 I do not want to be alive back then. The interface reminds me of how Processing requires you to check your work by running the code rather than real time, which is a real pet peeve for me.
 
 ![](http://www.superluigibros.com/images/titlescreens/n64/marioartistpolygonstudio.jpg)

@@ -42,7 +42,7 @@ write 100+ words total, answering the following:
 ## complete the vector math handout given out during Lab Section.  We'll go over it in class on Tuesday 2/12.  
 
 ## develop: a small 2-3 minute "treasure hunt" game prototype
-- **follow the instructions here:** https://github.com/radiatoryang/fall2018_gamedev2_afternoon/wiki/LAB:-Treasure-Hunt
+- **follow the instructions here:** https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/LAB---Rube-Goldberg-Machine
 - Code basic keyboard movement, with text clues appearing when near landmarks (have at least 4 clues)
 - Prototype functionality with gray cubes / sphere before art-passing in Blender / 3d Modeler of Choice
 - Spend 1-2+ hours making stuff in Blender / 3d Modeler of Choice, even if you feel like you’re bad at it:

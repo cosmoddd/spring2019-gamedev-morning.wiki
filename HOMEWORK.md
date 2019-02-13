@@ -1,3 +1,34 @@
+
+***
+
+# WEEK 3 HOMEWORK, due Monday 9PM
+
+## devlog: “Messing Around in 3D Studio R4” https://youtube.com/watch?v=BayZZQFFO_s 
+- Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?
+- Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities.
+- What year is 3DS 4 from? Google / name two 3D games from that year.
+- Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
+
+## handout: "if statements"... we'll go over it in class on Tuesday
+
+## develop: a Rube Goldberg machine with 7 phases / stages
+- follow the instructions here: https://github.com/radiatoryang/fall2018_gamedev2_afternoon/wiki/LAB:-Rube-Goldberg-Machine
+- it should begin when we press [SPACE]
+- you must have at least 3 camera changes, using physics triggers
+- model at least four (4) 3D objects in Blender, and at least 2 of those objects must use Mesh Colliders
+- there should be some kind of finale, activated by a physics trigger
+- add music.  Rube Goldberg machines need soundtracks.
+
+***
+add links to Rube Goldberg WebGL players below here
+***
+*** EXAMPLES
+ - Connor: https://connor-allen-kilpatrick.itch.io/rube-goldberg-night-of-fire
+ - Jon: https://jonp.itch.io/bouncing-around
+***
+**Post your Rube Goldberg Machines below.**
+
+***
 # WEEK 2 homework, due Monday February 11th, 11:59pm
 
 

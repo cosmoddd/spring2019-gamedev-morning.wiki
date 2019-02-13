@@ -1,4 +1,5 @@
 **Devlog 3:D**
+
 2/13/19
 
 _Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?_

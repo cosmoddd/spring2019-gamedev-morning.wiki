@@ -5,6 +5,11 @@ The reason triangles are used, and not squares, or polygons, or some other more 
 > What’s the difference between Painter’s Algorithm vs Z-Buffer?
 Painter's Algorithm and Z-Buffer both follow the same concept: from farthest to nearest. Painter's Algorithm fills objects from farthest to nearest one by one by using the scanline algorithm. However, Z-Buffering uses a different algorithm. Z-Buffering keeps track of the closest distance to a polygon for every pixel in the scene. Z-Buffering checks the distance of the polygon versus what's recorded in its Z-Buffering. It records the lower of the two values.
 
+>Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
+I would say that the surface would be an object. In a video game, its surface normal would be pretty dark, because my room doesn't have much light on. Therefore, the Vector3 might be negative coordinates like (-5,-7,-2) because it's facing downwards.
+
+>Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+In my perspective, the Scanline rendering part taught me a lot about visual. Before I have little knowledge on this topic, but after watching this video, I feel a lot more confident on this topic because now I have better understanding on this and can improve better in my game. 
 
 
 

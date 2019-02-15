@@ -9,8 +9,6 @@
 - What year is 3DS 4 from? Google / name two 3D games from that year.
 - Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
 
-## handout: "if statements"... we'll go over it in class on Tuesday
-
 ## develop: a Rube Goldberg machine with 7 phases / stages
 - follow the instructions here: https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/LAB---Rube-Goldberg-Machine
 - it should begin when we press [SPACE]

@@ -1,4 +1,19 @@
 ## Homework Week Three
+###  Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?
+
+the user renders too see what the object will look like when its filled in, Blender makes this process simpler with object and edit mode which elimates the need for full rendering.
+
+### Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities.
+
+smoothing, mirror, the basic move/rotate and scaling.
+
+### What year is 3DS 4 from? Google / name two 3D games from that year.
+
+1993, Doom and Secret of Mana
+
+### Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
+
+it seems like modeling was more difficult back then as the software wasnt very user freindly, bless technology.
 
 ## Homework Week Two- 3D Modeling Crash Course
 ### Why do we rely on triangles instead of quads (squares) in 3D graphics?

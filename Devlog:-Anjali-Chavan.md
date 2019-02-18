@@ -6,6 +6,8 @@ _*Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 simil
 
 _*What year is 3DS 4 from? Google / name two 3D games from that year._
 
+1994 / Doom II & Super Metroid
+
 _*Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?_
 
 **Week 2 // 3D Graphics: Crash Course**

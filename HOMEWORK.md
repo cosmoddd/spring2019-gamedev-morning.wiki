@@ -24,11 +24,12 @@ add links to Rube Goldberg WebGL players below here
  - Connor: https://connor-allen-kilpatrick.itch.io/rube-goldberg-night-of-fire
  - Jon: https://jonp.itch.io/bouncing-around
 
-<br>[Luke is Dead.](https://lukebrockmann.itch.io/my-brain-is-tired)
+
 
 ***
 **Post your Rube Goldberg Machines below.**
 
+<br>[Luke is Dead.](https://lukebrockmann.itch.io/my-brain-is-tired)
 ***
 # WEEK 2 homework, due Monday February 11th, 11:59pm
 

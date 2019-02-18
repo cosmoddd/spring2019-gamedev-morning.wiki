@@ -1,3 +1,16 @@
+HW 3
+
+I think the user makes renders to preview what the object looks like after the changes they've made. The first one was right after they fully made the cup, and the second was after they adjusted the lighting. We don't make renders with blender because we can just flip into render mode and see the preview.
+
+There are various viewports in 3DS 4 similar to locking the camera to an orthogonal view. There are tabs for smoothing and changing the material of the object. There is also lighting that can be manipulated like in blender.
+
+3DS 4 came out in 1994, the same year as Elder Scrolls: Arena and Doom 2
+
+I most certainly do not wish i was learning 3D modeling with 3DS 4, blender does a lot of work for me that 3DS4 wouldn't, and the ui is much more appealing. 
+
+
+
+
 HW 2
 Why do we rely on triangles instead of quads (squares) in 3D graphics?
 

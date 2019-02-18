@@ -1,3 +1,5 @@
+## Homework Week Three
+
 ## Homework Week Two- 3D Modeling Crash Course
 ### Why do we rely on triangles instead of quads (squares) in 3D graphics?
 Triangles better represent complex shapes, polygons, and are the simplest form of a plane. With just 3 coordinates, a plane can be drawn through them, with 2 points only a line can be drawn. The simpler the mesh, the easier for the computer to render.

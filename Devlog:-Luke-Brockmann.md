@@ -1,3 +1,10 @@
+Week 3 HomeWork
+----------------------
+1. He has to create renders to actually see the object as a surface in 3D studio. In modern-day programs such as Blender the surface is constantly rendering previews and materials can be shown simply by switching render modes so it's much easier to see what the object looks like in physical space. 
+2. 3D studio has a lot of the traditional functions such as transform, translate, create object, scale and normals editing. It also works with the selection process of faces, corners and edges. Surprisingly, it has some more useful complex functions such as the smooth function to smooth curvatures. 
+3. 3DSR4 came out in 1994 along with Cruisn' USA the racing game for the N64 and DOOM2. However, the most common and popular games of the era were 2D games, likely due to the incredible difficulty in producing 3D assets that looked passable. 
+4. I would definitely prefer to be working in today's 3D modeling. Though it would be nice to be working back when games were an emerging medium, I struggle with 3D modeling and the more intuitive user-friendly systems allow me to at least attempt 3D mockups, which would be impossible years ago. 
+
 Week 2 HomeWork
 ----------------------
 1. We use triangles rather than quads because it is the minimum number of points required to unambiguously define a plane. It is exact whilst preserving processing power.

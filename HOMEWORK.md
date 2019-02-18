@@ -30,6 +30,7 @@ add links to Rube Goldberg WebGL players below here
 **Post your Rube Goldberg Machines below.**
 
 <br>[Luke is Dead.](https://lukebrockmann.itch.io/my-brain-is-tired)
+<br>[Kates inhumane Experiments](https://crownella.itch.io/chimp-experiment)
 ***
 # WEEK 2 homework, due Monday February 11th, 11:59pm
 

@@ -1,3 +1,13 @@
+**Week 3 // Messing Around in 3D Studio R4**
+
+_*Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?_
+
+_*Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities._
+
+_*What year is 3DS 4 from? Google / name two 3D games from that year._
+
+_*Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?_
+
 **Week 2 // 3D Graphics: Crash Course**
 
 _* Why do we rely on triangles instead of quads (squares) in 3D graphics?_

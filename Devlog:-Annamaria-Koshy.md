@@ -1,3 +1,18 @@
+### 2/18/2019
+**DEVLOG 3 - _3DS 4_**
+> Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?
+
+The user probably wanted to see and get a feel for what the object would look like when rendered. The work space only shows the the breakdown of the shape via its cross cuts, so it would be hard to tell if what you were making would look correct when rendered without rendering it to test. We don't need to regularly make renders when working in Blender because Blender's space has the object previewed with a spotlight, so there's no need to render as regularly it to check how it looks.
+> Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities.
+
+The 'Group' and 'Auto-smooth' are both in Blender and in 3DS 4. There's also the shape mesh tools, like Cube and Sphere, in both.
+> What year is 3DS 4 from? Google / name two 3D games from that year.
+
+The 3DS 4 came out in 1994. Two 3D games from that year were _The Need For Speed_ and _Doom II_.
+> Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
+
+I'm glad I'm learning 3D now. Though it certainly looks like the 3DS 4 was certainly not a piece of bad software, and was actually surprisingly intuitive from my perspective, I think that technological advancements in how powerful a piece of software can be just make learning 3D modeling now so much easier. 
+***
 ### 2/11/2019
 **DEVLOG 2 - _3D Graphics_**
 > Why do we rely on triangles instead of quads (squares) in 3D graphics?

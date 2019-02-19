@@ -1,8 +1,8 @@
-DEVLOG 01:
-Creative director sounds best for me. This position is at the top of the hierarchy and has the most significant overall influence on the actual design of the game in my opinion. Besides, they do not have to the tedious work like coding, 3d modeling by themselves although they are probably experts in those fields.  **an astute observation.  Some of the best people at the top know what it's like in the trenches**
-
-Community manager sounds worst for me. Because they have to deal with their audiences/customers directly, and often receive a lot of complaints and criticisms. Usually time it's not their fault for the poorly designed game or mistakes made by game developers, by they are people customers blaming.  **It's probably the most character-building job, though.  You come out of it able to handle anything public-oriented.**
-
+DEVLOG 03:
+The user renders it to get an idea of the look of glass. Nowadays, Blender and faster GPU allow us to render the object in real time(probably only partially rendered).
+Material, light,camera
+2011,Call of Duty: Modern Warfare 3,Portal 2
+I am thankful that I am learning 3D modeling in 2018. Advancement of technology enables us to model faster and freer. 
 
 DEVLOG 02:
 
@@ -13,3 +13,10 @@ Painter's algorithm first sorts the object in order by their distance and render
 I got an iPhone near me. If it is placed on the ground its surface normal of screen is going to be (0,0,0), and its four sides is going to be(90,0,0);(-90,0,0);(0,90,0);(0,-90,0);
 
 The part that makes most sense to me is the part of how lighting works. By measuring the surface normal and compare it with light source to calculate the shade of that polygon is really clever.
+
+DEVLOG 01:
+Creative director sounds best for me. This position is at the top of the hierarchy and has the most significant overall influence on the actual design of the game in my opinion. Besides, they do not have to the tedious work like coding, 3d modeling by themselves although they are probably experts in those fields.  **an astute observation.  Some of the best people at the top know what it's like in the trenches**
+
+Community manager sounds worst for me. Because they have to deal with their audiences/customers directly, and often receive a lot of complaints and criticisms. Usually time it's not their fault for the poorly designed game or mistakes made by game developers, by they are people customers blaming.  **It's probably the most character-building job, though.  You come out of it able to handle anything public-oriented.**
+
+

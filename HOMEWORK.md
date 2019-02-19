@@ -31,6 +31,7 @@ add links to Rube Goldberg WebGL players below here
 
 <br>[Luke is Dead.](https://lukebrockmann.itch.io/my-brain-is-tired)
 <br>[Kates inhumane experiment](https://crownella.itch.io/chimp-experiment)
+<br>[Genric Championship Edition 2 PLUS: A Fragementary Passage 0.2 HD REMIX (Featuring PAC-MAN from SUPER SMASH BROS. FOR NINTENDO 3DS/FOR NINTENDO WII U) TURBO EDITION](https://dataecto.itch.io/pac-goldberg-machine)
 ***
 # WEEK 2 homework, due Monday February 11th, 11:59pm
 

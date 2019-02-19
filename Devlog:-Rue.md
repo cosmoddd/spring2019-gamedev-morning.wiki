@@ -7,6 +7,7 @@
 <br>It's from 1994; Earthbound and Super Metroid came out that year.
 <br>_Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?_
 <br>I am, absolutely and without reprise, the latter.
+**3ds4 was not only difficult to use but incredibly expensive and required expensive computers.  Things are much more democratized now.**
 ## Week 2: 3D Graphics Crash Course
 <br>_Why do we rely on triangles instead of quads (squares) in 3D graphics?_
 <br>Triangles have three vertices, or the minimum amount necessary to define a plane. It's all a matter of simplicity and optimizing processing power.

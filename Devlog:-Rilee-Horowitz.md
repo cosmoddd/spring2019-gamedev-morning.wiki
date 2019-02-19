@@ -8,6 +8,7 @@ There are various viewports in 3DS 4 similar to locking the camera to an orthogo
 
 I most certainly do not wish i was learning 3D modeling with 3DS 4, blender does a lot of work for me that 3DS4 wouldn't, and the ui is much more appealing. 
 
+**3d Modeling software has a reputation for being esoteric, but that perception is starting to shift as more and more non-specialists get into the practice, and Blender in particular is trying to be ahead of the curve with the new version's friendly UI and price point of $0.**
 
 
 

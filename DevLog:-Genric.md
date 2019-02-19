@@ -22,7 +22,7 @@ I do not want to be alive back then. The interface reminds me of how Processing 
 
 _Did you know? A game for the Nintendo 64 DD called Mario Artist Polygon Studio was basically a 3D modeling program_
 
-*Nintendo with their creative streak!
+**Nintendo with their creative streak!**
 
 **Devlog 2: Tri Hard**
 2/11/19

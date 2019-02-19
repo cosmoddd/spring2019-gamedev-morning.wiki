@@ -42,7 +42,7 @@ add links to Rube Goldberg WebGL players below here
 <br>[Annamaria's Attempt](https://annamariakoshy.itch.io/rube-goldberg-exercise)
 <br>[Winlyn is tired](https://cynrael.itch.io/week-3)
 <br>[Logan's Jungle Romp that is a bit of a bummer](https://salty68.itch.io/jungle-romp)
-
+<br>[Jay's Unexpected Initial D Sequel that has a totally different ending when built in WebGL](https://jesustoroni.itch.io/inter-dev-hw3)
 
 ***
 # WEEK 2 homework, due Monday February 11th, 11:59pm

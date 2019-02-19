@@ -14,10 +14,7 @@ Bevel, Lighting, and Extrude are all still present.
 
 No, god no. Please no. Never again.
 
-|
-|
-|
-|
+***
 
 ### **Why do we rely on triangles instead of quads (squares) in 3D graphics?**
 Triangles are efficient as with just 3 points, a plane can be drawn through them. It is the simplest form of a plane, and the simpler the mesh, the easier it is for the computer to render. 
@@ -34,8 +31,7 @@ The surface normal of an object is a vector that is perpendicular to an object's
 Anti-aliasing, to be honest. It was always a term I was familiar with but never really understood until having watched this video. 
 
 
-
--
+***
 
 The essence of the Door problem to me is that game development features complicated elements of both design and production; that for every decision you make you need to not only consider the design ramifications of it and how it fits into the larger design of the game but also the practical and logistical concerns associated with the "Door". Game development is incredibly complex and multi-faceted and keeping both sight of the bigger picture and the smaller details is a challenge. 
 

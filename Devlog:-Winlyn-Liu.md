@@ -8,7 +8,7 @@ Some functions/buttons from 3DS 4 that are in Blender are the move, rotate, and 
  
 I’m definitely thankful to be learning 3D modeling in 2019!  It’s really nice that now you can see everything you’re adding/changing in real time. 
 
-**As time goes on, more users demand better user interfaces.  The success off Apple showed that software can't hide behind bad user interfaces forever**
+**As time goes on, more users demand better user interfaces.  The success off Apple showed that software can't hide behind bad user interfaces forever, and that includes advanced 3d graphics software.**
 
 Devlog 02:
 

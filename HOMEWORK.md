@@ -32,7 +32,7 @@ add links to Rube Goldberg WebGL players below here
 
 <br>[Luke is Dead.](https://lukebrockmann.itch.io/my-brain-is-tired)
 <br>[Kates inhumane experiment](https://crownella.itch.io/chimp-experiment)
-<br>[Genric Championship Edition 2 PLUS: A Fragementary Passage 0.2 HD REMIX (Featuring PAC-MAN from SUPER SMASH BROS. FOR NINTENDO 3DS/FOR NINTENDO WII U) TURBO EDITION](https://dataecto.itch.io/pac-goldberg-machine)
+<br>[Genric Championship Edition 2 PLUS: A Fragementary Passage 0.2 HD REMIX (Featuring PAC-MAN from SUPER SMASH BROS. FOR NINTENDO 3DS/FOR NINTENDO WII U) TURBO ARCADE EDITION Snake Eater Legacy Collection REMASTERED & Knuckles (Featuring Dante from the Devil May Cry series) a Hideo Kojima Game](https://dataecto.itch.io/pac-goldberg-machine)
 <br>[Parker's Inner Shame](https://thenerdgiant.itch.io/rube-goldburg)
 <br>[Eleanor's Neon Ball](https://jiaxi-yang.itch.io/eleanors-neon-ball)
 <br>[rue's-- wait parker is that 翔べ! ガンダム you cannot do this to me](https://occult.itch.io/blenderproject2)

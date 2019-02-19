@@ -14,9 +14,10 @@ Bevel, Lighting, and Extrude are all still present.
 
 No, god no. Please no. Never again.
 
-
-
--
+|
+|
+|
+|
 
 ### **Why do we rely on triangles instead of quads (squares) in 3D graphics?**
 Triangles are efficient as with just 3 points, a plane can be drawn through them. It is the simplest form of a plane, and the simpler the mesh, the easier it is for the computer to render. 

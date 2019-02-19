@@ -41,6 +41,7 @@ add links to Rube Goldberg WebGL players below here
 <br>[Ballin' Colin's Ruby Gold Machine](https://ballin-colin.itch.io/ruby-gold)
 <br>[Annamaria's Attempt](https://annamariakoshy.itch.io/rube-goldberg-exercise)
 <br>[Winlyn is tired](https://cynrael.itch.io/week-3)
+<br>[Logan's Jungle Romp that is a bit of a bummer](https://salty68.itch.io/jungle-romp)
 
 
 ***

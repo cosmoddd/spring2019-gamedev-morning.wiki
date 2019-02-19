@@ -1,3 +1,14 @@
+Devlog 03:
+
+I think the user makes renders at 2:22 and 3:18 so that they can see the model that they’ve made more clearly.  3DS 4’s editor seems to only allow looking at the object in a wireframe mode.  We don’t regularly made renders when working in blender today because we can actively see changes being made as well as what the final product looks like.
+
+Some functions/buttons from 3DS 4 that are in Blender are the move, rotate, and scale buttons.  In both programs there are also buttons where you can select a vertex, edge, or face.  
+
+3DS 4 is from 1994.  Two 3D games from that year are Tekken and Donkey Kong Country. 
+ 
+I’m definitely thankful to be learning 3D modeling in 2019!  It’s really nice that now you can see everything you’re adding/changing in real time. 
+
+
 Devlog 02:
 
 Triangles are used instead of quads in 3D graphics due to simplicity.  Three points drawn in 3D space are the minimum to define a singular plane.  Four or more points can define more than one plane.  

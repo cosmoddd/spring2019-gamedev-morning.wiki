@@ -1,11 +1,11 @@
 ## Week 3: Messing Around In 3D Studio R4
-<br>Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?
+<br>_Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?_
 <br>The user likely made renders to see the changes made that were not reflected in the editor window. We do not have to do this because the editor shows our progress in real time, usually speaking.
-<br>Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities.
+<br>_Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities._
 <br>3DS 4 has Auto-Smoothing, a feature present in Blender. The mesh creation functions are, from what I can tell, similar, and many mesh-modifying features (Bevel, Extrude, etc.) are also present.
-<br>What year is 3DS 4 from? Google / name two 3D games from that year.
+<br>_What year is 3DS 4 from? Google / name two 3D games from that year._
 <br>It's from 1994; Earthbound and Super Metroid came out that year.
-<br>Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
+<br>_Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?_
 <br>I am, absolutely and without reprise, the latter.
 ## Week 2: 3D Graphics Crash Course
 <br>_Why do we rely on triangles instead of quads (squares) in 3D graphics?_

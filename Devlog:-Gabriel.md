@@ -1,3 +1,23 @@
+### **Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?**
+
+Renders has a pretty nasty lag where it takes a lot of time between making the changes and seeing the changes. 
+
+### **Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities.**
+
+Bevel, Lighting, and Extrude are all still present.
+
+### **What year is 3DS 4 from? Google / name two 3D games from that year.**
+
+1994. 
+
+### **Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?**
+
+No, god no. Please no. Never again.
+
+
+
+-
+
 ### **Why do we rely on triangles instead of quads (squares) in 3D graphics?**
 Triangles are efficient as with just 3 points, a plane can be drawn through them. It is the simplest form of a plane, and the simpler the mesh, the easier it is for the computer to render. 
 

@@ -1,3 +1,34 @@
+### Week 3_190219
+**- Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?**
+
+2:22 is to check silhouette, and 3:18 is to make sure that the lighting is in the right position. Nowadays 3D software has many real-time rendered features that give us enough perspective and texture to preview the outcome.
+
+**- Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities.**
+
+I was using Maya all the time, but I believe Blender and Maya share most fuctions. 
+Some Functions I noticed:
+ <br> - Create Curve/Line
+ <br> - Move Vertices
+ <br> - Revolve
+ <br> - Ortho view
+ <br> - Smoothing
+ <br> - Create Lightsource
+ <br> - Assign Materials/Shader
+
+
+**- What year is 3DS 4 from? Google / name two 3D games from that year.**
+
+1994
+Doom II (1994)
+Final Fantasy VI (1994)
+
+**- Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?**
+
+Definitely in 2018(2019). Although I am always overwhelmed by the volume of content of 3D software I've used, I know that there's very likely an easier way to do certain things as long as I do research. And 3D software nowadays saves so much time for artists on repetitive process, so that people can create more stunning work.
+
+
+---
+
 ### Week 2_190212
 **- Why do we rely on triangles instead of quads (squares) in 3D graphics?**
 

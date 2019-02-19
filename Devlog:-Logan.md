@@ -1,3 +1,25 @@
+## Week 3: 3D Studio R4
+
+> Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?
+
+My guess would be so that the user can view the model they're creating, since they don't have the luxury of viewing the rendered model real time. Blender, luckily, does give us that luxury, and that's why we don't have to render the object as much.
+
+> Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities.
+
+From what I see you can:
+- Create a light
+- Create basic shapes
+- Assign a material to the object
+- Move the camera
+
+> What year is 3DS 4 from? Google / name two 3D games from that year.
+
+The 3Ds 4 came out in 1994, with some notable 3D games being System Shock and Elder Scrolls: Arena
+
+> Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
+
+Learning 3D back then just seemed really cumbersome. Thank god I'm learning it now, although it doesn't make it entirely easier. At least we don't have the annoying clicking sounds.
+
 ## Week 2: 3D Graphics
 
 > Why do we rely on triangles instead of quads (squares) in 3D graphics?

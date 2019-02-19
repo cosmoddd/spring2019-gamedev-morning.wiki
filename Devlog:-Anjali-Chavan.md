@@ -2,13 +2,19 @@
 
 _*Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?_
 
+We are able to see what a rendered object would look like in real time using modern software.
+
 _*Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities._
+
+Functionalities such as beveling, smoothing, and rotating are in both programs.
 
 _*What year is 3DS 4 from? Google / name two 3D games from that year._
 
 1994 / Doom II & Super Metroid
 
 _*Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?_
+
+I'm glad I am learning 3D now. I think it is a huge privilege to have precedents set before us and not having to test things out for the first time. Especially because I find 3D difficult, I am glad that our technology is more intuitive and many tutorials and resources are available.
 
 **Week 2 // 3D Graphics: Crash Course**
 

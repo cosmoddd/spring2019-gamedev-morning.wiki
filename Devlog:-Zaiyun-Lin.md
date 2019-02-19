@@ -1,6 +1,6 @@
 DEVLOG 03:
 The user renders it to get an idea of the look of glass. Nowadays, Blender and faster GPU allow us to render the object in real time(probably only partially rendered).<br>
-Material, light,camera<b>
+Material, light,camera<br>
 2011,Call of Duty: Modern Warfare 3,Portal 2<br>
 **3ds4 came out in 1994, not 2011.**
 <br>

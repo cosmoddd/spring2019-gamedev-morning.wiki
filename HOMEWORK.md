@@ -37,7 +37,6 @@ add links to Rube Goldberg WebGL players below here
 <br>[Eleanor's Neon Ball](https://jiaxi-yang.itch.io/eleanors-neon-ball)
 <br>[rue's-- wait parker is that 翔べ! ガンダム you cannot do this to me](https://occult.itch.io/blenderproject2)
 <br>[Rilee's Lamberg Machine](https://rileehorowitz.itch.io/rube-lameberg)
-<br>[Anjali Tried](https://anjalic.itch.io/rube-goldberg)
 <br>[Gabe's "Please Don't Click This"](https://productofboredom.itch.io/rube-goldberg)
 <br>[Ballin' Colin's Ruby Gold Machine](https://ballin-colin.itch.io/ruby-gold)
 <br>[Annamaria's Attempt](https://annamariakoshy.itch.io/rube-goldberg-exercise)

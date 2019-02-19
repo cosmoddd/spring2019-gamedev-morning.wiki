@@ -36,6 +36,7 @@ add links to Rube Goldberg WebGL players below here
 <br>[Parker's Inner Shame](https://thenerdgiant.itch.io/rube-goldburg)
 <br>[Eleanor's Neon Ball](https://jiaxi-yang.itch.io/eleanors-neon-ball)
 <br>[rue's-- wait parker is that 翔べ! ガンダム you cannot do this to me](https://occult.itch.io/blenderproject2)
+<br>[Rilee's Lamberg Machine](https://rileehorowitz.itch.io/rube-lameberg)
 
 ***
 # WEEK 2 homework, due Monday February 11th, 11:59pm

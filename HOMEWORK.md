@@ -19,6 +19,7 @@
 
 ***
 add links to Rube Goldberg WebGL players below here
+<br>[Zaiyun EarMassage](https://linzaiyun.itch.io/rubegoldbergexplosion)
 ***
 *** EXAMPLES
  - Connor: https://connor-allen-kilpatrick.itch.io/rube-goldberg-night-of-fire

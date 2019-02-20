@@ -1,5 +1,5 @@
 ## 2/19/2019：
->Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?
+> Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?
 
 In my perspective, because 3DS cannot show an in-progress work while building. Therefore, user has to check from time to time so that there is no mistake made into the object. Today, technology is so powerful and advance that user does not need to put that much for on just to render to show an unfinished object. 
 

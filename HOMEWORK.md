@@ -1,4 +1,20 @@
+***
 
+# WEEK 4: MIDTERM MILESTONE 1, due Monday February 25th at 9pm
+### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
+- which of Michael Brough's steps seem most important to you? why?
+- so... what is your midterm game concept? (2-3 sentences maximum)
+- what will happen in it? how big will your game world be? can you build all that?
+- what will be hard to make? foresee any difficulties? what do you need to learn to do?
+
+### prototype player movement, camera, and mechanic (with basic test level)
+- you have learned how to make third person and first person games; choose one
+- build a simple test level, it's OK if it's just gray boxes
+- **AVOID WORKING IN BLENDER**, don't do your artpass yet, **focus on prototyping your game functionality**
+- from now on, you must also link to your GitHub repo... [read the Git guide](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/TUTORIAL---Tell-Me-How-To-GIT--(work-in-progress))
+
+***
+add links to prototype WebGL player **and your GitHub repo** below here...
 ***
 
 # WEEK 3 HOMEWORK, due Monday 9PM

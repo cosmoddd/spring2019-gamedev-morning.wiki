@@ -1,3 +1,30 @@
+**Devlog: C'mon and Jam**
+
+2/20/19
+
+_which of Michael Brough's steps seem most important to you? why?_
+
+Besides everything, Tying stuff all together is a really good way to reuse resources. It can be defeating knowing that something I worked on just doesn't work, but being able to salvage it makes it still wroth it.
+
+_so... what is your midterm game concept? (2-3 sentences maximum)_
+
+My Midterm concept is "The Beginner's Guide but focused on the cleaning minigame". As Cirneg, the player goes around trying to clean up their home, trying to find and fix every and all messes they can find. 
+
+_what will happen in it? how big will your game world be? can you build all that?_
+
+The game world be made indoors. Modeling a whole indoor area isn't easy at all, but I feel the more boxed in shape will help me out. If I can make it big enough, then I can make the most of out it as the core loop (finding the mess, fixing it, finding the mess) is simple enough to fill up space.
+
+I want to have a climax that takes place in another location (the subway station) but who knows!
+
+what will be hard to make? foresee any difficulties? what do you need to learn to do?
+
+I'll just make a list
+* 3D Modeling specifics
+* Changing audio tracks 
+* Not only the story, but how it will play out
+* Not being edgy, lol
+*I'll put more as I think of em
+
 **Devlog 3:D**
 
 2/13/19

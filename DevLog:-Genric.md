@@ -16,7 +16,7 @@ The game world be made indoors. Modeling a whole indoor area isn't easy at all, 
 
 I want to have a climax that takes place in another location (the subway station) but who knows!
 
-what will be hard to make? foresee any difficulties? what do you need to learn to do?
+_what will be hard to make? foresee any difficulties? what do you need to learn to do?_
 
 I'll just make a list
 * 3D Modeling specifics

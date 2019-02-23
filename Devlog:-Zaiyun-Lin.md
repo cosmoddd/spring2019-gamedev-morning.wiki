@@ -1,7 +1,13 @@
+DEVLOG 04:
+Step one is the most useful step for me. Because it gives me an efficient way to come up with a concept.
+My concept is an fps game like Super Hot plus COD training room, without proper enemies (because there are hard to make).
+My game is a training room in which player shoot targets and some flying projectiles. It will be small but compact.
+Make the time slower should be hard, and also the gameplay design is going to be hard.
+
 DEVLOG 03:
 The user renders it to get an idea of the look of glass. Nowadays, Blender and faster GPU allow us to render the object in real time(probably only partially rendered).<br>
 Material, light,camera<br>
-2011,Call of Duty: Modern Warfare 3,Portal 2<br>
+1994 2<br>
 **3ds4 came out in 1994, not 2011.**
 <br>
 I am thankful that I am learning 3D modeling in 2018. Advancement of technology enables us to model faster and freer. 

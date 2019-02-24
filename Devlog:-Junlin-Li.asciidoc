@@ -1,3 +1,24 @@
+## 2/26/2019:
+
+> which of Michael Brough's steps seem most important to you? why?
+
+In my opinion, keep developing the game is the most important step for me. Even though it might be a stupid idea, keep developing will definitely bring the concept to a place that you don't expect. 
+
+> so... what is your midterm game concept? (2-3 sentences maximum)
+
+A third person platformer game about jumping.
+
+> what will happen in it? how big will your game world be? can you build all that?
+
+There will be a character try to run and jump to avoid traps and run away from the tsunami( or something else). I also want to do camera change in my game. It won't be a big game, just a fast mini game. If I can make my time management right I can probably build all that.
+
+> what will be hard to make? foresee any difficulties? what do you need to learn to do?
+
+Animation, and fluent camera change. Of course, some effect are also hard to make in my opinion. Jumping might be annoying to deal with as well.
+
+
+
+
 ## 2/19/2019：
 > Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?
 

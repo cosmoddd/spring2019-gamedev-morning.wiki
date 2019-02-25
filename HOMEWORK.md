@@ -16,6 +16,7 @@
 ***
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
+<br>[Parker's Code Works!](https://thenerdgiant.itch.io/auto-bio-prototype) <br>[my nasty git](https://github.com/parkercrandell/AutobioGame)
 
 # WEEK 3 HOMEWORK, due Monday 9PM
 

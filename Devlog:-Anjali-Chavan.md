@@ -5,7 +5,7 @@ Dropping the original concept. It is a very familiar step as I have had to do th
 
 _*so... what is your midterm game concept? (2-3 sentences maximum)_
 
-My concept is a calming game about catching fireflies. No points or goal, just to create a feeling and mood with hopefully pleasing aesthetics. 
+My concept is a calming game about catching fireflies, as that is one of the activities I loved most as a child. No points or goal, just to create a feeling and mood with hopefully pleasing aesthetics. 
 
 _*what will happen in it? how big will your game world be? can you build all that?_
 

@@ -1,10 +1,25 @@
+### **which of Michael Brough's steps seem most important to you? why?**
+"Start with the smallest thing that the player does regularly in the game. If they're mostly moving a character around, then that. The core interaction. Code it." 
+This may just be me, but I really struggle with breaking down large or imposing tasks into something approachable, so having this so plainly stated like this is really empowering. I can see how people get caught up on all the larger details of the world without ever really broaching development.
+
+### **so... what is your midterm game concept? (2-3 sentences maximum)**
+The idea I had was a game that sort of focuses on the struggles I have with anxiety, and methods of dealing with it. The game world is a cage, and the challenges faced are bigger-than-life representations of struggles I and other people go through. The challenges are mostly puzzle and narrative based: for example, a pill sorting minigame that gets more difficult each time the character gets a new prescription, or a 
+
+### **what will happen in it? how big will your game world be? can you build all that?**
+Players will explore a series of chambers or perhaps islands in what appears to be a dead or dormant section of a person's mind. Each area is locked up with a specific anxiety or insecurity, and players must untangle them head on to improve the health of the brain while learning more about the characters. The scale of this could be pretty big, but I think I'm going to limit it to 3 chambers, at the most. I don't think I will have a problem with writing dialogue or implementing dialogue in Unity, but designing two or three different puzzles could be difficult. 
+
+### **what will be hard to make? foresee any difficulties? what do you need to learn to do?**
+I'm not super talented at art, so I will probably go with a minimal visual style, a sea of darkness within which these "islands" of anxiety appear, floating in nothingness; flickering lights and shadows. I think the biggest element of this game I need to learn for is audio design; I'm not proficient in audio design software or how to effectively work with it in unity, but I think that this concept screams out for a claustrophobic sound design; muffled breathing, buzzling, the creaking of wood, etc.
+
+***
+
 ### **Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?**
 
-Because there was a pretty significant process going on. Renders has a pretty nasty lag where it takes a lot of time between making the changes and seeing the changes. 
+Because there was a pretty significant process going on. Renders has a pretty nasty lag where it takes a lot of time between making the changes and seeing the changes. I can't imagine how much longer development must've taken back in ye olden days with this software, but I guess it evened out with the quality of models they were tasked to produce.
 
 ### **Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities.**
 
-Bevel, Lighting, and Extrude are all still present.
+Bevel, Lighting, and Extrude are all still present. 
 
 ### **What year is 3DS 4 from? Google / name two 3D games from that year.**
 
@@ -12,7 +27,7 @@ Bevel, Lighting, and Extrude are all still present.
 
 ### **Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?**
 
-No, god no. Please no. 
+No, god no. Please no. This looks absolutely awful and I deeply appreciate the conveniences of Blender and other 3d modeling software like Maya.
 
 ***
 

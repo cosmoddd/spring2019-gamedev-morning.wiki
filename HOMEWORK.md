@@ -18,8 +18,8 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 ***
 <br>[Parker's Code Works!](https://thenerdgiant.itch.io/auto-bio-prototype) [my nasty git](https://github.com/parkercrandell/AutobioGame)
 <br>[Gabe's "Fun with Capsules"](https://thisismyclasspage.itch.io/perspective-game) [my github](https://github.com/GabrielGroenendaal/PerspectiveGame)
-
-[A Genric Elazegui "Game"](https://dataecto.itch.io/prototype-autobiogame)&&[A Genric Elazegui Git](https://github.com/dataEcto/int-midterm)
+<br>[Annamaria's Gray and White Boxes](https://annamariakoshy.itch.io/midterm-prototype) and [Repository](https://github.com/akoshy21/gamedev_midterm2019)
+<br>[A Genric Elazegui "Game"](https://dataecto.itch.io/prototype-autobiogame)&&[A Genric Elazegui Git](https://github.com/dataEcto/int-midterm)
 
 # WEEK 3 HOMEWORK, due Monday 9PM
 

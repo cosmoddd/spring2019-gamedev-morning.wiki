@@ -1,3 +1,18 @@
+### 2/25/2019
+**DEVLOG 4 - _how to do a game jam_**
+> Which of Michael Brough's steps seem most important to you? Why?
+
+Tying everything together (step 7) is incredibly important to me because it's what really makes a game seem cohesive and thus like a real game and not just a project or game jam game. It's the loose ends that I tend to be most critical of when I have a project I've done for school or something like it, and making sure everything just is wrapped up, even if it's in a way that doesn't make total sense or is a sort of hack of a better way of doing things can make the game feel so much better.
+>What is your midterm game concept? (2-3 sentences maximum)
+
+My midterm concept is a game about driving through traffic with a bus, but in the idealistic way of getting through it to your destination (maybe exit off the highway) through any means necessary - plowing into other cars, going off-road, all of it would be fair game.
+>What will happen in it? How big will your game world be? Can you build all that?
+
+You'll drive around a bus, using a tank controller, through a highway with other (slow) moving vehicles. The bus will be able to push over other vehicles and break through, but the ultimate goal of the game is to get to your exit before the timer ends. The game world will just be one stretch of highway, so I think I could definitely build all of it.
+>What will be hard to make? Any foreseeable difficulties? What do you need to learn to do?
+
+The hardest things to do would probably be fine-tuning the movement system, making sure the other vehicles' movement patterns are appropriate (ie, they stay in the lanes and move slowly, use signals, etc), and creating a system for managing and tracking damage done to vehicles and parts of the map.
+***
 ### 2/18/2019
 **DEVLOG 3 - _3DS 4_**
 > Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?

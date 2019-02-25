@@ -1,3 +1,20 @@
+**Week 4 // Messing Around in 3D Studio R4**
+_*which of Michael Brough's steps seem most important to you? why?_
+
+Dropping the original concept. It is a very familiar step as I have had to do this on most of the games I have worked on so far. 
+
+_*so... what is your midterm game concept? (2-3 sentences maximum)_
+
+My concept is a calming game about catching fireflies. No points or goal, just to create a feeling and mood with hopefully pleasing aesthetics. 
+
+_*what will happen in it? how big will your game world be? can you build all that?_
+
+The core mechanic will just be catching fireflies in a backyard. The game is non-linear and the player can explore for however long/wherever. As it is non-linear I hope I can build a setting that is both large enough to explore but small enough to complete in time. 
+
+_*what will be hard to make? foresee any difficulties? what do you need to learn to do?_
+
+As my game concept is very simple, I foresee creating the proper mood being difficult. On top of this, all of the programming difficulties I will come across as I have a vision for the game's aesthetics that I may not be able to create. 
+
 **Week 3 // Messing Around in 3D Studio R4**
 
 _*Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?_

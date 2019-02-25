@@ -1,3 +1,15 @@
+## Homework Week Four - How to do a game jam
+### which of Michael Brough's steps seem most important to you? why?
+number 6, dropping your original concept has been my main experience, I haven't made many full games yet, mostly prototypes, but last year in game dev, about halfway through the process of making my game I started to hate it and lost all motivation to finish it. I had to come back and rearrange all the parts so that they worked, it wasn't what I originally had wanted but it worked in the end. 
+### so... what is your midterm game concept? (2-3 sentences maximum)
+I want to make an online shop game, specifically a toy shop. I want you to receive orders online, and make the toy, and then mail it. 
+
+that's all really simple and easily accomplished, but I have lots of ideas to expand on it, and ill fit as many as I can. Maybe a hunger/sleep aspect. Maybe other game options on the computer, like a funny online dating site. and the kind of toys you can make could be unlimited. I just want to get the basics in and add as I go. it's likely I will only get the basics in and never finish anything else. 
+### what will happen in it? how big will your game world be? can you build all that?
+id like to limit the world to just your shop, maybe that's attached to a house. I think that's a reasonable scope. in terms of what "happens" id like the player to receive emails for toy orders from funny characters and suspicious characters too. some element of choosing who you sell to, and getting to interact(lightly) with characters through the emails. You wont get to type your own response and chat with them, not that elaborate, but maybe a selection from a couple responses. not sure yet.    
+### what will be hard to make? foresee any difficulties? what do you need to learn to do?
+raycasting for one. majorly. and animate. i have no idea how to do that. thats my biggest concern. coding systems will be the easier part for me. Im concerned about making the computer scene, not sure if it should be a 3d text browser or all done in UI. if i pick the wrong one i might have to redo everything.
+
 ## Homework Week Three
 ###  Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?
 

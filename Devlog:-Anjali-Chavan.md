@@ -1,4 +1,5 @@
-**Week 4 // Messing Around in 3D Studio R4**
+**Week 4 // Game Jam**
+
 _*which of Michael Brough's steps seem most important to you? why?_
 
 Dropping the original concept. It is a very familiar step as I have had to do this on most of the games I have worked on so far. 
@@ -14,6 +15,8 @@ The core mechanic will just be catching fireflies in a backyard. The game is non
 _*what will be hard to make? foresee any difficulties? what do you need to learn to do?_
 
 As my game concept is very simple, I foresee creating the proper mood being difficult. On top of this, all of the programming difficulties I will come across as I have a vision for the game's aesthetics that I may not be able to create. 
+
+*strong concept, rooted in personal experience.  reminds me of Owen Bell's Mendel*.  https://store.steampowered.com/app/899340/Mendel/
 
 **Week 3 // Messing Around in 3D Studio R4**
 

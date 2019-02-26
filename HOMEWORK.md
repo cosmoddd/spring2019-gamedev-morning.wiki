@@ -23,7 +23,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <br>[Logan's Lukewarm Hookshot McHoward](https://salty68.itch.io/hook-shot-mcscoob) and [Github Gulliver](https://github.com/salty58/Midterm-Project)
 <br>[Zaiyun SuperHot](https://linzaiyun.itch.io/fps) and [Github](https://github.com/zaiyun/midterm_fps)
 <br>[Luke's Got Things To Say About AirPorts](https://linzaiyun.itch.io/rubegoldbergexplosion) and you should [Git Gud](https://github.com/LBrockmann/AirportAnarchy)
-<br>[Anjali's Firefly Forest](https://anjalic.itch.io/midterm-test-1) | [Anjali's Git](https://github.com/anjaliic/IntGameDev_Midterm)
+<br>[Anjali's Firefly Forest](https://anjalic.itch.io/midterm-test-1) | [Git](https://github.com/anjaliic/IntGameDev_Midterm)
 <br>[Colin's river of sound](https://ballin-colin.itch.io/river-of-sound-1) and [github](https://github.com/ColinH131/Midterm-start)
 <br>[Rilee's Platformer Playground](https://rileehorowitz.itch.io/autobiographical-game) and the [Repository](https://github.com/ClandestineBoy/Autobiographical-Project)
 <br>[Winlyn tried](https://cynrael.itch.io/midterm-pt-1) and [Repo](https://github.com/cynrael/Midterm-Project)

@@ -2,7 +2,7 @@
 "Start with the smallest thing that the player does regularly in the game. If they're mostly moving a character around, then that. The core interaction. Code it." 
 This may just be me, but I really struggle with breaking down large or imposing tasks into something approachable, so having this so plainly stated like this is really empowering. I can see how people get caught up on all the larger details of the world without ever really broaching development.
 
-** There are days when I open Unity and I'm like 'I can't even...' but then I look at my Trello board and it totally brings me back to my center me.  Breaking down big tasks into manageable chunks is absolutely essential in this practice, **
+**There are days when I open Unity and I'm like 'I can't even...' but then I look at my Trello board and it totally brings me back to my center me.  Breaking down big tasks into manageable chunks is absolutely essential in this practice.**
 
 ### **so... what is your midterm game concept? (2-3 sentences maximum)**
 The idea I had was a game that sort of focuses on the struggles I have with anxiety, and methods of dealing with it. The game world is a cage, and the challenges faced are bigger-than-life representations of struggles I and other people go through. The challenges are mostly puzzle and narrative based: for example, a pill sorting minigame that gets more difficult each time the character gets a new prescription, or a 

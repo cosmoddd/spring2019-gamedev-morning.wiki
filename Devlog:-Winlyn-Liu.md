@@ -1,6 +1,6 @@
 Devlog 04:
 
-The step that seems most important to me is step 7, tying everything together.  There’s so many things that go into a game and I feel like that’s the step where everything  really comes together and forms a more cohesive unity rather than parts here and there.  
+The step that seems most important to me is step 7, tying everything together.  There’s so many things that go into a game and I feel like that’s the step where everything  really comes together and forms a more cohesive unit rather than parts here and there.  
 
 My midterm game concept is basically a kid running around their backyard trying to catch all sorts of bugs.  
 The game will be in a backyard, with plenty of grass, trees, and various plants.  A variety of bugs will be scattered around, hiding in different places.  

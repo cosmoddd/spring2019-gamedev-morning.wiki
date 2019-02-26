@@ -26,6 +26,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <br>[Anjali's Git](https://github.com/anjaliic/IntGameDev_Midterm)
 <br>[Colin's river of sound](https://ballin-colin.itch.io/river-of-sound-1) and [github](https://github.com/ColinH131/Midterm-start)
 <br>[Rilee's Platformer Playground](https://rileehorowitz.itch.io/autobiographical-game) and the [Repository](https://github.com/ClandestineBoy/Autobiographical-Project)
+<br>[Winlyn tried](https://cynrael.itch.io/midterm-pt-1) and [Repo](https://github.com/cynrael/Midterm-Project)
 
 # WEEK 3 HOMEWORK, due Monday 9PM
 

@@ -25,6 +25,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <br>[Luke's Got Things To Say About AirPorts](https://linzaiyun.itch.io/rubegoldbergexplosion) and you should [Git Gud](https://github.com/LBrockmann/AirportAnarchy)
 <br>[Anjali's Git](https://github.com/anjaliic/IntGameDev_Midterm)
 <br>[Colin's river of sound](https://ballin-colin.itch.io/river-of-sound-1) and [github](https://github.com/ColinH131/Midterm-start)
+<br>[Rilee's Platformer Playground](https://rileehorowitz.itch.io/autobiographical-game) and the [Repository](https://github.com/ClandestineBoy/Autobiographical-Project)
 
 # WEEK 3 HOMEWORK, due Monday 9PM
 

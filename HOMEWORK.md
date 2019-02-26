@@ -21,6 +21,8 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <br>[Annamaria's Gray and White Boxes](https://annamariakoshy.itch.io/midterm-prototype) and [Repository](https://github.com/akoshy21/gamedev_midterm2019)
 <br>[A Genric Elazegui "Game"](https://dataecto.itch.io/prototype-autobiogame)&&[A Genric Elazegui Git](https://github.com/dataEcto/int-midterm)
 <br>[Logan's Lukewarm Hookshot McHoward](https://salty68.itch.io/hook-shot-mcscoob) and [Github Gulliver](https://github.com/salty58/Midterm-Project)
+<br>[Zaiyun SuperHot](https://linzaiyun.itch.io/fps) and [Github Gulliver](https://github.com/zaiyun/midterm_fps)
+
 
 # WEEK 3 HOMEWORK, due Monday 9PM
 

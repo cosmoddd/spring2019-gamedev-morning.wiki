@@ -1,3 +1,21 @@
+## Week 4: Game Jam
+
+>Which of Michael Brough's steps seem most important to you? why?
+
+I would say Step 6 is most important to me. When working on a Game Jam with intense time constraints, it's probably wise to lower your expectations of the game. Doing it sooner than later will also make the rest of the project less stressful.
+
+>So... what is your midterm game concept? (2-3 sentences maximum)
+
+My midterm game concept is about a guy who swings around on a grapple hook reaching high heights and stuff. A heist might be involved, or maybe a mountain climb.
+
+>What will happen in it? how big will your game world be? can you build all that?
+
+As said before, the player might have to do a heist or climb a treacherous mountain of some kind. This all depends if I have the skills to make it happen.
+
+>What will be hard to make? foresee any difficulties? what do you need to learn to do?
+
+I would probably say that the hardest thing to make would be the grapple itself and how to make it work functionally. That, along with other obstacles, is what I foresee to be a challenge. To overcome these challenges, I need to learn how to make a proper grapple hook than the one I have.
+
 ## Week 3: 3D Studio R4
 
 > Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?

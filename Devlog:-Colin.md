@@ -20,3 +20,10 @@ the painters algorithm starts 'drawing' from back to front or farthest to neares
 The physical surface is my desk, it's surface normal is facing up towards the ceiling because thats the perpendicular angle to the surface of a polygon that would comprise that space in vector3
 
 A part of the video where I thought: "wtf is that, why would you do that?" would have to be where the video lady called out us game designers here
+
+
+2/25 the step that seems the most important to me is to focus on the core element and make it good because it is what the player will spend their time doing.
+
+my midterm game, is based on the player moving a boat-like object and hitting walls that will make sound corresponding to how fast the player hit it. with maybe 2 or 3 various sounds and each variation will allow a lot of complexity with sound. it will either utilize samples I'll create or a unity synthesizer.
+
+The game world won't be too big, I have to limit my scope to allow for me to create a good core aspect. the hardest aspect by far will be integrating audio with physics and having everything feel natural.

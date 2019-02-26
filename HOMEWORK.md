@@ -23,6 +23,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <br>[Logan's Lukewarm Hookshot McHoward](https://salty68.itch.io/hook-shot-mcscoob) and [Github Gulliver](https://github.com/salty58/Midterm-Project)
 <br>[Zaiyun SuperHot](https://linzaiyun.itch.io/fps) and [Github](https://github.com/zaiyun/midterm_fps)
 <br>[Luke's Got Things To Say About AirPorts](https://linzaiyun.itch.io/rubegoldbergexplosion) and you should [Git Gud](https://github.com/LBrockmann/AirportAnarchy)
+<br>[Anjali's Git](https://github.com/anjaliic/IntGameDev_Midterm)
 
 # WEEK 3 HOMEWORK, due Monday 9PM
 

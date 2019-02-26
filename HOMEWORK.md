@@ -28,6 +28,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <br>[Rilee's Platformer Playground](https://rileehorowitz.itch.io/autobiographical-game) and the [Repository](https://github.com/ClandestineBoy/Autobiographical-Project)
 <br>[Winlyn tried](https://cynrael.itch.io/midterm-pt-1) and [Repo](https://github.com/cynrael/Midterm-Project)
 <br>[Kate Broke Unity](https://crownella.itch.io/the-camera-movement-is-good-but-thats-about-it) and [this](https://github.com/crownella/ToyStore)
+<br>[Eleanor's Myopia Crisis](https://jiaxi-yang.itch.io/intergamedev-midterm) and [Repo](https://github.com/JXIIyang/AutobiographicProject)
 
 # WEEK 3 HOMEWORK, due Monday 9PM
 

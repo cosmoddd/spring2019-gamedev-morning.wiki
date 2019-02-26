@@ -27,7 +27,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <br>[Colin's river of sound](https://ballin-colin.itch.io/river-of-sound-1) and [github](https://github.com/ColinH131/Midterm-start)
 <br>[Rilee's Platformer Playground](https://rileehorowitz.itch.io/autobiographical-game) and the [Repository](https://github.com/ClandestineBoy/Autobiographical-Project)
 <br>[Winlyn tried](https://cynrael.itch.io/midterm-pt-1) and [Repo](https://github.com/cynrael/Midterm-Project)
-<br>[Kate Broke Unity](https://crownella.itch.io/the-camera-movement-is-good-but-thats-about-it) and [Repo](https://github.com/crownella/ToyStore)
+<br>[Kate Broke Unity](https://crownella.itch.io/the-camera-movement-is-good-but-thats-about-it) and [this](https://github.com/crownella/ToyStore)
 
 # WEEK 3 HOMEWORK, due Monday 9PM
 

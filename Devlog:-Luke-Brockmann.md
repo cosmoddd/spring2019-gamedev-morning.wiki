@@ -1,3 +1,10 @@
+Week 4 HomeWork
+----------------------
+1. I actually found his second step to be the most helpful and for an unusual reason. The average game jammer tends to go too big and makes something way out of scope for the project. I have the opposite problem and often don't believe something is feasible even when I'm assured it is. I need to believe that a game is a reality and possible when I go into it and then reduce the scope if needed, rather than underselling me and my team from the start. 
+2. My game project is called Airport Anarchy. It's a silly game about waiting for your bag after a day-long flight and the feeling of being hit by a wall of luggage that isn't yours. The game starts off simple and boring, letting the player explore the space and slowly reaches insanely chaotic. 
+3. The main thing in the game is the random spawning and increasing rate of bags coming from the conveyor belt. The space will be small so I can actually make it look good but the player will hopefully be able to explore a little bit. 
+4. The two hardest parts of my game are the conveyor belt and the grab mechanic. Both of which aren't essential to the games functionings so I've set them as stretch goals. However, I feel they would really make the game feel alive and more than just a midterm project, they're just extremely difficult things to execute with my skill. 
+
 Week 3 HomeWork
 ----------------------
 1. He has to create renders to actually see the object as a surface in 3D studio. In modern-day programs such as Blender the surface is constantly rendering previews and materials can be shown simply by switching render modes so it's much easier to see what the object looks like in physical space. 

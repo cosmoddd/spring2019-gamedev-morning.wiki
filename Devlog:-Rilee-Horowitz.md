@@ -1,3 +1,7 @@
+HW 4
+
+I think the most important of Michael Brough's steps are those that entail recognizing the true quality of your work, and being willing to cut things out or merge concepts together. i think it's extremely important to be malleable when it comes to what kind of game I'm making. My game concept is a 3D platformer about making your way down a rocky outcropping at the beach (or climbing trees, I haven't fully decided yet). Either way the core mechanics will remain the same, jumping between platforms and some kind of wall jumping. The world won't be super big, just a single level of the platformer. I think the hardest part will be to get the jump constraints correct; getting it to really feel good.
+
 HW 3
 
 I think the user makes renders to preview what the object looks like after the changes they've made. The first one was right after they fully made the cup, and the second was after they adjusted the lighting. We don't make renders with blender because we can just flip into render mode and see the preview.

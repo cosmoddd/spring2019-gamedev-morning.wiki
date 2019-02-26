@@ -1,3 +1,21 @@
+### Week 4_190225
+**- which of Michael Brough's steps seem most important to you? why?**
+
+For me, the most important step is 7, tying all hanging threads together with something simple. I always appreciate the workflow of finishing something first and building upon the existing project, rather than going for too great a scope and not finishing anything. For most of the time, there's a simpler substitute for my original idea, which is not only easier for me to develop within a short period of time, but also (in most case) easier for players to comprehend.
+
+
+**- so... what is your midterm game concept? (2-3 sentences maximum)**
+An fps combining with treasure hunt (resource collection). Player's sight is gradually blurring without finding new contact lenses in the map.
+
+**- what will happen in it? how big will your game world be? can you build all that?**
+not big, I am thinking about procedurally generating the level so that there would be variations each time the player plays. I am going to start with primitives and see if I have time to replace them after the mechanics are done.
+
+
+**- what will be hard to make? foresee any difficulties? what do you need to learn to do?**
+For now, I don't foresee anything beyond my capability, but things happen.
+
+---
+
 ### Week 3_190219
 **- Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?**
 

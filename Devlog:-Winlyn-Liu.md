@@ -1,3 +1,13 @@
+Devlog 04:
+
+The step that seems most important to me is step 7, tying everything together.  There’s so many things that go into a game and I feel like that’s the step where everything  really comes together and forms a more cohesive unity rather than parts here and there.  
+
+My midterm game concept is basically a kid running around their backyard trying to catch all sorts of bugs.  
+The game will be in a backyard, with plenty of grass, trees, and various plants.  A variety of bugs will be scattered around, hiding in different places.  
+
+I want to make some sort of inventory system where you can see what kinds of bugs you’ve caught and I think that’ll be a challenge for me.  Making all the models will also be hard.  
+
+
 Devlog 03:
 
 I think the user makes renders at 2:22 and 3:18 so that they can see the model that they’ve made more clearly.  3DS 4’s editor seems to only allow looking at the object in a wireframe mode.  We don’t regularly made renders when working in blender today because we can actively see changes being made as well as what the final product looks like.

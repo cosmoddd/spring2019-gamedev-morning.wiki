@@ -2,14 +2,18 @@
 "Start with the smallest thing that the player does regularly in the game. If they're mostly moving a character around, then that. The core interaction. Code it." 
 This may just be me, but I really struggle with breaking down large or imposing tasks into something approachable, so having this so plainly stated like this is really empowering. I can see how people get caught up on all the larger details of the world without ever really broaching development.
 
+** There are days when I open Unity and I'm like 'I can't even...' but then I look at my Trello board and it totally brings me back to my center me.  Breaking down big tasks into manageable chunks is absolutely essential in this practice, **
+
 ### **so... what is your midterm game concept? (2-3 sentences maximum)**
 The idea I had was a game that sort of focuses on the struggles I have with anxiety, and methods of dealing with it. The game world is a cage, and the challenges faced are bigger-than-life representations of struggles I and other people go through. The challenges are mostly puzzle and narrative based: for example, a pill sorting minigame that gets more difficult each time the character gets a new prescription, or a 
 
 ### **what will happen in it? how big will your game world be? can you build all that?**
-Players will explore a series of chambers or perhaps islands in what appears to be a dead or dormant section of a person's mind. Each area is locked up with a specific anxiety or insecurity, and players must untangle them head on to improve the health of the brain while learning more about the characters. The scale of this could be pretty big, but I think I'm going to limit it to 3 chambers, at the most. I don't think I will have a problem with writing dialogue or implementing dialogue in Unity, but designing two or three different puzzles could be difficult. 
+Players will explore a series of chambers or perhaps islands in what appears to be a dead or dormant section of a person's mind. Each area is locked up with a specific anxiety or insecurity, and players must untangle them head on to improve the health of the brain while learning more about the characters. The scale of this could be pretty big, but I think I'm going to limit it to 3 chambers **(I was just going to suggest 3 chambers.)**, at the most. I don't think I will have a problem with writing dialogue or implementing dialogue in Unity, but designing two or three different puzzles could be difficult. 
 
 ### **what will be hard to make? foresee any difficulties? what do you need to learn to do?**
 I'm not super talented at art, so I will probably go with a minimal visual style, a sea of darkness within which these "islands" of anxiety appear, floating in nothingness; flickering lights and shadows. I think the biggest element of this game I need to learn for is audio design; I'm not proficient in audio design software or how to effectively work with it in unity, but I think that this concept screams out for a claustrophobic sound design; muffled breathing, buzzling, the creaking of wood, etc.
+
+**Good proposal!**
 
 ***
 

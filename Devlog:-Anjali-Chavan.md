@@ -16,7 +16,7 @@ _*what will be hard to make? foresee any difficulties? what do you need to learn
 
 As my game concept is very simple, I foresee creating the proper mood being difficult. On top of this, all of the programming difficulties I will come across as I have a vision for the game's aesthetics that I may not be able to create. 
 
-*strong concept, rooted in personal experience.  reminds me of Owen Bell's Mendel*.  https://store.steampowered.com/app/899340/Mendel/
+**strong concept, rooted in personal experience.  reminds me of Owen Bell's Mendel.  in that game you're just walking around planting stuff, but it's great for that.**.  https://store.steampowered.com/app/899340/Mendel/
 
 **Week 3 // Messing Around in 3D Studio R4**
 

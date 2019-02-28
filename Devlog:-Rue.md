@@ -1,3 +1,11 @@
+## Week 4
+so... what is your midterm game concept? (2-3 sentences maximum)
+<br>I want to make a game that's about anxiety and/or depression because that's basically half my life. I guess like "comical depression" would be the mood phrase. I want to convey uselessness and anxiety through the setting.
+<br>what will happen in it? how big will your game world be? can you build all that?
+<br>I was just going to have the player walk through the world in a linear fashion, and have some mechanic relating to their phone and/or laptop (maybe FOV decreases and things get more decrepit/anxiety-inducing and the music goes dark when you don't check it for awhile)? I don't know much more than that.
+<br>what will be hard to make? foresee any difficulties? what do you need to learn to do?
+<br>I think creating a world that invokes anxiety would be my biggest challenge in terms of what I have to work with. I'll have to sketch out quite a few concepts and try to see what I can implement, before I can say anything for certain.
+
 ## Week 3: Messing Around In 3D Studio R4
 <br>_Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?_
 <br>The user likely made renders to see the changes made that were not reflected in the editor window. We do not have to do this because the editor shows our progress in real time, usually speaking.

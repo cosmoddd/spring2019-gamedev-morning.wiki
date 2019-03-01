@@ -1,5 +1,28 @@
 ***
 
+## MIDTERM MILESTONE 2, due Monday March 4th 9pm
+
+### devlog 5, read ["10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman](http://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/)
+- which of those 10 things resonates with you? why?
+- write a 100-150 word devlog entry about your midterm project
+     - what did you do last week?
+     - what are you going to do next? do you have any concerns?
+     - how do you feel about your progress so far?
+
+### iterate on your midterm prototype: start prototyping content / level / game world
+- finish your movement / input tuning; if you haven't prototyped all your mechanics, ASK FOR HELP ASAP
+- make a more complicated test level / game world now
+- start modeling the most important game-critical meshes in Maya now
+- don't forget to push / update your GitHub repo! 
+     - you just need to commit and push... see the [git guide](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/TUTORIAL---Tell-Me-How-To-GIT--(work-in-progress)) for help
+     - to **avoid losing credit on homework, you must push to your GitHub** anytime from before **Monday March 4th 9pm**
+
+***
+add links to prototype WebGL player **and your GitHub repo** below here...
+***
+<br>
+***
+
 # WEEK 4: MIDTERM MILESTONE 1, due Monday February 25th at 9pm
 ### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
 - which of Michael Brough's steps seem most important to you? why?

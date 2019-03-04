@@ -1,8 +1,8 @@
 **Week 5 // 10 Things I learned in One Year of Keeping a Devlog**
 
-_which of those 10 things resonates with you? why?_
+_* which of those 10 things resonates with you? why?_
 
-_midterm devlog:_
+_* midterm devlog:_
 
 **Week 4 // Game Jam**
 

@@ -1,3 +1,9 @@
+**Week 5 // 10 Things I learned in One Year of Keeping a Devlog**
+
+_*which of those 10 things resonates with you? why?_
+
+_*midterm devlog:_
+
 **Week 4 // Game Jam**
 
 _*which of Michael Brough's steps seem most important to you? why?_

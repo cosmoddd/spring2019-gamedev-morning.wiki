@@ -1,3 +1,22 @@
+### **which of those 10 things resonates with you? why?**
+"It feels like I'm trending in the right direction" and "I have a better idea of my progress" both resonate with my strongly as someone who often gets overwhelmed and struggles to approach big assignments. Being able to document the work I've completed and see in clear terms what I've accomplished makes it much easier to see where I'm going and feel better about myself, in general. It's the same reason I got into the habit of journaling. 
+
+### **write a 100-150 word devlog entry about your midterm project**
+Last week I put together the basic framework of the game using simple 3d objects in unity: A stage, the screens surrounding the stage, the audience stands, and the bubble where the actual gameplay takes place. The game mechanically functions as it did in the original prototype, but I've added a ticking time clock (although that's not playable yet). The main thing I feel like I need to work on now is getting the audio design correct. I've switched the design I came up with last week with something more "game-show" like, with an announcer and a jeering audience and so on. To that end, I need to create and implement a variety of sound effects, at least:
+* Audience Cheering
+* Audience Booing
+* Audience Gasping
+* Audience Clapping
+* Announcer Introducing the game, and the basic rules
+
+I'm not sure yet if I want to record a whole bunch of dialogue for this yet and figure out how to implement it in unity. I think I might try to. I also need to develop a couple of major assets for the game.
+* The Stage
+* The Audience Stands
+* The Podium
+* The Staircase
+* The Table
+***
+
 ### **which of Michael Brough's steps seem most important to you? why?**
 "Start with the smallest thing that the player does regularly in the game. If they're mostly moving a character around, then that. The core interaction. Code it." 
 This may just be me, but I really struggle with breaking down large or imposing tasks into something approachable, so having this so plainly stated like this is really empowering. I can see how people get caught up on all the larger details of the world without ever really broaching development.

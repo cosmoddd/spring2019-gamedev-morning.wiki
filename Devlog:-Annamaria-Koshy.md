@@ -1,3 +1,14 @@
+### 3/4/2019
+**DEVLOG 5 - _things learned by keeping a devlog_**
+> Which of those 10 things resonates with you? Why?
+
+The thing that resonates with me the most from the reading is the concept of using it to schedule time better. As a chronic procrastinator, having a devlog pushes me to make sure that I regularly have clear progress done with whatever I'm working on. I'd feel terrible if I wrote a devlog and there had just been no development, so if I need to write a devlog, I have a tendency to try and make more tangible progress for the sake of having actual content.
+> Midterm Devlog:
+
+The first week I'd created a general movement system using a tank controller, polished up the bus's movement, and started implementing other cars, so over the course of the last week I worked on getting the other cars' movement working smoothly - cars won't hit other cars, they stop when hit three times, they'll go flying a little if hit by the bus - as well as implemented a timer and got started on 3D modeling the car and bus models. I worked a little on changing the map (introduced an exit and finished up a method of randomly generating traffic) as well.
+
+I still need to finish up the map and make sure the timer and implemented version of it work effectively. I'm not concerned about it, but it's just a lot of work to be done. I think my progress is fine; the things in game are pretty simple, and I have it planned out, I just need to get through it all.
+***
 ### 2/25/2019
 **DEVLOG 4 - _how to do a game jam_**
 > Which of Michael Brough's steps seem most important to you? Why?

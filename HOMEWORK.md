@@ -20,7 +20,8 @@
 ***
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
-<br>
+<br>[Parker's first level](https://thenerdgiant.itch.io/week-2-auto-bio) [my juicy git] (https://github.com/parkercrandell/AutobioGame)
+
 ***
 
 # WEEK 4: MIDTERM MILESTONE 1, due Monday February 25th at 9pm

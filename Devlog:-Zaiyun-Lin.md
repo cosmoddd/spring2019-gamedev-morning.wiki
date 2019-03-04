@@ -1,3 +1,11 @@
+DEVLOG 05:
+"My progress is more apparent to myself" resonates with me the most. I feel like keeping track of the things I did or learned is encouraging to me. Sometimes, you just forgot what you have learned, not the actual knowledge about it, but the fact that you have learned it. 
+
+Midterm Project
+I finished the controller of the player and designed the concept of the game. 
+I am going to create the actual map/level of the game, although I am not sure how I am going to implement this process. Should I use primitive first and then model the 3d model or I just directly make the 3d model.
+I feel I am a little bit behind the schedule. But it's in my control.
+
 DEVLOG 04:
 Step one is the most useful step for me. Because it gives me an efficient way to come up with a concept.
 My concept is an fps game like Super Hot plus COD training room, without proper enemies (because there are hard to make).

@@ -2,6 +2,8 @@
 
 _* which of those 10 things resonates with you? why?_
 
+The thing that resonated with my most was the point about being unable to estimate tasks. 
+
 _* midterm devlog:_
 
 **Week 4 // Game Jam**

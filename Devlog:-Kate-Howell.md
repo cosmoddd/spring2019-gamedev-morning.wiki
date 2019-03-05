@@ -1,4 +1,14 @@
 ## Homework Week Four - How to do a game jam
+### which of those 10 things resonates with you? why?
+The game is exciting to me, the more i add into it the more i find myself wanting to work on it. Also that i have further aspirations, i feel like i could keep growing th game for a long time, and am upset about the time limit.
+## write a 100-150 word devlog entry about your midterm project
+### what did you do last week?
+The crafting bench works. Hoorah. I added just two items that can be crafted, and with both mostly working i feel like i can make more easily. I wanted to complete the order system, but ran into a bug that is going to need to be solved in person, but im happy with my progress. I didnt do the computer interface i wanted, instead focused on making the actual orders work, as the interface for it feel less important. I didnt 3d model anything as i dont have any game reliate models, it will just be cosmetic. 
+### what are you going to do next? do you have any concerns?
+next week i want to fix the bugs and get the interface working, then ill feel confident modeling in blender and just growing the systems i already have in place. im concerned about the tone of the game. I have an idea for an old man - more robust and slow type of game but i feel like the humerous phyiscs doesnt fit with that tone. I dont really know how ill do the visuals. i feel more comfrtable doing the code. 
+### how do you feel about your progress so far?
+im impressed that my systems are mostly working. i feel like its grown a lot from last week, but also like i have a long way to go.
+## Homework Week Four - How to do a game jam
 ### which of Michael Brough's steps seem most important to you? why?
 number 6, dropping your original concept has been my main experience, I haven't made many full games yet, mostly prototypes, but last year in game dev, about halfway through the process of making my game I started to hate it and lost all motivation to finish it. I had to come back and rearrange all the parts so that they worked, it wasn't what I originally had wanted but it worked in the end. 
 ### so... what is your midterm game concept? (2-3 sentences maximum)

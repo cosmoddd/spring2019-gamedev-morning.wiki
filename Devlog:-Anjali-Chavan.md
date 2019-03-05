@@ -2,7 +2,7 @@
 
 _* which of those 10 things resonates with you? why?_
 
-The thing that resonated with my most was the point about being unable to estimate tasks. 
+The thing that resonated with my most was the point about being unable to estimate tasks. This is something I definitely struggle with, as I almost always underestimate the length that a "simple" mechanic will take, and drastically overestimate the time that a more complex one will take. I was also jealous of his gut instinct for scope, as I have yet to develop that. 
 
 _* midterm devlog:_
 

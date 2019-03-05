@@ -1,6 +1,7 @@
 ## Homework Week Four - How to do a game jam
 ### which of those 10 things resonates with you? why?
-The game is exciting to me, the more i add into it the more i find myself wanting to work on it. Also that i have further aspirations, i feel like i could keep growing th game for a long time, and am upset about the time limit.
+The game is exciting to me, the more i add into it the more i find myself wanting to work on it. Also that i have further aspirations, i feel like i could keep growing th game for a long time, and am upset about the time limit.<b>
+**If you like the idea, stick with it long-term.  The code is yours and its not going anywhere.  You've got time to grow this at your pace**<b>
 ## write a 100-150 word devlog entry about your midterm project
 ### what did you do last week?
 The crafting bench works. Hoorah. I added just two items that can be crafted, and with both mostly working i feel like i can make more easily. I wanted to complete the order system, but ran into a bug that is going to need to be solved in person, but im happy with my progress. I didnt do the computer interface i wanted, instead focused on making the actual orders work, as the interface for it feel less important. I didnt 3d model anything as i dont have any game reliate models, it will just be cosmetic. 

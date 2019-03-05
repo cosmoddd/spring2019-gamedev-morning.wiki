@@ -27,6 +27,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <br>[Winlyn's cubes (and one capsule)](https://cynrael.itch.io/midterm-pt-2) [Git] (https://github.com/cynrael/Midterm-Project)
 <br>[Rilee Can Wall Run?](https://rileehorowitz.itch.io/autobiographical-game)[ Git ](https://github.com/ClandestineBoy/Autobiographical-Project)
 <br>[rue has regrets but also has a repository with a really good name, she thinks](https://github.com/occultish/ruepository)
+<br>[Eleanor's On-track-or-die](https://jiaxi-yang.itch.io/eleanors-on-track-or-die) and [Git](https://github.com/JXIIyang/AutobiographicProject)
 
 ***
 

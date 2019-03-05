@@ -8,6 +8,8 @@ _* midterm devlog:_
 
 Last week I focused on creating the core gameplay mechanics, working toward creating a full game even if the gameplay and mood feel lacking. I struggled a lot with the firefly catching mechanic, and am still working on getting it to work fully. I would have hoped to have made more progress by this point, however I feel that my biggest hurdle will be nailing the mechanics down, as aesthetics are much more up my ally. 
 
+**The fact that you got physics working was a good first step.**
+
 **Week 4 // Game Jam**
 
 _*which of Michael Brough's steps seem most important to you? why?_

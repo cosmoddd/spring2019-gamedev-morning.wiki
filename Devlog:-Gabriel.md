@@ -15,6 +15,9 @@ I'm not sure yet if I want to record a whole bunch of dialogue for this yet and 
 * The Podium
 * The Staircase
 * The Table
+
+**We're covering audio next week, btw.**
+
 ***
 
 ### **which of Michael Brough's steps seem most important to you? why?**

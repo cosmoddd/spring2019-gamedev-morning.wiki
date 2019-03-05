@@ -1,3 +1,7 @@
+## Week 5
+Of what was listed in the "10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman, I found the one that resonated the most with me was that keeping a devlog helped him see his progress, and how far he's gotten. One of the main things that helps me stay out of depressive episodes is keeping a personal journal for emotions as well as personal projects; so, I'm a large advocate for keeping things similar to help remember how you did or how you felt on days in the past, because it's personally very hard for me to correctly remember the past or to happily assume the future.
+<br>I made less progress than I had hoped in the previous week. I want to make the project more personal to me in a happy sense, but I'm stuck on a way to do that which still fits within the scope of my time and abilities. I find that working on my current concept is just flat-out depressing to me, perhaps because it resounds so personally to my life. But, at this point, I can't go back on my decisions. I wish I had picked something that I could work on without feeling like I need to cry.
+
 ## Week 4
 so... what is your midterm game concept? (2-3 sentences maximum)
 <br>I want to make a game that's about anxiety and/or depression because that's basically half my life. I guess like "comical depression" would be the mood phrase. I want to convey uselessness and anxiety through the setting.

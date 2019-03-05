@@ -29,7 +29,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <br>[rue has regrets but also has a repository with a really good name, she thinks](https://github.com/occultish/ruepository)
 <br>[Eleanor's On-track-or-die](https://jiaxi-yang.itch.io/eleanors-on-track-or-die) and [Git](https://github.com/JXIIyang/AutobiographicProject)
 <br>[Anjali's Fireflies can't be caught](https://anjalic.itch.io/test2)  |  [Git](https://github.com/anjaliic/IntGameDev_Midterm)
-<br>[Annamaria's Road] | [Git](https://github.com/akoshy21/gamedev_midterm2019)
+<br>[Annamaria's Road](https://annamariakoshy.itch.io/midterm-prototype) | [Git](https://github.com/akoshy21/gamedev_midterm2019)
 
 ***
 

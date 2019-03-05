@@ -1,5 +1,6 @@
 ### Week 5_190305
 **- which of those 10 things resonates with you? why?**
+
 "I still can’t estimate tasks" and "I still have further aspirations" resonates with me the most.
 I often overestimate the time I am able to work (concentratedly) every day and my luck of not run into any stupid bugs. Also, I find it sometimes very hard to concentrate on what I initially wanted to do. For this project especially, I keep having new exciting ideas coming up. It turned out that about 50% of my time was spent on trying (and later trashing) these ideas. Therefore by the end of the day when I actually look at my project, I only saw shifts in direction but not very much progress towards finishing, which is very frustrating.
 

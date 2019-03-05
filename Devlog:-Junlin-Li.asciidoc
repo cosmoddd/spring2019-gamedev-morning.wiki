@@ -1,3 +1,15 @@
+## 3/5/2019:
+
+I don’t know what I am doing is definitely so me. I have bad time management. Although I am fighting this bad habits, I just have no idea what and why I do this to myself to push everything in the last minute…
+
+I add spawn obstacles in this prototype:
+Moving obstacles: Game will spawn moving obstacles for player to dodge. The cube will be generated in random position. 
+Visual and movement disrupter: if the player touches the trigger, it will spawn the disrupter for 3~4 seconds to add difficulties to the gameplay. 
+
+
+
+
+
 ## 2/26/2019:
 
 > which of Michael Brough's steps seem most important to you? why?

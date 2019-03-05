@@ -26,6 +26,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <br>[Logan's Grapple Hook McBobber](https://salty68.itch.io/grapple-remix) [GitHub Here](https://github.com/salty58/Midterm-Project)
 <br>[Winlyn's cubes (and one capsule)](https://cynrael.itch.io/midterm-pt-2) [Git] (https://github.com/cynrael/Midterm-Project)
 <br>[Rilee Can Wall Run?](https://rileehorowitz.itch.io/autobiographical-game)[ Git ](https://github.com/ClandestineBoy/Autobiographical-Project)
+<br>[rue has regrets but also has a repository with a really good name, she thinks](https://github.com/occultish/ruepository)
 
 ***
 

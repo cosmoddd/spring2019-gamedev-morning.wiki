@@ -6,6 +6,8 @@ Besides all of them (again) I think having motivation to continue one's work is 
 _Midterm Progress_
 A lot of the remaining stuff comes to aesthetics, as well as proper player interaction. The goal of the game is to scrub these doodle looking objects back into regular 3d models. The point is that the 3d models look bland and boring compared to the charming little doodles. Could this represent conformity in society? Uh who knows lol
 
+**Go there.**
+
 Another concept I wanted to go for was being "edgy". I dissed the concept of being edgy last time without really going into it. I gotta write it down so that I make more sense, as well as have a vision for the game in mind.
 
 What is an Edgy Game, in my eyes? I think Edgy is when a game is trying to convey a message about hopelessness using cliches , such as a post-apocalyptic settings, phrases about hope and despair, that kind of thing. There isn't anything wrong with it, in my opinion. Danganronpa has the cliches I mentioned before, but its a good game, mostly because it has moments of heart. I think what an edgy game needs to be good is a heart: Something that lets players know that a human being felt these emotions, and not just a guy who searched up on TV Tropes typical forms of being cool or something. It doesn't need to reinvent the wheel (The Beginner's Guide, for example, is a typical walking sim, but its narrative is very compelling), it just needs to be relatable. Thats why I like it better when Spider-Man 2 was being edgy rather than The Amazing Spider-Man 2.

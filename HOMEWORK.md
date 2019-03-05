@@ -12,7 +12,7 @@
 ### iterate on your midterm prototype: start prototyping content / level / game world
 - finish your movement / input tuning; if you haven't prototyped all your mechanics, ASK FOR HELP ASAP
 - make a more complicated test level / game world now
-- start modeling the most important game-critical meshes in Maya now
+- start modeling the most important game-critical meshes in Blender now
 - don't forget to push / update your GitHub repo! 
      - you just need to commit and push... see the [git guide](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/TUTORIAL---Tell-Me-How-To-GIT--(work-in-progress)) for help
      - to **avoid losing credit on homework, you must push to your GitHub** anytime from before **Monday March 4th 9pm**

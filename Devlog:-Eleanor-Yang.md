@@ -1,3 +1,25 @@
+### Week 5_190305
+**- which of those 10 things resonates with you? why?**
+"I still can’t estimate tasks" and "I still have further aspirations" resonates with me the most.
+I often overestimate the time I am able to work (concentratedly) every day and my luck of not run into any stupid bugs. Also, I find it sometimes very hard to concentrate on what I initially wanted to do. For this project especially, I keep having new exciting ideas coming up. It turned out that about 50% of my time was spent on trying (and later trashing) these ideas. Therefore by the end of the day when I actually look at my project, I only saw shifts in direction but not very much progress towards finishing, which is very frustrating.
+
+
+**- what did you do last week?**
+
+I added a new mechanics into the game which could let me shrink down the size of the world, tuned the movement script (not changing much after trying a bunch of stuff), and sketched out the second (out of 3) part of the game on paper.  
+
+**- what are you going to do next? do you have any concerns?**
+
+Finishing the second part, and playtesting a lot to assure playability. I am going to make a simpler RG machine for the second part of the game which could be fun but challenging. I am a little worried about the third part since I haven't got a concrete idea yet, but I think even if I don't have it, the game is still kind of complete with the first two sections.
+
+**- how do you feel about your progress so far?**
+
+It's Okay. Not exactly what I want it to be but I am positively anticipating the outcome. I am a littlebit behind the schedule I set for myself but I don't worry too much of finishing it. I just hope I can catch up soon to save up time for final tuning and juicing. 
+
+
+
+---
+
 ### Week 4_190225
 **- which of Michael Brough's steps seem most important to you? why?**
 

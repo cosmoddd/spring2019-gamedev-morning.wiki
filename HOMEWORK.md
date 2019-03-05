@@ -25,6 +25,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <br>[Kate's Toy Store](https://itch.io/game/edit/381039) [Git] (https://github.com/crownella/ToyStore)
 <br>[Logan's Grapple Hook McBobber](https://salty68.itch.io/grapple-remix) [GitHub Here](https://github.com/salty58/Midterm-Project)
 <br>[Winlyn's cubes (and one capsule)](https://cynrael.itch.io/midterm-pt-2) [Git] (https://github.com/cynrael/Midterm-Project)
+<br>[Rilee Can Wall Run?](https://rileehorowitz.itch.io/autobiographical-game)[ Git ](https://github.com/ClandestineBoy/Autobiographical-Project)
 
 ***
 

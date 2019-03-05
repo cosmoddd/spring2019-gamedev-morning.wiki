@@ -1,3 +1,10 @@
+Week 5 Homework
+----------------------
+1. I feel wearing more hats than ever is a concept that resonates with me quite well. The more games I work on the more I jump from a writer to a character artist, to a UI/UX designer. It's almost hard to specialize from all the jobs I constantly and jumping between but it's also been teaching me how useful a versatile developer can be. 
+2. Last week mainly focused on the conveyor belt functionality and beginning level design and 3D character modeling. My game is starting to take shape but there's still some slight mechanic tweaking required.
+3. The next step is implementing my models and getting a level functioning. Not so much as a space but as a series of instructions and designing what the player will have to do to "beat" the game.
+4. I'm happy with my progress. I feel I'm constantly wrestling with 3D assets but I'm surprised with how well this game has come along. I just get an extreme amount of stress whenever starting the next step because I can never tell if it'll take 5 minutes or 5 days. 
+
 Week 4 HomeWork
 ----------------------
 1. I actually found his second step to be the most helpful and for an unusual reason. The average game jammer tends to go too big and makes something way out of scope for the project. I have the opposite problem and often don't believe something is feasible even when I'm assured it is. I need to believe that a game is a reality and possible when I go into it and then reduce the scope if needed, rather than underselling me and my team from the start. 

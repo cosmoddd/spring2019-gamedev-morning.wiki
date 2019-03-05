@@ -1,3 +1,14 @@
+Devlog 05:
+
+“My progress is more apparent to myself.” resonated with me the most, because I’m still learning and struggling with Unity/coding, and sometimes it does feel like I’m not getting much if anything done at all, so it is nice to sometimes be able to look back and see how far I’ve come rather than agonize constantly about what more there is to do.
+
+Last week I started working on UI stuff.  You can’t really interact with it as of right now but there are placeholder spots for the different insects and you can toggle it on and off.  I also had a system for holding bugs that was basically parented the bug to the player when holding down a button, but I changed that to hold and release on a button tap.  I also fixed my movement issues (which were caused by the player being a cube instead of a capsule).
+
+Moving forwards, I’m going to continue with the UI as well as start building the level itself, which is going to be based off of the backyard of my childhood home.  I initially had some concerns with working with the UI/canvas system but so far it’s going well, although that might change as I do more since I’m still in the beginning stages of it.
+
+I think my issues with movement ended up taking a lot more time than I’d hoped, so I would’ve liked to be further along.
+
+
 Devlog 04:
 
 The step that seems most important to me is step 7, tying everything together.  There’s so many things that go into a game and I feel like that’s the step where everything  really comes together and forms a more cohesive unit rather than parts here and there.  

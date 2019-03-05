@@ -1,3 +1,17 @@
+## Week 5: 10 Things I've Learned in One Year About Keeping a Dev Log
+
+>which of those 10 things resonates with you? why?
+
+I guess one that resonates with me a lot is that I have no idea what I'm doing. I understand what my goal is, but not so much about the journey it'll take me to get there. It's equal parts fun and stressful. Another thing that I felt was that the progress of a game felt a bit more apparent to me when I see it all laid out. It gives me an idea of the path I walked, and how much more of it there is.
+
+>On that note, the Devlog Entry:
+
+This week I didn't add in a whole lot, but boy was it time consuming. To help with the accuracy of the hook shot, I added in a raycast system that would fire the hook towards the point. After testing it out, I believe that it works pretty well. It might be a bit off, so I might need to go back to the drawing board. I also added a little red square that acts as a simple reticle for firing the hook. Again, it might not always be accurate, so I'll probably need to tinker around with it. Still, it's a step forward from the more inaccurate version. I also have it that when the hook hits an object, the player travels over to that spot. It's immediate rather than gradual, so it looks really wonky. I also made a couple of models for the game, although the hook model doesn't work with the code that I have.
+
+I think I already made my plans for next time earlier, but I suppose to reiterate, I have to tinker with the raycasting hookshot and reticle to see if they work, make a smoother travel towards the hook, and figure out how to make my hook model work so as to use it.
+
+As for progress, I can definitely see some improvement from last week. However, I'm not fully satisfied with what I have. I suppose that's a good mark for a game designer, or really anyone. 
+
 ## Week 4: Game Jam
 
 >Which of Michael Brough's steps seem most important to you? why?

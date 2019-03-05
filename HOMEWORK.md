@@ -22,6 +22,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 ***
 <br>[Parker's first level](https://thenerdgiant.itch.io/week-2-auto-bio) [my juicy git] (https://github.com/parkercrandell/AutobioGame)
 <br>[Genric's (put name here later)](https://dataecto.itch.io/proto-autobio-game-week-2) [Git Link] (https://github.com/dataEcto/int-midterm)
+<br>[Kate's Toy Store](https://itch.io/game/edit/381039) [Git] (https://github.com/crownella/ToyStore)
 
 ***
 

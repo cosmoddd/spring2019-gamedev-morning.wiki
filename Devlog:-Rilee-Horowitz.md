@@ -1,3 +1,14 @@
+HW 5
+
+Out of the 10 things described in Kyle Pittman's article, the second one resonates with me most. Keeping a devlog that is consistent and weekly seems like it would be a good motivator to actually work on the game. Doing it for the devlog's sake when motivation is lacking and doing work for the sake of the work isn't appealing seems to be a major plus. I know I have trouble keeping focused on a project and staying motivated throughout.
+
+In the past week, I've really been working on the finicky intricacies of the logic behind wall running, moving on the ground, and moving. My code has become a monster of a state machine that I've been navigating carefully. I have wall running (sort of) now in the game. It's still a bit weird and doesn't feel quite right, but we're working on it. I've also begun 3D modeling things I'll need for my finished game, like the lighthouse and some the trees I'll be using.
+
+Next I'd like to work on getting moving up a slanted ramp not so slippery or difficult, as well as build out the platforming levels. I also want to finish up at least the more basic 3D models and get them in the game.
+
+I feel like I've got a lot of work ahead of me, but I still think what I want to do is doable. I know I'll likely have to cut some things that I originally wanted to include, but I am prepared to do so if/when I get to that point.
+
+
 HW 4
 
 I think the most important of Michael Brough's steps are those that entail recognizing the true quality of your work, and being willing to cut things out or merge concepts together. i think it's extremely important to be malleable when it comes to what kind of game I'm making. My game concept is a 3D platformer about making your way down a rocky outcropping at the beach (or climbing trees, I haven't fully decided yet). Either way the core mechanics will remain the same, jumping between platforms and some kind of wall jumping. The world won't be super big, just a single level of the platformer. I think the hardest part will be to get the jump constraints correct; getting it to really feel good.

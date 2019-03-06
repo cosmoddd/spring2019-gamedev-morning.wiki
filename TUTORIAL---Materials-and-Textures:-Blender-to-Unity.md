@@ -8,7 +8,7 @@ Once that's done, you'll see that your shapes have all joined to the last shape 
 ![](https://i.imgur.com/OrgD3JC.png)
 
 Now go to the Materials tab in Blender.  You'll probably see one or no materials, but in my case I've created two materials.
-<b>
+<br>
 ![](https://i.imgur.com/ApqQtYZ.png)
 <br>
 You can create more by pressing the 'Add New Materials' slot.
@@ -28,16 +28,21 @@ In Face Select mode, select the faces you want to apply the material to.
 
 Then assign the materials you want, and they should work as intended.
 <br>
+![](https://i.imgur.com/vNSqo3D.png)
 <br>
 Export your mesh as an .fbx.  **If you have a camera and a light in your scene, you can delete them.**
 
-
+![](https://i.imgur.com/z2mG5Ra.png)
 
 In Unity, drag your .fbx file into the scene.  It will probably look like this:
-Pasted image at 2019-03-06, 9:41 AM 
 
-At this point, I like to override Blender's materials with Unity's, since the FBX files have their own materials 'baked in' to the fbx file and you have more flexibility with Unity's materials and shaders.  That said, UV mapping should work 1:1, so any UV editing you did in blender will appear the same way in Unity.
-Pasted image at 2019-03-06, 9:44 AM 
+![](https://i.imgur.com/9KY59n9.png)
 
-This is going into a Wiki - thanks for asking this question.  The entire class will benefit.
-UV mapping / texture review will be next
+**At this point, I like to override Blender's materials with Unity's, since the FBX files have their own materials 'baked in' to the .fbx file and you have more flexibility with Unity's materials and shaders.**<br><br>
+I also like to sort my materials by, well, materials (wood, metal, leather, etc).<br>
+
+UV mapping should work 1:1, so any UV editing you did in blender will appear the same way in Unity.
+
+![](https://i.imgur.com/22TCm2L.png)
+
+Up next.. UV Mapping

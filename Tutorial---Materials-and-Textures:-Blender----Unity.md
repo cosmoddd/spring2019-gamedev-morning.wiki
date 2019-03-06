@@ -1,30 +1,37 @@
 
-Select the shapes you want to join and select the 'Join' button.  **There's no limit to the number of objects you can edit, but to keep draw calls low and frame rates smooth, try to combine your objects and keep your count low whenever possible.**  Once that's done, you'll see that your shapes have all joined to the last button selected
+Select the shapes you want to join and select the 'Join' button.  **There's no limit to the number of objects you can have in a Blender file, but to keep draw calls low and frame rates smooth in Unity, try to combine your objects and materials into bigger, more unified geometry whenever possible.**  
 
-![](https://files.slack.com/files-pri/TFQKXPUP7-FGQM1RG9G/image.png)
+![](https://i.imgur.com/abP37h2.jpg)
 
-Now go to the Materials tab inblender.  You'll probably see one or no materials, but in my case I've created two materials.
+Once that's done, you'll see that your shapes have all joined to the last shape selected
+
+![](https://i.imgur.com/OrgD3JC.png)
+
+Now go to the Materials tab in Blender.  You'll probably see one or no materials, but in my case I've created two materials.
 <b>
+![](https://i.imgur.com/ApqQtYZ.png)
+<br>
 You can create more by pressing the 'Add New Materials' slot.
-<b>
-
-![](https://files.slack.com/files-pri/TFQKXPUP7-FGPUG3F0Q/image.png)
-
+<br>
+![](https://i.imgur.com/P001A6W.png)
+<br>
 With the material selected, I can now 'apply' materials to my shapes.
 <br><br>
 In Face Select mode, select the faces you want to apply the material to.
 
-![](https://files.slack.com/files-pri/TFQKXPUP7-FGQHMK003/image.png)
+![](https://i.imgur.com/HDzxdyz.jpg)
 
-**Make sure your shading mode is set to 'LookDev' so you can see the changes. (edited) **
+**Make sure your shading mode is set to 'LookDev' so you can see the changes.**
 
+![](https://i.imgur.com/WArmMmR.png)
 
-
-Pasted image at 2019-03-06, 9:36 AM 
 
 Then assign the materials you want, and they should work as intended.
-Export your mesh as an .fbx.  If you have a camera and a light attached, you can delete them.
-Pasted image at 2019-03-06, 9:39 AM 
+<br>
+<br>
+Export your mesh as an .fbx.  **If you have a camera and a light in your scene, you can delete them.**
+
+
 
 In Unity, drag your .fbx file into the scene.  It will probably look like this:
 Pasted image at 2019-03-06, 9:41 AM 

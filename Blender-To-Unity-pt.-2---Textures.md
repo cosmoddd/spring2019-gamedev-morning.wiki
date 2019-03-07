@@ -10,4 +10,7 @@
 ![](https://i.imgur.com/fhhnRtX.jpg)
 6. With that set up, now go into UV Editing mode by pressing the 'UV Editing' tab in the upper part of the screen.
 ![](https://i.imgur.com/Gb0WSEl.jpg)
-7.  
+7. You may need to point at the texture you're trying to UV Map to, as well as put the display mode in LookDev mode again.
+![](https://i.imgur.com/zWoEbCj.jpg)
+8. Now you are ready to edit the UV maps.  
+![](https://i.imgur.com/NGYXZzq.jpg)

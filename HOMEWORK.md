@@ -12,7 +12,8 @@ Choose a thread with 10+ posts that interests you, and link to it, then write 10
      - you just need to commit and push... see the [git guide](https://github.com/radiatoryang/fall2018_gamedev1_morning/wiki/TUTORIAL:-Tell-Me-How-To-Git#congrats-what-now) for help
      - to **avoid losing credit on homework, you must push to your GitHub** within 48 hours before class starts
 ***
-add links to prototype WebGL player **and your GitHub repo** below here...
+add links to prototype WebGL player **and your GitHub repo** below here...  <br>
+**TRY TO MAKE YOUR GAME RUN IN WEBGL.  IF YOU JUST TOTALLY CAN'T, MAKE A LINK TO A DOWNLOADABLE BUILD.**
 <br>
 ***
 

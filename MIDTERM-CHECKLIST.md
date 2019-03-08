@@ -9,5 +9,5 @@
 	- gameplay object / powerup / pickup / item
 	- world object / decoration
 
-Anything beyond that is great, but get these fundamentals out of the way first to show me that you can put it all together!
+Anything beyond that is great, but get these fundamentals out of the way first to show me that you can put it all together.
 

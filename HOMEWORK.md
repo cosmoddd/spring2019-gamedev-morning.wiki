@@ -1,7 +1,7 @@
 ***
 ## MIDTERM MILESTONE 3, due March 11, 9pm
 
-## MIDTERM CHECKLIST
+## [MIDTERM CHECKLIST](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/MIDTERM-CHECKLIST)
 
 ### devlog 6, go to http://polycount.com/categories/3d-art-showcase-critiques and read a thread
 Choose a thread with 10+ posts that interests you, and link to it, then write 100+ words about it:

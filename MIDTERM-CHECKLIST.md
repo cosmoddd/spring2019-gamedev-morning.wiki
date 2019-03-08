@@ -1,5 +1,5 @@
 ## MIDTERM: Solo Project.
-## DUE: Saturday March 16th 9pm.
+## DUE: Saturday March 16th 9pm. via [Itch.IO](https://itch.io/jam/intermediate-game-dev-spring-2019-mid-term)
 ## 
 - keep it **small**, keep it **short (1-4 minutes long)**
 - must have 1 interaction / mechanic / verb other than basic movement (e.g. jump, pick-up, interact, trigger an event, discover a hidden secret, make a sound, do a dance, etc.)

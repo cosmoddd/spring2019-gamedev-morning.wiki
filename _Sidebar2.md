@@ -1,5 +1,7 @@
 ### [HOMEWORK (UPDATED WEEKLY)](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/HOMEWORK)
 ***
+### [MID-TERM CHECKLIST](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/MIDTERM-CHECKLIST)
+***
 ### [TUTORIAL - Blender to Unity pt. 1 - Materials](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/TUTORIAL---Materials-and-Textures:-Blender-to-Unity)
 ***
 ### [TUTORIAL - Blender to Unity pt. 2 - Textures](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/Blender-To-Unity-pt.-2---Textures)

@@ -1,5 +1,5 @@
 ***
-## MIDTERM MILESTONE 3, due October 16
+## MIDTERM MILESTONE 3, due March 11, 9pm
 
 ## MIDTERM CHECKLIST
 

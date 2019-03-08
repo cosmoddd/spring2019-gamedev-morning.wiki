@@ -6,6 +6,7 @@
 - must be "character based" (control a character in a game world, tank-style or fps)
 - must use 3D assets (a "2.5D" game is OK)
 - must feature some sound / music
+- the game must have some kind of **ending**.  
 - **you must model at least one of each in BLENDER, with basic use of texturing (uv mapping) on each model:**
 	- a character (player, npc, creature, your 'arms' in an FPS)
 	- gameplay object / powerup / pickup / item

@@ -18,8 +18,12 @@ add links to prototype WebGL player **and your GitHub repo** below here...  <br>
 **TRY TO MAKE YOUR GAME RUN IN WEBGL.  IF YOU JUST TOTALLY CAN'T, MAKE A LINK TO A DOWNLOADABLE BUILD.**
 <br>
 ***
-[(https://github.com/dataEcto/mind-cleaning)](Git Stuff (Not liable for wrist damages))
+
+[(https://github.com/dataEcto/mind-cleaning)]
+
 Git: https://github.com/dataEcto/mind-cleaning
+
+
 ## MIDTERM MILESTONE 2, due Monday March 4th 9pm
 
 ### devlog 5, read ["10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman](http://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/)

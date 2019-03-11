@@ -1,3 +1,13 @@
+### 3/11/2019
+**DEVLOG 6 - _3d art showcase critiques_**
+[Here's the thread.](https://polycount.com/discussion/208295/ue4-wip-sword-shrine)
+> What kind of 3D asset did they make? What techniques did they use to make it?
+
+The 3D asset made was a pack of modular components for medieval ruins. They 3DS Max for the base meshes, and then sculpted the assets further with ZBrush. They also used masks to give moss a more natural texture. They'd set up the assets in Unreal Engine 4 to create a sort of game environment.
+>What kind of feedback are they getting? What was the most important feedback?
+
+They received feedback on varying textures (so that there was more variety and visual interest than just strictly gray, rock textures). They also received advice on how to implement and accurately position some moss they were considering adding. I think the most important feedback was on having a variety of textures to keep the scene visually interesting.
+***
 ### 3/4/2019
 **DEVLOG 5 - _things learned by keeping a devlog_**
 > Which of those 10 things resonates with you? Why?

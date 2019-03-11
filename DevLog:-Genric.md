@@ -1,4 +1,22 @@
-Devlog 5: The Concept of Edgy
+Devlog 6: Banjo Kazooie!!!!
+
+Choose a thread with 10+ posts that interests you, and link to it, then write 100+ words about it:
+
+https://polycount.com/discussion/208315/banjo-kazooie-remastered-fan-art
+
+What kind of 3D asset did they make? What techniques did they use to make it?
+
+This is a model of Banjo-Kazooie done in a style that was based on modern fan art. I have not even attempted to model a face before, let alone one for a cartoon bear and bird, so learning about what was done to make the model seem more fitting to the original design was interesting. The mainset piece was Banjo, in where it was noted that his stomach had a bit of a "pinch", which I'm not sure what it means, but it looks like as though it helped made the connection between his stomach and torso more natural looking (this is more noticeable in a front facing view, I noticed).
+
+What kind of feedback are they getting? What was the most important feedback?
+A lot of the feedback was very positive. The original test model was really good to begin with. One particular critique they got was to make the chest of Banjo more "Barrel chested" so it is similar to the concept art. This was interesting to me, as I didn't notice that Banjo's chest was not as puffed out as it was suppose to be. The posing was also important, as initially he looked a bit soulless in his initial thumbs up pose, but it got more exaggerated and worked out better in the end! Overall, people are very finicky about updated models of old characters, but this one worked really well.
+
+![](https://us.v-cdn.net/5021068/uploads/editor/uz/hi9khkcdjfkr.jpg)
+
+
+
+
+**Devlog 5: The Concept of Edgy**
 
 **which of those 10 things resonates with you? why?**
 Besides all of them (again) I think having motivation to continue one's work is one of the most important aspects to keep up. There are many projects I had where I work on them, and due to low motivation (which comes as a result of lack of skill or just creativity lacking, or even environment) I end up quitting on it. The good thing to come out of these projects is that I get to reuse scripts and ideas for future games, but sometimes it feels as though I may never actually get a game finish! I like having deadlines, but showing games to others is a good way to motivate me.

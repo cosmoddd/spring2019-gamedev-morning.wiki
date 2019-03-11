@@ -1,3 +1,14 @@
+Devlog 06:
+
+https://polycount.com/discussion/207310/wip-leather-club-chair-critique-needed
+
+This person made a WIP thread of a leather chair that they were making.  They started out by blocking out the model with simpler shapes before adding more detail, then adding textures.  People gave a lot of feedback and advice, including how to make the chair more realistic, workflow, and good/bad practice.  
+
+The most important feedback was in response to an issue they were having with baking with one of the armrests, and how they tried but couldn’t cover it up in Photoshop.  The response was to not try to hide the issues by applying materials, but rather to learn to properly prepare the models to prevent this from happening in the first place.  They ended up having to go back and remodel that portion of the chair.  
+
+I think this stresses the importance of learning the basics and good practice as well as figuring out a process that works for you.
+
+
 Devlog 05:
 
 “My progress is more apparent to myself.” resonated with me the most, because I’m still learning and struggling with Unity/coding, and sometimes it does feel like I’m not getting much if anything done at all, so it is nice to sometimes be able to look back and see how far I’ve come rather than agonize constantly about what more there is to do.

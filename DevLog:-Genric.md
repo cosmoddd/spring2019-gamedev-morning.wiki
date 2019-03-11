@@ -1,12 +1,12 @@
-Devlog 6: Banjo Kazooie!!!!
+**Devlog 6: Banjo Kazooie!!!!**
 
-Choose a thread with 10+ posts that interests you, and link to it, then write 100+ words about it:
+_Choose a thread with 10+ posts that interests you, and link to it, then write 100+ words about it:_
 
 https://polycount.com/discussion/208315/banjo-kazooie-remastered-fan-art
 
-What kind of 3D asset did they make? What techniques did they use to make it?
+_What kind of 3D asset did they make? What techniques did they use to make it?_
 
-This is a model of Banjo-Kazooie done in a style that was based on modern fan art. I have not even attempted to model a face before, let alone one for a cartoon bear and bird, so learning about what was done to make the model seem more fitting to the original design was interesting. The mainset piece was Banjo, in where it was noted that his stomach had a bit of a "pinch", which I'm not sure what it means, but it looks like as though it helped made the connection between his stomach and torso more natural looking (this is more noticeable in a front facing view, I noticed).
+This is a model of Banjo-Kazooie done in a style that was based on  fan art. I have not even attempted to model a face before, let alone one for a cartoon bear and bird, so learning about what was done to make the model seem more fitting to the original design was interesting. The mainset piece was Banjo, in where it was noted that his stomach had a bit of a "pinch", which I'm not sure what it means, but it looks like as though it helped made the connection between his stomach and torso more natural looking (this is more noticeable in a front facing view, I noticed).
 
 What kind of feedback are they getting? What was the most important feedback?
 A lot of the feedback was very positive. The original test model was really good to begin with. One particular critique they got was to make the chest of Banjo more "Barrel chested" so it is similar to the concept art. This was interesting to me, as I didn't notice that Banjo's chest was not as puffed out as it was suppose to be. The posing was also important, as initially he looked a bit soulless in his initial thumbs up pose, but it got more exaggerated and worked out better in the end! Overall, people are very finicky about updated models of old characters, but this one worked really well.

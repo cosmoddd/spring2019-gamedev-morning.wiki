@@ -23,6 +23,8 @@ add links to prototype WebGL player **and your GitHub repo** below here...  <br>
 
 Git: https://github.com/dataEcto/mind-cleaning
 
+<br> [Annamaria's Crash Game](https://annamariakoshy.itch.io/midterm-prototype) && [Annamaria's Git](https://github.com/akoshy21/gamedev_midterm2019)
+
 
 ## MIDTERM MILESTONE 2, due Monday March 4th 9pm
 

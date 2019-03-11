@@ -19,6 +19,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...  <br>
 <br>
 ***
 [https://dataecto.itch.io/proto-auto-bio-game-week-3](For Genric's game, make sure you protect your wrists)
+
 [(https://github.com/dataEcto/mind-cleaning)](Git Stuff (Not liable for wrist damages))
 ## MIDTERM MILESTONE 2, due Monday March 4th 9pm
 

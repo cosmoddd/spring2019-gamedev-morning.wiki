@@ -1,5 +1,7 @@
 **Devlog 6: Banjo Kazooie!!!!**
 
+**Interesting choice.  I never thought about fanart being scrutinized in such an in-depth way, and what standards the fans (and gfx artists) hold it to.  Good!**
+
 _Choose a thread with 10+ posts that interests you, and link to it, then write 100+ words about it:_
 
 https://polycount.com/discussion/208315/banjo-kazooie-remastered-fan-art

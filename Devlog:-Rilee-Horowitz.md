@@ -4,6 +4,7 @@ https://polycount.com/discussion/209093/going-for-realistic-face-render
 
 This is just absolutely mind boggling. Looking at this and seeing that basically one person made this is extremely impressive. They made an extremely realistic render of the human face, using different lightmaps and normal maps. They used multiple RBG channel masks to spec color and roughness on the skin shader. They got feedback from someone who seems to know what they're talking about. They recommended using a cavity map for shallow displacement and linked some tutorials on more stuff that I don't quite understand. Overall just really high-quality 3D modeling and shading
 
+**If you had told me this face was real, I would have believed you.**
 
 HW 5
 

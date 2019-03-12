@@ -40,6 +40,8 @@ Git: https://github.com/dataEcto/mind-cleaning
 
 <br> [Jay's Buggy Jumping Room](https://jesustoroni.itch.io/awesomegamechecked) and [Git](https://github.com/jl8278/Inter-Dev-Midterm)
 
+<br>[Anjali's Fireflies](https://anjalic.itch.io/midterm-test-3) & [git](https://github.com/anjaliic/IntGameDev_Midterm)
+
 ## MIDTERM MILESTONE 2, due Monday March 4th 9pm
 
 ### devlog 5, read ["10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman](http://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/)

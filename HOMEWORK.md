@@ -37,6 +37,8 @@ Git: https://github.com/dataEcto/mind-cleaning
 
 <br>[Zaiyun's FPS training room](https://linzaiyun.itch.io/trainingroom) and [Git](https://github.com/zaiyun/midterm_fps)
 
+<br> [Jay's Buggy Jumping Room](https://jesustoroni.itch.io/awesomegamechecked) and [Git](https://github.com/jl8278/Inter-Dev-Midterm)
+
 ## MIDTERM MILESTONE 2, due Monday March 4th 9pm
 
 ### devlog 5, read ["10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman](http://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/)

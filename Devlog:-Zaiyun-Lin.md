@@ -1,3 +1,10 @@
+DEVLOG 06:
+link:https://polycount.com/discussion/187583/wip-ue4-environment-overgrown-abandoned-hospital
+In this thread,AndrewMKelley posted a 3D environment of "Overgrown Abandoned Hospital", created in UE4. He shared a very helpful technique, making a layout of the hospital before actually create the model. This is especially inspiring for me. Because when I am creating the map of my game, my brain went blank all the time. I have no idea how to create a complex and immersive space. 
+
+Although most of the feedbacks he received are compliments, some feedbacks purposed changes and inmprovement to specific details. For example, user Shrik said: I would add more damage to the roof than the floor, doesn't quite make sense that the floor tiles would be uprooted like that, and even less so with the roof being in better shape.
+It is a piece of genuine advice, you know, devil is in the details.
+
 DEVLOG 05:
 
 "My progress is more apparent to myself" resonates with me the most. I feel like keeping track of the things I did or learned is encouraging to me. Sometimes, you just forgot what you have learned, not the actual knowledge about it, but the fact that you have learned it. 

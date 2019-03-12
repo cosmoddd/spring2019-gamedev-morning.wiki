@@ -31,6 +31,8 @@ Git: https://github.com/dataEcto/mind-cleaning
 
 <br> [Winlyn's backyard](https://cynrael.itch.io/midterm-pt-3) and [Git](https://github.com/cynrael/Midterm-Project)
 
+<br> [Kates overly ambitious and likely to break Toy Store](https://crownella.itch.io/toy-store-play-test) and [my repo](https://github.com/crownella/ToyStore)
+
 ## MIDTERM MILESTONE 2, due Monday March 4th 9pm
 
 ### devlog 5, read ["10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman](http://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/)

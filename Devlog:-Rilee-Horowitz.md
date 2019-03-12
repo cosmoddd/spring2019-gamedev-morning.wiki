@@ -1,3 +1,10 @@
+HW 6
+
+https://polycount.com/discussion/209093/going-for-realistic-face-render
+
+This is just absolutely mind boggling. Looking at this and seeing that basically one person made this is extremely impressive. They made an extremely realistic render of the human face, using different lightmaps and normal maps. They used multiple RBG channel masks to spec color and roughness on the skin shader. They got feedback from someone who seems to know what they're talking about. They recommended using a cavity map for shallow displacement and linked some tutorials on more stuff that I don't quite understand. Overall just really high-quality 3D modeling and shading
+
+
 HW 5
 
 Out of the 10 things described in Kyle Pittman's article, the second one resonates with me most. Keeping a devlog that is consistent and weekly seems like it would be a good motivator to actually work on the game. Doing it for the devlog's sake when motivation is lacking and doing work for the sake of the work isn't appealing seems to be a major plus. I know I have trouble keeping focused on a project and staying motivated throughout.

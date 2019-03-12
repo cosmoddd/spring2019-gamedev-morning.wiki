@@ -12,6 +12,7 @@ https://polycount.com/discussion/209303/shadow-sun-fan-art
 https://polycount.com/discussion/208836/wip-ue4-classroom
 
 > What kind of 3D asset did they make? What techniques did they use to make it?
+
 Most of them have made 3D assets on characters. However, I do find people that have made models on maps and environmental areas. Most of the techniques are similar to what we are learning right now: Extrude, fatten...
 
 > What kind of feedback are they getting? What was the most important feedback?

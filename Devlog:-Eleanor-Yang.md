@@ -1,3 +1,20 @@
+### Week 6_190309
+**- The Thread I like: [[WIP] [UE4] [Environment] Overgrown Abandoned Hospital](https://polycount.com/discussion/187583/wip-ue4-environment-overgrown-abandoned-hospital)**
+
+**- What kind of 3D asset did they make? What techniques did they use to make it?**
+
+The artist I refer to (Andrew M Kelley) is making an environment asset. His creating process involves multiple techniques ranging from blockout, modeling, UV mapping, to lighting and surfacing(texture creation, texturing etc.)
+
+
+**- What kind of feedback are they getting? What was the most important feedback?**
+
+The feedback he got is really positive because his work is truly amazing. Among all the advice he received, I think the most important one is for the size of his door. Someone in the comment mentioned that the size of his door seems a bit off compared to other assets in the scene, and suggested him to use real-world dimension for assets so that they look more realistic and proportional. He took the idea and use the number that the comment suggests.
+
+Another thing I noticed that he did from the beginning and relevant to this topic is that he has a basic human model placed in the scene. I don't know if it's just for render purposes, but I feel like having a player-sized model in the scene when creating is another helpful tip to keep things proportionally correct.
+
+
+---
+
 ### Week 5_190305
 **- which of those 10 things resonates with you? why?**
 

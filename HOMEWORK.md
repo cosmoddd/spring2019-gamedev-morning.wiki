@@ -33,7 +33,7 @@ Git: https://github.com/dataEcto/mind-cleaning
 
 <br> [Kates overly ambitious and likely to break Toy Store](https://crownella.itch.io/toy-store-play-test) and [my repo](https://github.com/crownella/ToyStore)
 
-<br>[Eleanor's Blurry Life Journey](https://jiaxi-yang.itch.io/eleanors-blurry-life-journey)
+<br>[Eleanor's Blurry Life Journey](https://jiaxi-yang.itch.io/eleanors-blurry-life-journey) and [Git](https://github.com/JXIIyang/AutobiographicProject)
 
 ## MIDTERM MILESTONE 2, due Monday March 4th 9pm
 

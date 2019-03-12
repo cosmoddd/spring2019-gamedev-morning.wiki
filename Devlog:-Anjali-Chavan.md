@@ -1,8 +1,8 @@
 **Week 6 // 3D Art Showcase Critiques**
 
-_*What kind of 3D asset did they make? What techniques did they use to make it?**
+_*What kind of 3D asset did they make? What techniques did they use to make it?_
 
-_*What kind of feedback are they getting? What was the most important feedback?**
+_*What kind of feedback are they getting? What was the most important feedback?_
 
 **Week 5 // 10 Things I learned in One Year of Keeping a Devlog**
 

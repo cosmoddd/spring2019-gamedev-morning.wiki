@@ -1,3 +1,18 @@
+### ***Comments on a 3d modeling thread***
+Link: https://polycount.com/discussion/208295/ue4-wip-sword-shrine
+
+This is an entire room's worth of models rendered in UE4 that looks absolutely fantastic. The visuals are inspired by japanese shrines, with a sword upon the pedestal. The creator designed it all in UE4 with an emphasis on proper lighting. 
+
+One of the most interesting suggestions was to carve out the writing in the sign over the shrine through modeling, rather than applying the flat text texture over it, giving it a more authentic feel with depth. Another poster linked various images of japanese homes and shrines to give the OC advice on the design, for example advising the sword to be placed closer to the ground. Other suggestions included adding imperfections to the wood, incense with spiraling fumes into the air, and lovely curtains that stream from the walls. It's really incredible seeing how the room's design evolved over time.
+
+[Original](https://us.v-cdn.net/5021068/uploads/editor/7c/faanzzf8djir.png)
+[End](https://us.v-cdn.net/5021068/uploads/editor/r5/6hlp4ggwoc4r.png)
+
+### ***Autobiographical Game Devlog***
+I've made good progress in improving the presentation of the game; I'm lucky in that I pretty quickly figured out the core gameplay loop for the game and the movement system for it, so I'm spending most of my time on superficial stuff such as audio and lighting. I still have a lot of work to do, but I think i've finished with a lot of the major assets, such as the stage. Audio is easily the biggest challenge still ahead of me, and I think I'm going to have to just settle for low quality self-recorded audio, which I think will be better than just having text pop up on screen. 
+
+***
+
 ### **which of those 10 things resonates with you? why?**
 "It feels like I'm trending in the right direction" and "I have a better idea of my progress" both resonate with my strongly as someone who often gets overwhelmed and struggles to approach big assignments. Being able to document the work I've completed and see in clear terms what I've accomplished makes it much easier to see where I'm going and feel better about myself, in general. It's the same reason I got into the habit of journaling. 
 

@@ -33,6 +33,8 @@ Git: https://github.com/dataEcto/mind-cleaning
 
 <br> [Kates overly ambitious and likely to break Toy Store](https://crownella.itch.io/toy-store-play-test) and [my repo](https://github.com/crownella/ToyStore)
 
+<br>[Eleanor's Blurry Life Journey](https://jiaxi-yang.itch.io/eleanors-blurry-life-journey)
+
 ## MIDTERM MILESTONE 2, due Monday March 4th 9pm
 
 ### devlog 5, read ["10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman](http://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/)

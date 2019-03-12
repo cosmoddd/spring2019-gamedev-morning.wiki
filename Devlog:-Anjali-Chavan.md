@@ -1,6 +1,8 @@
 **Week 6 // 3D Art Showcase Critiques**
 
-_*What kind of 3D asset did they make? What techniques did they use to make it?_
+[[WIP] ZELDA Twilight Princess - Link's House - Environment](https://polycount.com/discussion/205753/wip-zelda-twilight-princess-links-house-environment)
+
+_*What kind of 3D asset did they make? What techniques d`id they use to make it?_
 
 _*What kind of feedback are they getting? What was the most important feedback?_
 

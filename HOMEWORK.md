@@ -22,7 +22,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...  <br>
 <br> [When playing Genric's game, make sure your wrists are well relaxed](https://dataecto.itch.io/proto-auto-bio-game-week-3) 
 
 Git: https://github.com/dataEcto/mind-cleaning
-<br> [this is rue and i straight up think genric gave me carpal tunnel](https://occult.itch.io/midterm-wk3) if i'm wearing a wrist brace in class 3/12 it is genric's fault (rue i WARNED you), [here is my git](https://github.com/occultish/ruepository)
+<br> [this is rue and i straight up think genric gave me carpal tunnel](https://occult.itch.io/midterm-wk3) if i'm wearing a wrist brace in class 3/12 it is genric's fault (rue i WARNED you (not well enough you diploid)), [here is my git](https://github.com/occultish/ruepository)
 
 <br> [Annamaria's Crash Game](https://annamariakoshy.itch.io/midterm-prototype) && [Git](https://github.com/akoshy21/gamedev_midterm2019)
 

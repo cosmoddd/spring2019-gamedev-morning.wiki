@@ -8,6 +8,7 @@ The most important feedback was in response to an issue they were having with ba
 
 I think this stresses the importance of learning the basics and good practice as well as figuring out a process that works for you.
 
+**The amount of experience this artist must have gained modeling this one relatively inconspicuous chair... very impressive.**
 
 Devlog 05:
 

@@ -1,3 +1,9 @@
+Week 6 Homework
+----------------------
+https://polycount.com/discussion/41232/lowpoly-sub-1000-triangle-models I found this discussion about low poly art incredibly interesting. Specifically the rigged grim fandango post. I believe he created it through placing a front on and side on image into his modeling software and then tracing. However, even with this simple technique, he was able to perfectly recreate the grim reaper using less than 400 triangles. Interestingly most of these triangles were in the hands, however, I believe this was for rigging and animation purposes. I found it incredible that such a well-designed character could be boiled down to something I could achieve in an afternoon. 
+
+This realization in congruence with constant critiques to "simplify" and "lean into the aesthetic" on other posts, demonstrated to me that the best 3D modeling occurred out of software. It's an issue of design, not time or limitations and so I shouldn't feel held back by merely being a beginner modeler because I'm an experienced designer.
+
 Week 5 Homework
 ----------------------
 1. I feel wearing more hats than ever is a concept that resonates with me quite well. The more games I work on the more I jump from a writer to a character artist, to a UI/UX designer. It's almost hard to specialize from all the jobs I constantly and jumping between but it's also been teaching me how useful a versatile developer can be. 

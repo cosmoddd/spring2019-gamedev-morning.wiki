@@ -12,7 +12,7 @@ The feedback he got is really positive because his work is truly amazing. Among 
 
 Another thing I noticed that he did from the beginning and relevant to this topic is that he has a basic human model placed in the scene. I don't know if it's just for render purposes, but I feel like having a player-sized model in the scene when creating is another helpful tip to keep things proportionally correct.
 
-** I really like Andrew Kelley's use of annotation in his screenshots.  It's a good way to shorthand ideas for future implementation. **
+**I really like Andrew Kelley's use of annotation in his screenshots.  It's a good way to shorthand ideas for future implementation.**
 
 
 ---

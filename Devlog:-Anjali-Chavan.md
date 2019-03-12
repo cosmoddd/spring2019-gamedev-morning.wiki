@@ -2,9 +2,13 @@
 
 [[WIP] ZELDA Twilight Princess - Link's House - Environment](https://polycount.com/discussion/205753/wip-zelda-twilight-princess-links-house-environment)
 
-_*What kind of 3D asset did they make? What techniques d`id they use to make it?_
+_*What kind of 3D asset did they make? What techniques did they use to make it?_
+
+They made a replica of an environment in Twilight Princess, the exterior of Link's house and the surrounding forest. They made both stylized architecture and semi-realistic foliage. 
 
 _*What kind of feedback are they getting? What was the most important feedback?_
+
+They got some feedback on the discrepancy in style, however they replied that the choice was intentional. Some felt that after they added in the lighting, the environment came together in harmony a lot more. 
 
 **Week 5 // 10 Things I learned in One Year of Keeping a Devlog**
 

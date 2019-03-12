@@ -1,3 +1,15 @@
+## Week 6: 3D Critiques and Midterm Update
+
+The 3D model project: [Sword Shrine] (https://polycount.com/discussion/208295/ue4-wip-sword-shrine)
+
+>What kind of 3D asset did they make? What techniques did they use to make it?
+
+The OP was making a sword shrine with features such as seats, tables, weapons, and of course, the sword. A lot of work was put into it, especially through the lighting. A feature that he used was utilizing textures to the best of their capabilities. An example of this was his work on the sign, making the writing look authentic and human.
+
+>What kind of feedback are they getting? What was the most important feedback?
+
+The OP was mainly receiving feedback on textures and lighting, especially the latter. Lighting actually did make the scene work. Originally, the light felt too bright and manufactured. But when people gave the OP feedback, they tweaked it and were able to make it look realistic. The OP also received feedback for the sign, back when the writing also looked fake. After he touched it up, it looked as though it was painted by someone.
+
 ## Week 5: 10 Things I've Learned in One Year About Keeping a Dev Log
 
 >which of those 10 things resonates with you? why?

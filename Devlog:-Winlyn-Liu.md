@@ -1,5 +1,7 @@
 Devlog 06:
 
+**The amount of experience this artist must have gained modeling this one relatively inconspicuous chair... very impressive and a good choice.**
+
 https://polycount.com/discussion/207310/wip-leather-club-chair-critique-needed
 
 This person made a WIP thread of a leather chair that they were making.  They started out by blocking out the model with simpler shapes before adding more detail, then adding textures.  People gave a lot of feedback and advice, including how to make the chair more realistic, workflow, and good/bad practice.  
@@ -8,7 +10,7 @@ The most important feedback was in response to an issue they were having with ba
 
 I think this stresses the importance of learning the basics and good practice as well as figuring out a process that works for you.
 
-**The amount of experience this artist must have gained modeling this one relatively inconspicuous chair... very impressive.**
+
 
 Devlog 05:
 

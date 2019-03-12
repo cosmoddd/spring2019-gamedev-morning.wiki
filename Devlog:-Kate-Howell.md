@@ -1,3 +1,8 @@
+## Homework Week Five - 3D Modeling Thread
+https://polycount.com/discussion/128212/sebulbas-podracer-udk
+
+This is a thread of a model of Sebulbas Podracer from Star Wars. The prequels are my favorite set, and the podracers one of my favorite parts so i was drawn to this. A lot of the talking in the forum is asking about different engines, UR4, Cryengine, UDk, most of them i dont know. Most of the comments are just like "awesome." The only major critique anyone seems ot have is about the environment, giving tips on how to make it more interesting. He posts the texture too, which is super interesting to me, ive been looking at textures a lot since working on this midterm porject and i dont understand the different layers and types but seeing the maps is so impressive. Talking about texturing, he mentions "baking an AO and normal" and "baking a color map." i dont know what baking is. everyone else seems to be as impressed with the textures as I am. 
+
 ## Homework Week Four - How to do a game jam
 ### which of those 10 things resonates with you? why?
 The game is exciting to me, the more i add into it the more i find myself wanting to work on it. Also that i have further aspirations, i feel like i could keep growing th game for a long time, and am upset about the time limit.<b>

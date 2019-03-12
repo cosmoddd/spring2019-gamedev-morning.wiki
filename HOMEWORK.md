@@ -19,7 +19,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...  <br>
 <br>
 ***
 
-[(https://github.com/dataEcto/mind-cleaning)]
+<br> [When playing Genric's game, make sure your wrists are well relaxed](https://dataecto.itch.io/proto-auto-bio-game-week-3) 
 
 Git: https://github.com/dataEcto/mind-cleaning
 

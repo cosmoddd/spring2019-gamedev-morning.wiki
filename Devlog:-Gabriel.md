@@ -9,7 +9,7 @@ To give you an idea of this transformation without scrolling through the entire 
 #### [Original Upload](https://us.v-cdn.net/5021068/uploads/editor/7c/faanzzf8djir.png)
 #### [End Result](https://us.v-cdn.net/5021068/uploads/editor/r5/6hlp4ggwoc4r.png)
 
-**It's a great thread, and Annamaria also highlighted this post.  It's great when you get to have a little bit of cultural immersion alongside all the dazzling technique of high-level gfx design.**
+**It's a great thread, and Annamaria also highlighted this post.  It's great when you get to learn a bit about the cultural details of this sort of space alongside all the dazzling technique of high-level gfx design.**
 
 ### ***Autobiographical Game Devlog***
 I've made good progress in improving the presentation of the game; I'm lucky in that I pretty quickly figured out the core gameplay loop for the game and the movement system for it, so I'm spending most of my time on superficial stuff such as audio and lighting. I still have a lot of work to do, but I think i've finished with a lot of the major assets, such as the stage. Audio is easily the biggest challenge still ahead of me, and I think I'm going to have to just settle for low quality self-recorded audio, which I think will be better than just having text pop up on screen. 

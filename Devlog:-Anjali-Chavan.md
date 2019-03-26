@@ -1,4 +1,6 @@
-**Week 6 // 3D Art Showcase Critiques**
+**Devlog 7 // 
+
+**Devlog 6 // 3D Art Showcase Critiques**
 
 [[WIP] ZELDA Twilight Princess - Link's House - Environment](https://polycount.com/discussion/205753/wip-zelda-twilight-princess-links-house-environment)
 
@@ -10,7 +12,7 @@ _*What kind of feedback are they getting? What was the most important feedback?_
 
 They got some feedback on the discrepancy in style, however they replied that the choice was intentional. Some felt that after they added in the lighting, the environment came together in harmony a lot more. 
 
-**Week 5 // 10 Things I learned in One Year of Keeping a Devlog**
+**Devlog 5 // 10 Things I learned in One Year of Keeping a Devlog**
 
 _* which of those 10 things resonates with you? why?_
 
@@ -22,7 +24,7 @@ Last week I focused on creating the core gameplay mechanics, working toward crea
 
 **The fact that you got physics working was a good first step.**
 
-**Week 4 // Game Jam**
+**Devlog 4 // Game Jam**
 
 _*which of Michael Brough's steps seem most important to you? why?_
 
@@ -42,7 +44,7 @@ As my game concept is very simple, I foresee creating the proper mood being diff
 
 **strong concept, rooted in personal experience.  reminds me of Owen Bell's Mendel.  in that game you're just walking around planting stuff, but it's great for that.**.  https://store.steampowered.com/app/899340/Mendel/
 
-**Week 3 // Messing Around in 3D Studio R4**
+**Devlog 3 // Messing Around in 3D Studio R4**
 
 _*Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?_
 
@@ -60,7 +62,7 @@ _*Do you wish you were alive making 3D back then, or are you thankful you are le
 
 I'm glad I am learning 3D now. I think it is a huge privilege to have precedents set before us and not having to test things out for the first time. Especially because I find 3D difficult, I am glad that our technology is more intuitive and many tutorials and resources are available.
 
-**Week 2 // 3D Graphics: Crash Course**
+**Devlog 2 // 3D Graphics: Crash Course**
 
 _* Why do we rely on triangles instead of quads (squares) in 3D graphics?_
 
@@ -76,7 +78,7 @@ _* Pick a part of the video where you thought either "wow that makes so much sen
 
 It was really interesting to understand exactly what I was seeing whenever I would play 3D RPGs and glitch through a surface. I had never considered that the back of surfaces were left without rendering for efficiency.  
 
-**Week 1 // The Door Problem**
+**Devlog 1 // The Door Problem**
 
 The most appealing of the positions listed on the article were the Designer and Art Director.  
 

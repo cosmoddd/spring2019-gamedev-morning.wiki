@@ -22,9 +22,6 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 ***
 
 ***
-***
-
-***
 ## MIDTERM MILESTONE 3, due March 11, 9pm
 
 ## [MIDTERM CHECKLIST](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/MIDTERM-CHECKLIST)

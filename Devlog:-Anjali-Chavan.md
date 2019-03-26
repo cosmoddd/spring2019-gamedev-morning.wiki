@@ -1,4 +1,18 @@
-**Devlog 7 // 
+**Devlog 7 // "Introduction" of 10PRINT**
+
+_*What is the difference between platform studies and critical code studies?_
+
+_*In the “RND(1)” in 10PRINT, What does the “1” do?_
+
+_*What does the 10PRINT result resemble? How would you use it for a game?_
+
+**Devlog 8 // "PORTS TO OTHER PLATFORMS"  of 10PRINT**
+
+_*Which of the ports do you like most? What does the book say about it?_
+
+_*What is an "esolang"? What's the point of an esolang?_
+
+_*In this list of esolangs, which is your favorite / which is most interesting to you? Why?_
 
 **Devlog 6 // 3D Art Showcase Critiques**
 

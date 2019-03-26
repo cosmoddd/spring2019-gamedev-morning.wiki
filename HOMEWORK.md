@@ -1,3 +1,29 @@
+## PROC GEN LAB, due Monday April 1st @ 9PM
+
+### devlog 7, due April 1: read chapter 10 "Introduction" of 10PRINT
+free PDF: http://10print.org/ ... respond with ~100 words total...
+- What is the difference between platform studies and critical code studies?
+- In the “RND(1)” in 10PRINT, What does the “1” do?
+- What does the 10PRINT result resemble? How would you use it for a game?
+
+### devlog 8 due April 1, read 10PRINT ch 25 "PORTS TO OTHER PLATFORMS" (free PDF at http://10print.org)
+respond with 100-ish words
+- Which of the ports do you like most? What does the book say about it?
+- What is an "esolang"? What's the point of an esolang?
+- In [this list of esolangs](https://en.wikipedia.org/wiki/Esoteric_programming_language#Examples), which is your favorite / which is most interesting to you? Why? 
+
+### procedural generation tech demo
+- go to https://github.com/radiatoryang/nyu_vlambeerLab
+- FORK the repo to your account, then CLONE your fork to your laptop (copy the ".git" URL next to the green button, select "File > Clone Repository" in Sublime Merge and paste the URL)
+- open the project folder in Unity, open Assets/scripts/Pathmaker.cs, read the instructions!
+- [EXAMPLE.](https://rahuljoshi.itch.io/floor-generator?secret=dadn6bQ43QKOu0uNqd101Cayw)
+***
+add links to prototype WebGL player **and your GitHub repo** below here...
+***
+
+***
+***
+
 ***
 ## MIDTERM MILESTONE 3, due March 11, 9pm
 

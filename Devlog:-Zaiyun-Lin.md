@@ -1,3 +1,15 @@
+DEVLOG 07:
+What is the difference between platform studies and critical code studies?
+Platform studies emphasize on "the lower computational levels, the platforms (hardware system, operating
+system, virtual machines) on which code runs" whereas CSS is the application of critical theory and hermeneutics to
+the interpretation of computer source code.
+
+In the “RND(1)” in 10PRINT, What does the “1” do?
+"1" is a seed for the RND function. "When RND is given any positive value (such as this 1) as an argument, it produces a number using the current seed."
+
+What does the 10PRINT result resemble? How would you use it for a game?
+The result resembles a maze-like pattern which is identical to the pattern we made in class. It can be used as a prototype for procedural generators.
+
 DEVLOG 06:
 link:https://polycount.com/discussion/187583/wip-ue4-environment-overgrown-abandoned-hospital
 In this thread,AndrewMKelley posted a 3D environment of "Overgrown Abandoned Hospital", created in UE4. He shared a very helpful technique, making a layout of the hospital before actually create the model. This is especially inspiring for me. Because when I am creating the map of my game, my brain went blank all the time. I have no idea how to create a complex and immersive space. 

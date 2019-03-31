@@ -1,3 +1,11 @@
+DEVLOG 08:
+For me, Perl port seems like can yield the best result especially when using Unicode characters.
+An esoteric programming language (sometimes shortened to esolang) is a programming language designed to test the boundaries of computer programming language design, as a proof of concept, as software art, as a hacking interface to another language (particularly functional programming or procedural programming languages), or as a joke. 
+"Brainfuck" is the funniest and easiest to understand one for me. The author's humor and the presentation of the actual code 
+"++++++++++[>+++++++>++++++++++>+++<<<-]>++.>+.+++++++
+ ..+++.>++.<<+++++++++++++++.>.+++.------.--------.>+."
+are just amazing.
+
 DEVLOG 07:
 What is the difference between platform studies and critical code studies?
 Platform studies emphasize on "the lower computational levels, the platforms (hardware system, operating

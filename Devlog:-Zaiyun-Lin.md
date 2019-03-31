@@ -1,4 +1,5 @@
 DEVLOG 08:
+
 For me, Perl port seems like can yield the best result especially when using Unicode characters.
 An esoteric programming language (sometimes shortened to esolang) is a programming language designed to test the boundaries of computer programming language design, as a proof of concept, as software art, as a hacking interface to another language (particularly functional programming or procedural programming languages), or as a joke. 
 "Brainfuck" is the funniest and easiest to understand one for me. The author's humor and the presentation of the actual code 
@@ -19,6 +20,7 @@ What does the 10PRINT result resemble? How would you use it for a game?
 The result resembles a maze-like pattern which is identical to the pattern we made in class. It can be used as a prototype for procedural generators.
 
 DEVLOG 06:
+
 link:https://polycount.com/discussion/187583/wip-ue4-environment-overgrown-abandoned-hospital
 In this thread,AndrewMKelley posted a 3D environment of "Overgrown Abandoned Hospital", created in UE4. He shared a very helpful technique, making a layout of the hospital before actually create the model. This is especially inspiring for me. Because when I am creating the map of my game, my brain went blank all the time. I have no idea how to create a complex and immersive space. 
 

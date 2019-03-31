@@ -8,6 +8,7 @@ An esoteric programming language (sometimes shortened to esolang) is a programmi
 are just amazing.
 
 DEVLOG 07:
+
 What is the difference between platform studies and critical code studies?
 Platform studies emphasize on "the lower computational levels, the platforms (hardware system, operating
 system, virtual machines) on which code runs" whereas CSS is the application of critical theory and hermeneutics to

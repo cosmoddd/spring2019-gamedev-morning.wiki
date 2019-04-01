@@ -1,7 +1,7 @@
 Week 7 Homework
 ----------------------
 1. Platform studies specifically regards coding and programming on a computational level and considers more technical aspects such as hardware and operating systems. On the other hand, critical code studies looks at code in a similar way some look at a bible: a text open for interpretation, and a representation of the culture and beliefs of the time. Platform studies offer a method through which critical code studies can further investigate.
-2. 
+2. The 1 after RND is very similar to the way we use random.range, it sets the range of the random number pulled from the seed to a value between 0 and 1. So it RND(1) is very similar to Random.Range(0,1) or even Random.Range.value. 
 
 Week 6 Homework
 ----------------------

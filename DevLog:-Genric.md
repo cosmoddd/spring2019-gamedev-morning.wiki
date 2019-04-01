@@ -1,3 +1,35 @@
+**Devlog 8: Not yet, Snake! Its not over yet!**
+
+_Which of the ports do you like most? What does the book say about it?_
+
+As a modern era guy, I'm quite fond of Perl/Javascript porting style, since I did use javascript all the way back in high school. Its interesting to note that the book notes the maze' appearance tends to look worse. Small tweaks can be utilized such as using a REDO statement (and other such things that I haven't been using since high school) to make it look much better.
+
+_What is an "esolang"? What's the point of an esolang?_
+
+Esoslang is esoteric language, aka "Weird languages." These are meant to stress test the limitation of programming design and create a language that is not very conventional
+
+_In this list of esolangs, which is your favorite / which is most interesting to you? Why?_
+
+Brain**Fuck**, I mean it is literally called **BRAINFUCK**. It is unique in that it is a minimalistic language, with only 7 commands all based on pronunciation. How does it get anything done? There is much to learn, but its simplicity could help others get into coding as long as they do not mind profanity.
+
+**Devlog 7: Critical Role**
+
+_What is the difference between platform studies and critical code studies?_\
+
+Critical Code Studies, as the "Critical" implies, is the study of code that is analyzed by its context (like Critical thinking). It considers the culture around the code (what was it used for, in a sense) and goes beyond how it simply looks.
+
+Platform studies focuses on the technology that the code runs on itself, and considers differences between platforms.
+
+_In the “RND(1)” in 10PRINT, What does the “1” do?_
+
+Usually, RND() will print a random number between 0 and 1, but the added 1 will be seeded and produce a fixed number.
+
+_What does the 10PRINT result resemble? How would you use it for a game?_
+
+It creates this wonderfully retro looking diagonal maze. This kind of procedural generation (oh i get it now) is useful for games that need such elements. For me, the maze sort of reminds me of how old school shooter games like DOOM and Wolfenstein seem to put players in a similar maze.
+
+
+
 **Devlog 6: Banjo Kazooie!!!!**
 
 **Interesting choice.  I never thought about fanart being scrutinized in such an in-depth way, and what standards the fans (and gfx artists) hold it to.  Good!**

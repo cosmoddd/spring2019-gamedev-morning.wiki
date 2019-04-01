@@ -2,6 +2,13 @@ Week 7 Homework
 ----------------------
 1. Platform studies specifically regards coding and programming on a computational level and considers more technical aspects such as hardware and operating systems. On the other hand, critical code studies looks at code in a similar way some look at a bible: a text open for interpretation, and a representation of the culture and beliefs of the time. Platform studies offer a method through which critical code studies can further investigate.
 2. The 1 after RND is very similar to the way we use random.range, it sets the range of the random number pulled from the seed to a value between 0 and 1. So it RND(1) is very similar to Random.Range(0,1) or even Random.Range.value. 
+3. 10Print is essentially a maze generator but represents optimized procedural generation which is useful in an infinite number of ways. For example, even a simple dungeon generator could be based on the 10Print code. 
+
+PART 2:
+1. I found the JavaScript/Perl port to be particularly interesting as a graphic designer. Specifically how the kerning and stroke weight of slashes and backslashes can completely disrupt the port of a single line of code. I found it really interesting how a simple graphic design choice can have such dramatic ripple effects, especially in an ASCII setting.
+2. Esolang refers to esoteric programming languages such as pika where the only inputs are pika, pikachu and pi. Whilst there is no functional use of these languages, they serve a purpose when treated as a text rather than a tool. They experiment with computational functionality and allow for expressive programming under unique conditions. 
+3. I think rockstar may not be my favorite but is extremely interesting. It's a programming language that tries to form 1980s rock ballad lyrics through the code you write. Firstly this emphasizes the exercise of treating code as text rather than functional writing, but furthermore it almost leans into the DaDaist movement and creates art that is nonsensical yet still valuable. 
+
 
 Week 6 Homework
 ----------------------

@@ -1,3 +1,8 @@
+Week 7 Homework
+----------------------
+1. Platform studies specifically regards coding and programming on a computational level and considers more technical aspects such as hardware and operating systems. On the other hand, critical code studies looks at code in a similar way some look at a bible: a text open for interpretation, and a representation of the culture and beliefs of the time. Platform studies offer a method through which critical code studies can further investigate.
+2. 
+
 Week 6 Homework
 ----------------------
 https://polycount.com/discussion/41232/lowpoly-sub-1000-triangle-models I found this discussion about low poly art incredibly interesting. Specifically the rigged grim fandango post. I believe he created it through placing a front on and side on image into his modeling software and then tracing. However, even with this simple technique, he was able to perfectly recreate the grim reaper using less than 400 triangles. Interestingly most of these triangles were in the hands, however, I believe this was for rigging and animation purposes. I found it incredible that such a well-designed character could be boiled down to something I could achieve in an afternoon. 

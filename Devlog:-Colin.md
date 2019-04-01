@@ -1,3 +1,18 @@
+Print10:
+
+
+Critical Code Studies (CCS) is the application of critical theory and hermeneutics to
+the interpretation of computer source code, as defined by one of this book’s authors
+(Marino 2006), whereas platform studies focuses on hardware systems at the most basic computational level.
+
+1 is equal to 0.185564016. this is the result of a random function being given a 'seed' that pushes the same result despite any other circumstance. 
+
+The 10PRINT resembles a procedural map generator, but has a constant result. I would model it's heuristic simplicity that is supposed to result in a complex yet controlled manner.
+
+I like the Unicode Perl port, the reading says they resulted in forward and back slashes and that differences in the kerning of a text will alter the result.
+
+
+
 The Door Problem:
 
 The industry roles that appeal to me most are: Composer, Level designer,Combat designer.

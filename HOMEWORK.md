@@ -20,7 +20,7 @@ respond with 100-ish words
 ***
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
-
+<br>[Rilee Hates](https://rileehorowitz.itch.io/procgenlab)
 ***
 ## MIDTERM MILESTONE 3, due March 11, 9pm
 

@@ -21,7 +21,7 @@ respond with 100-ish words
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
 <br>[Rilee Hates](https://rileehorowitz.itch.io/procgenlab)
-<br>[Annamaria's Kingdom Generator](https://annamariakoshy.itch.io/kingdom-generator)
+<br>[Annamaria's Kingdom Generator](https://annamariakoshy.itch.io/kingdom-generator) && [Git](https://github.com/akoshy21/nyu_vlambeerLab)
 ***
 ## MIDTERM MILESTONE 3, due March 11, 9pm
 

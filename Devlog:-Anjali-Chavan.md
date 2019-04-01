@@ -2,9 +2,15 @@
 
 _*What is the difference between platform studies and critical code studies?_
 
+While platform studies focuses on the lower computational levels, the platforms on which code runs, critical code studies is the application of critical theory to the interpretation of computer source code.  
+
 _*In the “RND(1)” in 10PRINT, What does the “1” do?_
 
+The 1 modifies the RND function so that rather than a random number, it produces the same number each time. 
+
 _*What does the 10PRINT result resemble? How would you use it for a game?_
+
+
 
 **Devlog 8 // "PORTS TO OTHER PLATFORMS"  of 10PRINT**
 

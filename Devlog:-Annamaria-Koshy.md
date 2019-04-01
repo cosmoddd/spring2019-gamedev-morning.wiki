@@ -1,3 +1,28 @@
+### 4/1/2019
+**DEVLOG 7 - _10PRINT ch 10: introduction_**
+> What is the difference between platform studies and critical code studies?
+
+Critical Code Studies is the interpretation and critical analyzation of computer source code. It's an exploration of source code in terms of all contexts and involves, though is not limited to, a careful reading and analysis of the code itself.
+
+Platform studies is more concentrated on the concrete side of things; it has more of a focus on the technology - virtual machines, hardware, etc - that runs code to interpret technology and society.
+> In the “RND(1)” in 10PRINT, What does the “1” do?
+
+The 1 is the argument passed through the RND function. It dictates that the RND function will return a semirandom value between 0 and 1 using the current seed - which, if invoked before any other instance of RND will be the same across every Commodore 64.
+> What does the 10PRINT result resemble? How would you use it for a game?
+
+The 10PRINT result resembles a maze. Moreover, it is a procedurally generated maze. One could use it to make a map for a game, in a similar, if a bit visually simpler, fashion to the projects we've been working on.
+
+**DEVLOG 8 - _10PRINT chapter 25: ports to other platforms**
+> Which of the ports do you like most? What does the book say about it?
+
+My favorite port of 10 PRINT is the Unicode Perl. According to the book, in Perl there's the necessity of having a double backslash (\\) as the \ is used to create special characters (ie. \n inserts a newline). Moreover, the Unicode characters are similare to the PETSCHII characters, and are adjacent, which creates a nice visual feel.
+> What is an "esolang"? What's the point of an esolang?
+
+An esolang, or "esoteric language", is an unusual programming language, which is made to explore an atypical region of programming language design or create a commentary.
+> In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+
+The most interesting one to me is Piet, as it makes its code look like abstract paintings. I actually looked up some examples of code in Piet, and its truly fascinating how someone came up with a coding language that is entirely visual. It doesn't seem too useful - I cannot imagine having to debug some code in Piet, but it definitely makes you think about things in a rather different way.
+***
 ### 3/11/2019
 **DEVLOG 6 - _3d art showcase critiques_**
 [Here's the thread.](https://polycount.com/discussion/208295/ue4-wip-sword-shrine)

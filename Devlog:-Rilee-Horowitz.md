@@ -1,7 +1,19 @@
+HW 8
+
+I think my favorite port of 10Print is the PATH port, not only because of the weird way that PATH coding works, but also because it uses the '<', '>' and '^' characters in addition to back and forward slashes.
+
+Esolang (esoteric language) is a coding language like PATH that does not use conventional syntax in its code in favor of more aesthetically or thematically different syntax. The point of an esolang is to test the limits of programming language design and comment on programming languages themselves.
+
+My favorite of the esolang's provided on Wikipedia has to be FiM++, because a coding language based on My Little Pony is just a ridiculously funny and entertaining concept to me.
+
 HW 7
 
-Critical Code Studies is the application of critical theory in order to understand and interpret computer code in a cultural context.
-  
+Critical Code Studies is the application of critical theory in order to understand and interpret computer code in a cultural context. Platform studies, on the other hand, focuses on more concrete ideas like the platforms on which code runs.
+
+1 is the argument passed to the RND function that will dictate what a random value between 0 and 1 will return, and will remain constant among all Commodore 64's.
+
+The 10Print result resembles a procedurally generated maze. A maze such as this could have many applications, but it seems especially pertinent as a method to generate mazes for games.
+
 
 HW 6
 

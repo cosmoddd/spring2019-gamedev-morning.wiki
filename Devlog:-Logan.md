@@ -1,3 +1,31 @@
+## Week 7: 10 Print Introduction & Port to Other Platforms
+
+#Introduction
+
+>What is the difference between platform studies and critical code studies?
+
+Critical Code Studies (CCS) is the application of critical theory on computer source code while platform studies focuses on the platform on which the code runs. The former is much broader while the latter is usually clear-cut.
+
+>In the “RND(1)” in 10PRINT, What does the “1” do?
+
+The "1" is used as a sort of "seed" when it comes to RND. So when RND(1) is inputted, it will come out with the same result: 0.185564016.
+
+>What does the 10PRINT result resemble? How would you use it for a game?
+
+Running the code will randomly generate a maze of sorts. This can be used as a basis of a level design.
+
+>Which of the ports do you like most? What does the book say about it?
+
+My personal favorite is the Unicode Perl, which looks very clean when printed and closes up all the gaps. The book says it needs to edit from the original code, and that the slashes overlap one another.
+
+>What is an "esolang"? What's the point of an esolang?
+
+Esoteric language, or "esolang", is an alternative language for coding meant to test the limits of programming languages.
+
+>In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+
+I'd say the first esolang that appealed to me was ArnoldC. I just find it really amusing that there's a programming language that revolves around Arnold Schwarzenegger one-liners. While needless, it's still amusing and if someone were to put in the effort to learn it, it may be applicable.
+
 ## Week 6: 3D Critiques and Midterm Update
 
 The 3D model project: [Sword Shrine] (https://polycount.com/discussion/208295/ue4-wip-sword-shrine)

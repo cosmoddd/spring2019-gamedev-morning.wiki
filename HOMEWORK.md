@@ -29,6 +29,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <br>[Kate's it no work so heres the Git](https://github.com/crownella/nyu_vlambeerLab)
 <br>[Zaiyun's G](https://linzaiyun.itch.io/procedural-generation) and [Git](https://github.com/zaiyun/nyu_vlambeerLab)
 <br>[anjali's haunted house](https://anjalic.itch.io/procgen)
+<br>[Jay's epilepsy nightmare maze](https://asianjesus110.itch.io/nightmare)
 
 ***
 ## MIDTERM MILESTONE 3, due March 11, 9pm

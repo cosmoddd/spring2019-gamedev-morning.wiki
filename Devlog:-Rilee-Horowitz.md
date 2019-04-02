@@ -1,3 +1,8 @@
+HW 7
+
+Critical Code Studies is the application of critical theory in order to understand and interpret computer code in a cultural context.
+  
+
 HW 6
 
 https://polycount.com/discussion/209093/going-for-realistic-face-render

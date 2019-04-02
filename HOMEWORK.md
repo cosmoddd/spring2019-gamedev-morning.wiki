@@ -27,6 +27,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <BR>[Eleanor's Path Generator](https://jiaxi-yang.itch.io/eleanors-path-generator) and [Git](https://github.com/JXIIyang/nyu_vlambeerLab)
 <br>[Logan's Generator of Random Items Deluxe](https://salty68.itch.io/generator-deluxe)
 <br>[Kate's it no work so heres the Git](https://github.com/crownella/nyu_vlambeerLab)
+<br>[Zaiyun's G](https://linzaiyun.itch.io/procedural-generation) and [Git](https://github.com/zaiyun/nyu_vlambeerLab)
 
 ***
 ## MIDTERM MILESTONE 3, due March 11, 9pm

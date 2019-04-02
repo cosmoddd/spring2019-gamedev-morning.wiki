@@ -1,3 +1,30 @@
+### Week 7-8_190401
+#### Chapter 10 <br>
+**-What is the difference between platform studies and critical code studies?**
+Critical Code Studies: interpreting codes closely with the historical/social/humanistic context of its creation, reading it as something not only for the machine to function but also for a human to understand.
+Platform Studies; interpreting codes as a specific application of a certain platform, focusing more on a lower computing level.
+
+**-In the “RND(1)” in 10PRINT, What does the “1” do?**
+1 specified a seed for the pseudorandom function. 
+My guess: either the ID of a list of a pre-generated number or the starting position within a number.
+
+**-What does the 10PRINT result resemble? How would you use it for a game?**
+This specific line of code generates a maze-like pattern with two different characters "/" and "\" appears on a 50-50 possibility. This is very similar to the procedural path generator we did this week, which is also instantiating preset modules (prefab vs char) based on pseudorandom possibility. This kind of approach can be used for any type of simple random generation with preset units, from a single character to a complete game level. 
+
+
+#### Chapter 25 <br>
+**-Which of the ports do you like most? What does the book say about it?**
+
+
+**-What is an "esolang"? What's the point of an esolang?**
+
+
+**-In this list of esolangs, which is your favorite / which is most interesting to you? Why?**
+
+
+
+---
+
 ### Week 6_190309
 **- The Thread I like: [[WIP] [UE4] [Environment] Overgrown Abandoned Hospital](https://polycount.com/discussion/187583/wip-ue4-environment-overgrown-abandoned-hospital)**
 

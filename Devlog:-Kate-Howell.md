@@ -1,11 +1,24 @@
-## Homework Week Five - 3D Modeling Thread
+## Homework Week Seven - 10 Print
+### What is the difference between platform studies and critical code studies?
+critical code studies is the application of critical theory in order to understand and interpret computer science code, while platform studies focuses on the design of the system the code is run on. 
+### In the “RND(1)” in 10PRINT, What does the “1” do?
+the RND function produces a random float, the 1 here is the max output, the code will produce a float from 0.0f - 1.0f.
+### What does the 10PRINT result resemble? How would you use it for a game?
+it resembles a procedurally generated maze or a procedurally generated peice of art. i think it would be cool as an ever changing background or the basis for a game with a changing maze. 
+### Which of the ports do you like most? What does the book say about it?
+i like the way the tandy color basic port looks, with the small dots on the end of the backslashs, compared to the other ones its the least cringy. It looks more like art than a maze because the grid of the computer leaves large spaces inbetween the slashes. While the Apple 2 was developed to be compatible with the commodore, the color computer had a different version of mirosoft basic and is refered to as a eccentric cousin than a sibiling. The devlopers also chose to make RND produce a number ranging from 1 and the input, which is definitly less intituive by the way. 
+### What is an "esolang"? What's the point of an esolang?
+Esolang is a different type of coding language. Its a more artistic looking code that tests the boundaries of what code is meant to do, and look like.
+### In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+I very much like the idea of Piet, which resembles abstract paintings. The pictures on google look like rainbows and my childhood microsoft paint creations. 
+## Homework Week Six - 3D Modeling Thread
 https://polycount.com/discussion/128212/sebulbas-podracer-udk
 
 **Texturing is it's own deep dive.  I'll get to Normals on thursday.  AO (ambient occlusion) and baking is for after the break.**
 
 This is a thread of a model of Sebulbas Podracer from Star Wars. The prequels are my favorite set, and the podracers one of my favorite parts so i was drawn to this. A lot of the talking in the forum is asking about different engines, UR4, Cryengine, UDk, most of them i dont know. Most of the comments are just like "awesome." The only major critique anyone seems ot have is about the environment, giving tips on how to make it more interesting. He posts the texture too, which is super interesting to me, ive been looking at textures a lot since working on this midterm porject and i dont understand the different layers and types but seeing the maps is so impressive. Talking about texturing, he mentions "baking an AO and normal" and "baking a color map." i dont know what baking is. everyone else seems to be as impressed with the textures as I am. 
 
-## Homework Week Four - How to do a game jam
+## Homework Week Five - How to do a game jam
 ### which of those 10 things resonates with you? why?
 The game is exciting to me, the more i add into it the more i find myself wanting to work on it. Also that i have further aspirations, i feel like i could keep growing th game for a long time, and am upset about the time limit.<b>
 **If you like the idea, stick with it long-term.  The code is yours and its not going anywhere.  You've got time to grow this at your own pace**<b>

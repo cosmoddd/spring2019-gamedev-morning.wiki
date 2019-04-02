@@ -1,6 +1,6 @@
 ## Week 7: 10 Print Introduction & Port to Other Platforms
 
-# Introduction
+### Introduction
 
 >What is the difference between platform studies and critical code studies?
 
@@ -14,7 +14,7 @@ The "1" is used as a sort of "seed" when it comes to RND. So when RND(1) is inpu
 
 Running the code will randomly generate a maze of sorts. This can be used as a basis of a level design.
 
-# Ports to Other Platforms
+### Ports to Other Platforms
 
 >Which of the ports do you like most? What does the book say about it?
 

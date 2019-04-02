@@ -24,6 +24,8 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <br>[Annamaria's Kingdom Generator](https://annamariakoshy.itch.io/kingdom-generator) & [Git](https://github.com/akoshy21/nyu_vlambeerLab)
 <br>[Lukes Groovy Dungeon Builder](https://lukebrockmann.itch.io/)
 <br>[Genricator](https://dataecto.itch.io/procedural-genrication-test?secret=hX8xVEyLmGv6yrUgUrGo2vVeo0)
+<BR>[Eleanor's Path Generator](https://jiaxi-yang.itch.io/eleanors-path-generator) and [Git](https://github.com/JXIIyang/nyu_vlambeerLab)
+
 ***
 ## MIDTERM MILESTONE 3, due March 11, 9pm
 

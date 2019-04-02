@@ -1,3 +1,19 @@
+Devlog 08:
+
+I like the Unicode Perl port the most.  It uses characters 9585 and 9586 to approximate PETSCII characters and I think it makes an interesting and satisfying looking geometric design.  
+
+“Esolangs” (esoteric languages) are “weird languages” that comment on programming languages.  
+
+In the list of esolangs, I think my favorite is “whitespace” because I think it’s funny that it uses only characters that don’t really have a visible form.  It also says that it allows whitespace to be hidden within other programs, which is pretty cool, and kinda reminds me of writing in those invisible ink journals when I was younger.
+
+Devlog 07:
+
+Platform studies focuses on lower computational levels as well as the platforms that code runs on.  Critical code studies is using critical theory to interpret computer source code.  
+
+RND is a function that returns a random number between 0 and 1.  When given the number “1”, “RND(1)” always returns the same number: 0.185564016
+
+The 10PRINT result resembles a maze, which potentially could be used to generate a map for a game. 
+
 Devlog 06:
 
 **The amount of experience this artist must have gained modeling this one relatively inconspicuous chair... very impressive and a good choice.**

@@ -1,6 +1,7 @@
 ## 4/2/2019:
 
 Dev Log 08:
+
 > Which of the ports do you like most? What does the book say about it?
 
 In my perspective, the Unicode Perl port looks amazing. In the book, it says the Unicode characters 9585 and 9586 can be used to build the mase. 
@@ -18,6 +19,7 @@ I find it hilarious that people would spend the time to create something that is
 
 
 Dev Log 07:
+
 > What is the difference between platform studies and critical code studies?
 
 Platform studies conversely focus on the lower computational levels, the platforms (hardware system, operating

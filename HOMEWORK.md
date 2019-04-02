@@ -25,6 +25,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 <br>[Lukes Groovy Dungeon Builder](https://lukebrockmann.itch.io/)
 <br>[Genricator](https://dataecto.itch.io/procedural-genrication-test?secret=hX8xVEyLmGv6yrUgUrGo2vVeo0)
 <BR>[Eleanor's Path Generator](https://jiaxi-yang.itch.io/eleanors-path-generator) and [Git](https://github.com/JXIIyang/nyu_vlambeerLab)
+<br>[Logan's Generator of Random Items Deluxe](https://salty68.itch.io/generator-deluxe)
 
 ***
 ## MIDTERM MILESTONE 3, due March 11, 9pm

@@ -1,3 +1,35 @@
+## 4/2/2019:
+
+Dev Log 08:
+> Which of the ports do you like most? What does the book say about it?
+In my perspective, the Unicode Perl port looks amazing. In the book, it says the Unicode characters 9585 and 9586 can be used to build the mase. 
+
+> What is an "esolang"? What's the point of an esolang?
+An esoteric programming language (sometimes shortened to esolang) is a programming language designed to test the boundaries of computer programming language design, as a proof of concept, as software art, as a hacking interface to another language (particularly functional programming or procedural programming languages), or as a joke. The use of esoteric distinguishes these languages from programming languages that working developers use to write software. Usually, an esolang's creators do not intend the language to be used for mainstream programming, although some esoteric features, such as visuospatial syntax,[1] have inspired practical applications in the arts. Such languages are often popular among hackers and hobbyists.
+
+> In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+"Pikachu is an esoteric programming language developed by Nilabhro Datta, whose programs look like the dialect of Pikachu. Its stated purpose is to be easily usable by Pikachu. Programs written in the language should be readable and writable by any Pikachu.[18] To this end, Pikachu makes use of only 3 valid syntax elements; pi, pika and Pikachu"
+
+I find it hilarious that people would spend the time to create something that is totally useless. But of course, who doesn't want to be a Pikachu?
+
+
+
+Dev Log 07:
+> What is the difference between platform studies and critical code studies?
+Platform studies conversely focus on the lower computational levels, the platforms (hardware system, operating
+system, virtual machines) on which code runs, while critical code studies are the application of critical theory and hermeneutics to the interpretation of computer source code. 
+
+> In the “RND(1)” in 10PRINT, What does the “1” do?
+RND function returns a (more or less) random number, one which is between
+0 and 1. The number returned is, more precisely, pseudorandom. While the
+sequence of numbers generated has no easily discernible pattern and is
+hard for a person to predict, it is actually the same sequence each time. 
+
+When RND is given any positive value (such as this 1) as an argument, it produces a number using the current seed. This means that when RND(1) is invoked immediately after startup, or before any other invocation of RND, it will always produce the same result: 0.185564016.
+
+>What does the 10PRINT result resemble? How would you use it for a game?
+The final result will show a randomly generated maze-like pattern similar to what we did in class. In my perspective, I could definitely use that to not even improve the visual of the game, but also the "randomness" system of games. 
+
 ## 3/12/2019:
 
 https://polycount.com/discussion/209486/vooms-art-thread

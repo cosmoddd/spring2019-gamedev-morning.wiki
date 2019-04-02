@@ -18,6 +18,8 @@ _*Which of the ports do you like most? What does the book say about it?_
 
 _*What is an "esolang"? What's the point of an esolang?_
 
+An esoteric language is an entirely new programming language with its own aesthetic properties. 
+
 _*In this list of esolangs, which is your favorite / which is most interesting to you? Why?_
 
 **Devlog 6 // 3D Art Showcase Critiques**

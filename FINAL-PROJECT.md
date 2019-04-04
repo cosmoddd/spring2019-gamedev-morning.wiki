@@ -1,3 +1,5 @@
+FINAL DUE DATE: TUESDAY MAY 14TH @ 3PM
+
 ### PART A: setup group collaboration systems (in-class)
 1. make a group channel in Slack, invite everyone + me and francesca
 2. share e-mail addresses (maybe in the slack channel?)

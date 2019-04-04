@@ -1,3 +1,19 @@
+***
+## WEEK 10 homework, due Tuesday April 9th
+
+### start merging your prototypes and have a very basic prototype ready to playtest on Tuesday
+- practice pull pulling / merging / merge conflicts during lab!
+- focus on core player movement and actions
+- it's OK if it's buggy and broken, test it anyway
+
+### devlog 10: reflect on your project, ~100 words
+- other than the giant Git mess this week, how else are you feeling?
+- what are you working on this week? is there anything you don't know how to do?
+
+***
+each group: please link to your NEW GitHub repo below! 
+***
+***
 ## PROC GEN LAB, due Monday April 1st @ 9PM
 
 ### devlog 7, due April 1: read chapter 10 "Introduction" of 10PRINT

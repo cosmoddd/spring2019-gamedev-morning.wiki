@@ -1,12 +1,15 @@
 ***
-## WEEK 10 homework, due Tuesday April 9th
+## WEEK 9 homework, due Tuesday April 9th
 
-### start merging your prototypes and have a very basic prototype ready to playtest on Tuesday
-- practice pull pulling / merging / merge conflicts during lab!
+### start merging your work.  have some basic gameplay ready to try during the Tuesday class.
+
+## I want to see everyone having coded **at last one basic piece of gameplay.  It can be very simple or more complex, but everyone must code some piece of gameplay for me to fully count the homework this week.**  Anything we've covered so far in class, from audio to UI raycasting to instantiation to movement -- is fair game.
+
+- practice pulling / merging / merge conflicts during lab!
 - focus on core player movement and actions
 - it's OK if it's buggy and broken, test it anyway
 
-### devlog 10: reflect on your project, ~100 words
+### devlog 9: reflect on your project, ~100 words
 - other than the giant Git mess this week, how else are you feeling?
 - what are you working on this week? is there anything you don't know how to do?
 
@@ -14,6 +17,7 @@
 each group: please link to your NEW GitHub repo below! 
 ***
 ***
+
 ## PROC GEN LAB, due Monday April 1st @ 9PM
 
 ### devlog 7, due April 1: read chapter 10 "Introduction" of 10PRINT

@@ -1,17 +1,21 @@
 ***
 ## WEEK 9 homework, due Tuesday April 9th
 
-### start merging your work.  have some basic gameplay ready to try during the Tuesday class.
-
-## I want to see everyone having coded **at last one basic piece of gameplay.  It can be very simple or more complex, but everyone must code some piece of gameplay for me to fully count the homework this week.**  Anything we've covered so far in class, from audio to UI raycasting to instantiation to movement -- is fair game.
+### GET CONTROLS FUNCTIONAL.  Start merging your work and implementing your systems.  I want to be able to play through something basic so I can get a basic feel for what everyone's going for on Tuesday.  
 
 - practice pulling / merging / merge conflicts during lab!
-- focus on core player movement and actions
-- it's OK if it's buggy and broken, test it anyway
+- focus on core player movement and actions.  **everyone should code at least one thing, even if it's basic**  
+- it's OK if it's buggy, broken or incomplete, test it anyway
 
-### devlog 9: reflect on your project, ~100 words
-- other than the giant Git mess this week, how else are you feeling?
-- what are you working on this week? is there anything you don't know how to do?
+final project prep and prototyping
+go to our class wiki page "FINAL PROJECT"  https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/FINAL-PROJECT-CHECKLIST
+
+Devlog 9, "What Do Prototypes Prototype?"
+read this paper by Apple engineers http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.224.2119 and respond with ~100 words:
+
+what type of prototype is example 2, and why?
+what type of prototype is example 10, and why?
+what kind of prototype are you making for the final project, and why?
 
 ***
 each group: please link to your NEW GitHub repo below! 

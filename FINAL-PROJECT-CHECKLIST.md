@@ -7,14 +7,9 @@
 
 ### PART B: project planning (in-class)
 1. finalize group consensus: which game you want to clone?
-2. PLAY THE GAME in the GAME LIBRARY to research it, discuss and take notes as you play:
+2. PLAY THE GAME to research it, discuss and take notes as you play:
      - what are the most important mechanics / subsystems in the game?
      - how should you scope this project?
 3. discuss: the scope of your project (which levels to clone? which mechanics to clone? what systems? what is doable in the next 5 weeks?)
-	
-### PART C: prototyping (begin in-class, finish for homework)
-1. discuss: what are 4-5 most important subsystems in the game? WRITE IT ON THE WHITEBOARD
-2. assign each group member some kind of system / feature to try to prototype
-	- for example: player controller? camera system? build out a test level with working doors? inventory / pickup? NPC / AI? ... etc.
-        - everyone should be coding something and modeling something.  33
-3.  next week, we will talk about how to merge your work together via "pull requests" in GitHub
+
+**I want to see everyone having coded at last one basic piece of gameplay.  It can be very simple or more complex, but everyone must code some piece of gameplay for me to fully count the homework this week.**  Anything we've covered so far in class, from audio to UI raycasting to instantiation to movement -- is fair game.

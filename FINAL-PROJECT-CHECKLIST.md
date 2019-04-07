@@ -1,5 +1,5 @@
 ## FINAL PROJECT: clone part of a famous 3D game
-- I really do mean: CLONE. Copy *everything* as exactly as you can. The "perfect" project will be totally indistinguishable from the original game.
+- I really do mean: CLONE. Copy *everything* as best as you can. The ideal project will be indistinguishable from the original game, but with some personal touches.
 - Everyone is going to have to make at least 1 3d model and code at least 1 system.
 - **You cannot use any asset ripped from the game.** You must paint every texture, model every object, record every song, etc.
 - **You obviously cannot clone the entire game.** Part of this project is about scoping and planning. How much will you clone? What makes sense to do? 

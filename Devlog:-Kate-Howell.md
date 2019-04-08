@@ -1,4 +1,7 @@
-## Homework Week Seven - 10 Print
+## Homework Week Nine - What do Prototypes do?
+### what type of prototype is example 2, and why? what type of prototype is example 10, and why? what kind of prototype are you making for the final project, and why?
+
+## Homework Week Eight - 10 Print
 ### What is the difference between platform studies and critical code studies?
 critical code studies is the application of critical theory in order to understand and interpret computer science code, while platform studies focuses on the design of the system the code is run on. 
 ### In the “RND(1)” in 10PRINT, What does the “1” do?

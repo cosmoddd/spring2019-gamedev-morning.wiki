@@ -1,3 +1,9 @@
+Week 8 Homework
+---------------------
+1. Example two is primarily a look and feel prototype as it's designed to explore how a user would interact with a specific object. It doesn't take into account the greater role of the application or how it would be executed within a greater program, instead, it purely focuses on making a singular interaction easy and intuitive. 
+2. The tenth example is somewhere between feel and role as it is designed to explore the user experience of a laptop within a certain context. It takes no consideration of the actual materials or testing any true systems, but it begins to answer questions towards what feel they should strive for and what role this architects computer should fulfill for its consumers.
+3. I think for our final project we are creating a prototype somewhere between look and feel, and an implementation prototype as it is a functional system design to replicate the look and feel of a pre-existing game. I wouldn't say it's integrated as it doesn't take great consideration on its role. The role is instead pre-determined. This project's role is a homework assignment and so we don't need to explore the necessity or complexities of our games context. However, the feel and the systems that convey this feel are something we need to delve deeply into.
+
 Week 7 Homework
 ----------------------
 1. Platform studies specifically regards coding and programming on a computational level and considers more technical aspects such as hardware and operating systems. On the other hand, critical code studies looks at code in a similar way some look at a bible: a text open for interpretation, and a representation of the culture and beliefs of the time. Platform studies offer a method through which critical code studies can further investigate.

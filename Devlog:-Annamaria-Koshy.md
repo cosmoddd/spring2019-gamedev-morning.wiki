@@ -1,3 +1,15 @@
+
+### 4/9/2019
+**DEVLOG 9 - _what do prototypes prototype_**
+> What type of prototype is example 2, and why?
+
+Example 2 is a look and feel prototype. It was made to see whether the look and feel of a feature, in this case the handle box interface, was a good idea. It models both the final look of the design decision as well as how it would feel - ie. you can get a feel for how the final handle box would behave as you drag it the box around the room, and you can clearly see how it would look in a final version.
+>  What type of prototype is example 10, and why? what kind of prototype are you making for the final project, and why?:
+
+Example 10 is a look and feel prototype, albeit an early and rough iteration of one. This is because designers were testing out how a portable computer would feel to carry around as well as look using a weight pizza box.
+
+For our final project, we're making an integration prototype. Our game is supposed to be as close to the real game as possible, not only modeling the implementation of the game mechanics and code, but also the look and feel of the original game and the intended role of the game as well. We're not exploring a specific aspect of the game, but rather recreating it and ensuring our game is a complete design on its own.
+***
 ### 4/1/2019
 **DEVLOG 7 - _10PRINT ch 10: introduction_**
 > What is the difference between platform studies and critical code studies?

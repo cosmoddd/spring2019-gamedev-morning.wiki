@@ -1,3 +1,16 @@
+### Week 9_190408
+**- what type of prototype is example 2, and why? what type of prototype is example 10, and why?**
+
+Both Example 2 and 10 are Look and Feel type of prototype since the two cases both focused on demonstrating intended user experience. For Example 2, the 3D interface is not built for the target platform, therefore does not exemplify the actual technical solution. Instead, it functions as a visual representation of intended user interaction experience. The purpose of this prototype is to show how users are going to interact with the design, which makes it a Look and Feel prototype. Similarly, for Example 10, the pizza box is used to test out how the architect is feeling when holding a pizza box size and weight object ---  the intended size and weight of the computer, which is also part of the user experience that Look and Feel prototypes focused on.
+
+
+**- what kind of prototype are you making for the final project, and why?**
+
+Our current stage is making a combination of look and feel prototype and implementation prototype. We are making test build for player control (to see if player feels confortable and intuitive when using the control), and how our desired movement could be realized in Unity, our target platform.
+
+
+---
+
 ### Week 7-8_190401
 #### Chapter 10 <br>
 **-What is the difference between platform studies and critical code studies?**

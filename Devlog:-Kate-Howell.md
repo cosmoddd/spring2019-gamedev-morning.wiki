@@ -1,6 +1,9 @@
 ## Homework Week Nine - What do Prototypes do?
 ### what type of prototype is example 2, and why? what type of prototype is example 10, and why? what kind of prototype are you making for the final project, and why?
 
+Prototype 2 is a look and feel prototype. It was meant to gain insight as to how best to implement the manipulation of the chair in the software. It answered questions like How did it feel to move the chair around in space? Was it institutive for the users? etc. 
+Prototype 10 is also a look and feel prototype. It was meant to examine the needs of an on-site architect. It answered questions like Did the shape and weight feel awkward to the user? How easy was it for the user to use the computer on-site? etc. 
+Our prototype is an integration prototype. We are combining the role it serves the player, the look and feel of the game, and the technical feasibility of it into one prototype.  An integration prototype is the closest to a finished product compared to the other types. 
 ## Homework Week Eight - 10 Print
 ### What is the difference between platform studies and critical code studies?
 critical code studies is the application of critical theory in order to understand and interpret computer science code, while platform studies focuses on the design of the system the code is run on. 

@@ -1,3 +1,18 @@
+**Devlog 9: Protoman**
+
+_what type of prototype is example 2, and why? what type of prototype is example 10, and why? what kind of prototype are you making for the final project, and why?_
+
+Loaded question, Greg, but none that I can't answer (I hope)
+
+Example 2 tests UX, general usability. The purpose was to test if the interface of moving objects around was simple. Things such as bounding box, furniture, and tasks that ask players to move stuff around made this much more obvious.
+
+Example 10 is a physical feel prototype. Sure, the developers may have had the laptop specs on lockdown, but the form was important to make sure it was portable. Since physical design is so important, it was equally important to get a quick prototype down before development could continue. Using a common object that resembles the bare function of a laptop (just opening and closing) was a pretty smart thing to do.
+
+This reminds me actually of the Wii U prototype, but probably a bit more expensive.
+
+![](https://cdn.vox-cdn.com/thumbor/6qYpbpGLrsSrbYh0Xov3rhhbwi0=/27x0:372x230/920x613/filters:focal(27x0:372x230):format(webp)/cdn.vox-cdn.com/assets/1844861/slide002.jpg)
+
+
 **Devlog 8: Not yet, Snake! Its not over yet!**
 
 _Which of the ports do you like most? What does the book say about it?_

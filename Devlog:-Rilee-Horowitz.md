@@ -1,3 +1,9 @@
+HW 9
+
+Example 2 is a 3D look and feel prototype which was made for 3D space-planning and test a user interface featuring a constrained set of manipulations. Example 10 is a rough look and feel prototype of an architect's laptop using a pizza box. This prototype was made to test how the architects would hold their laptops and what other sorts of items they carried with them along with it.
+
+For our project, we're making something that's both a  look and feel and implementation prototype, because we are both trying to match the game feel that the original game and also actually replicate and implement the game's mechanics.
+
 HW 8
 
 I think my favorite port of 10Print is the PATH port, not only because of the weird way that PATH coding works, but also because it uses the '<', '>' and '^' characters in addition to back and forward slashes.

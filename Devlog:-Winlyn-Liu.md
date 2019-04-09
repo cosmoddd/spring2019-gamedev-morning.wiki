@@ -1,3 +1,11 @@
+Devlog 09:
+
+Example 2 is a look and feel prototype, because its purpose is to get feedback about the look and feel of the handle box.  It was intended for quick feedback and users were encouraged to move the chair around the room, and the experience was limited to mostly just that so they could focus on that specific aspect. 
+
+Example 10 is also a look and feel prototype, except this time it’s physical rather than digital.  This one had to do with the design of a portable computer for architects visiting build sites.  They focused on the form the computer would have a weighted a pizza box to serve as a prototype, and observed as the user carried the box with them.
+  
+The final project would be an integrated prototype because we’re trying to clone the game as closely as we can, utilizing all the different types.  
+
 Devlog 08:
 
 I like the Unicode Perl port the most.  It uses characters 9585 and 9586 to approximate PETSCII characters and I think it makes an interesting and satisfying looking geometric design.  

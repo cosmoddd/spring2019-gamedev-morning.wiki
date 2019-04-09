@@ -1,3 +1,11 @@
+**Devlog 9 // "What Do Prototypes Prototype?"**
+
+_*What type of prototype is example 2, and why?_
+
+_*What type of prototype is example 10, and why?_
+
+_*What kind of prototype are you making for the final project, and why?_
+
 **Devlog 7 // "Introduction" of 10PRINT**
 
 _*What is the difference between platform studies and critical code studies?_

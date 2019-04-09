@@ -2,7 +2,11 @@
 
 _*What type of prototype is example 2, and why?_
 
+A look & feel prototype. Because it is a 3D space planning prototype, it simulates what it would be like to look at and interact with without going into how it would affect the user. The purpose is to visualize its look and feel in order to have a grasp on what it will be like once made concrete. 
+
 _*What type of prototype is example 10, and why?_
+
+The pizza-box prototype is a rough look & feel prototype. It simulated the weight and design of the laptop and gave the students an idea of the user experience. 
 
 _*What kind of prototype are you making for the final project, and why?_
 

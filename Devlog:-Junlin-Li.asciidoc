@@ -1,5 +1,7 @@
 ## 4/9/2019:
 
+Dev Log #9:
+
 > what type of prototype is example 2, and why? what type of prototype is example 10, and why? what kind of prototype are you making for the final project, and why?
 
 Example 2: Example 2 is a Look-and-feel prototype for 3D space-planning application. The purpose of example 2 was to get feedback from users as quickly as possible as to whether the look and feel of the handle box user interface was promising. Example 10 is a Pizza-box prototype of an architect's computer. As the prototype is shown by the marker, it is an example of a rough look and feel prototype. The pizza box was a very efficient prototype. 

@@ -22,30 +22,31 @@ Recommended Uses (for the scope of this assignment):
 - Animations
 - Timers 
 
-#Coding example:
+# Coding example:
 
 <using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+**// no need for an Update() function in this script - we're using Coroutines!**
+
 public class CoroutineTest2 : MonoBehaviour
 {
-    // Start is called before the first frame update
         Rigidbody thisRigidbody;
         public float thisForce = 5;
 
     void Start()
     {
-       thisRigidbody  = GetComponent<Rigidbody>();  //get the rigidbody of the object
+       thisRigidbody  = GetComponent<Rigidbody>(); ** //get the rigidbody of the object**
 
-       StartCoroutine(CountDownLaunch());  // initialize the coRoutine you want to start.
+       StartCoroutine(CountDownLaunch());**  // initialize the coRoutine you want to start.**
     }
 
-    IEnumerator CountDownLaunch()           // always declare CoRoutines using IEnumerator
+    IEnumerator CountDownLaunch()        **   // always declare CoRoutines using IEnumerator**
     {
         print("Countdown timer in 5...");
 
-        yield return new WaitForSeconds(1f);   // always use 'yield return' to split up the Coroutine instructions.
+        yield return new WaitForSeconds(1f);  ** // always use 'yield return' to split up the Coroutine instructions.**
 
         print("4...");
 
@@ -63,7 +64,8 @@ public class CoroutineTest2 : MonoBehaviour
 
         yield return new WaitForSeconds(1f);    
 
-        thisRigidbody.AddForce(Vector3.up * thisForce, ForceMode.Impulse);  // after the coundown, you add the force!
+        thisRigidbody.AddForce(Vector3.up * thisForce, ForceMode.Impulse);
+     **  // after the coundown, you add the force!**
     }
 
     IEnumerator SlowLoop()
@@ -76,4 +78,5 @@ public class CoroutineTest2 : MonoBehaviour
 
     }
 
-}> 
+}
+> 

@@ -10,9 +10,7 @@ it's OK if it's buggy and broken, test it anyway
 1) other than the giant Git mess this week, how else are you feeling?
 2) what are you working on this week? is there anything you don't know how to do?
 
-**devlog 10 pt. 2 - Darklands!
-
-Read this article on Microprose's Ill-Fated [Darklands](https://www.filfre.net/2019/03/darklands/)
+**Read this article on Microprose's Ill-Fated [Darklands](https://www.filfre.net/2019/03/darklands/)**
 
 3) What development lessons can you take away from Darklands?  How would you have managed that team differently?
 4) Darklands was from the same publisher that gave us Civilization and Pirates!  What did Sid Meier's Pirates get right that Darklands got wrong?

@@ -14,7 +14,7 @@ it's OK if it's buggy and broken, test it anyway
 
 3) Darklands was from the same publisher that gave us Civilization and Pirates!  What did Sid Meier's Pirates get right that Darklands got wrong?
 4) If **you** were in charge at Microprose, how would you have managed that development of Darklands differently?
-5) Do you see yourself more of a 'Dave Arneson' or a Gary Gygax type of designer?     
+5) Do you see yourself more of a 'Dave Arneson' or a 'Gary Gygax' type of designer?  Explain!     
 
 each group: please link to your NEW GitHub repo below!
 ***

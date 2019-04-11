@@ -12,7 +12,7 @@ it's OK if it's buggy and broken, test it anyway
 
 **Read this article on Microprose's Ill-Fated [Darklands](https://www.filfre.net/2019/03/darklands/)**  
 
-SPOILER - Darklands was hugely influential to titles like Baldur's Gate, Pillars of Eternity, Mount & Blade, and a ton of story-generator RPGs that have come out in the recent past. Darklands was from the same publisher that gave us Civilization (1 & 2) and Sid Meier's Pirates!  They shared a lot of the same team and management.
+SPOILER - Darklands was hugely influential to titles like Baldur's Gate, Pillars of Eternity, Mount & Blade, and a ton of story-generator RPGs that have come out in the recent past. Darklands was from the same publisher (Microprose) that gave us Civilization (1 & 2) and Sid Meier's Pirates!  They shared a lot of the same team and management.
 
 3) What did Sid Meier's Pirates get right that Darklands got wrong?
 4) If **you** were in charge at Microprose, how would you have managed the development of Darklands differently?

@@ -2,7 +2,7 @@
 ***
 ### [FINAL PROJECT + CHECKLIST](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/FINAL-PROJECT-CHECKLIST)
 ***
-###[CO-ROUTINES 101](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/Coroutines-101)
+### [CO-ROUTINES 101](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/Coroutines-101)
 ***
 ### [MID-TERM CHECKLIST](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/MIDTERM-CHECKLIST)
 ***

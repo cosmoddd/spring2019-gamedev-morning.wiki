@@ -12,8 +12,8 @@ it's OK if it's buggy and broken, test it anyway
 
 **Read this article on Microprose's Ill-Fated [Darklands](https://www.filfre.net/2019/03/darklands/)**
 
-3) What development lessons can you take away from Darklands?  How would you have managed that team differently?
-4) Darklands was from the same publisher that gave us Civilization and Pirates!  What did Sid Meier's Pirates get right that Darklands got wrong?
+3) Darklands was from the same publisher that gave us Civilization and Pirates!  What did Sid Meier's Pirates get right that Darklands got wrong?
+4) Do you have any ideas for how **you** could have managed that development of Darklands differently?
 5) Do you see yourself more of a 'Dave Arneson' or a Gary Gygax type of designer?     
 
 each group: please link to your NEW GitHub repo below!

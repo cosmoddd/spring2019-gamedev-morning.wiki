@@ -4,6 +4,8 @@
 ***
 ### [CO-ROUTINES 101](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/Coroutines-101)
 ***
+### [RIGGING IN 12 STEPS](https://unity3d.com/how-to/turn-character-into-player?utm_campaign=saas_global_nurture_2019-Paid-subs-CLC&utm_content=2019-CLC-artist-Character-to-player&utm_medium=email&utm_source=Eloqua)
+***
 ### [MID-TERM CHECKLIST](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/MIDTERM-CHECKLIST)
 ***
 ### [TUTORIAL - Blender to Unity pt. 1 - Materials](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/TUTORIAL---Materials-and-Textures:-Blender-to-Unity)

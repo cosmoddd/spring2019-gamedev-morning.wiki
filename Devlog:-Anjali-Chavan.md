@@ -1,5 +1,20 @@
 **Devlog 10**
 
+_*other than the giant Git mess this week, how else are you feeling?_
+
+I feel accomplished with the coding I have done for the cut scene so far regarding the camera movement. I have never done this type of coding for a 3D game so I had some trouble at first, but I am having more fun with it than I anticipated.
+
+_*what are you working on this week? is there anything you don't know how to do?_
+
+I am continuing to polish the cut scene level, and I currently do not foresee and huge issues. The only aspect I know will take a little more work is the game feel of the camera now that I have gotten it working. 
+
+_*Where did Darklands fall apart at the development level?_
+
+I believe that it began to fall apart at its inception, as it was built on a shaky foundation. Bill Stealey, the head of the company, had no real interest in the game other than the money it could make. His hands-off approach to the production of the game did not help either. Because of this rocky start, it is no wonder that none of the following developmental steps had any organization or reason.
+
+_*If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?_
+
+I would definitely dial back the degree of simulation they were aiming for. I believe that while a high level of realism could be cool, the game being enjoyable should come first. In addition, realistic simulation does not guarantee immersion, which I contend is leagues more important for a game. I think that they should have had more of a focus on cohesion and chosen one or two main mechanics to perfect. I believe that their system of collecting incidents and anecdotes is interesting and compelling, but could do without the randomization. 
 
 **Devlog 9 // "What Do Prototypes Prototype?"**
 

@@ -4,6 +4,8 @@ I Feel like i may not know how to interpolate the physics of the sliding on the 
 Darklands fell apart in terms of communication and having a methodology.
 I would cut some of the character customization because it seems overly complex.  
 
+**Under 100 words on this assignment.  It could use a bit more content here.**
+
 Print10:
 
 

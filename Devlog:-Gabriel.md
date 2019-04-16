@@ -7,8 +7,9 @@ This week I'm going to work on spreading out some of my scripts so that they're 
 
 ### ***Read this article on Microprose's Ill-Fated [Darklands](https://www.filfre.net/2019/03/darklands/)***
 #### **3) Where did Darklands fall apart at the development level?** 
-"It was plagued by poor communication and outright confusion from beginning to end, as Arnold Hendrick and his colleagues improvised like mad in the process of making a game that was like nothing any of them had ever tried to make before."
+"It was plagued by poor communication and outright confusion from beginning to end, as Arnold Hendrick and his colleagues improvised like mad in the process of making a game that was like nothing any of them had ever tried to make before." This is a pretty succinct explanation of everything wrong with the design. Their hands off approach simply didn't work with a game of this scope.
 #### **4) If you were in charge of Darklands' development team, what would you cut from its design?   What would you keep?  And why?**
+Honestly I don't know where to start. This is possibly the most bloated design I've seen in a game from this era. It's a bit hard to answer this question without first-hand experience with the game, since I have to take this reviewers word for the merits of different systems. The "generative narrative" seems interesting, but it needs a much tighter design surrounding it.
 
 ***
 ### ***Comments on a 3d modeling thread***

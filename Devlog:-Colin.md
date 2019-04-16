@@ -1,3 +1,9 @@
+Feeling okay going into making the mesh for this level since i've never made a mesh of that scale before. 
+I Feel like i may not know how to interpolate the physics of the sliding on the mesh.
+
+Darklands fell apart in terms of communication and having a methodology.
+I would cut some of the character customization because it seems overly complex.  
+
 Print10:
 
 

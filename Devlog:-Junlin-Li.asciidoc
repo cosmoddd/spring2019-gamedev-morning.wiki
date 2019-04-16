@@ -2,19 +2,19 @@
 
 Dev Log 10:
 
-> 1. Other than the giant Git mess this week, how else are you feeling?
+> Other than the giant Git mess this week, how else are you feeling?
 
 I am actually feeling kinda great since we've sorted out all the git issues that we have faced earlier on. Right now I am just going to be focused on coin animations and sound designs for the game.
 
-> 2. What are you working on this week? is there anything you don't know how to do?
+> What are you working on this week? is there anything you don't know how to do?
 
 This week I am going to work on implementing more sound into the game. I want to set some triggers so the music will only be played in a specific location. I think the challenge of this will be to play the music smooth and natural. 
 
-> 3. Where did Darklands fall apart at the development level?
+> Where did Darklands fall apart at the development level?
 
 Darkland fell apart when the team had no communication and coordination from the beginning to the end. And the person who was supervising the project was not doing his job correctly.
 
-> 4. If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?
+> If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?
 
 Instead of cutting and keeping things, I would love to fix the bug first to keep the game fluent to play. As I scroll down the comment, many people appreciated the complexity of the game and the narrative. However, many people leave because of bugs. Therefore, fixing bugs would definitely be my No.1 priority for the project.  
 

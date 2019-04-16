@@ -1,3 +1,5 @@
+### ***pt. 1: reflect on your project, ~100 words***
+***
 ### ***Comments on a 3d modeling thread***
 Link: https://polycount.com/discussion/208295/ue4-wip-sword-shrine
 

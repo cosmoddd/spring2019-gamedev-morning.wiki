@@ -6,7 +6,7 @@ I'm feeling pretty good about our project. We've been making good progress, and 
 >What are you working on this week? is there anything you don't know how to do?
 
 This week I've been working on getting our start menu working, helping out a little with the mouse movement of the hole, and fixing bugs. I worked a little on learning how to get the lighting right and started implementing the water launcher as well.
---
+
 >Where did Darklands fall apart at the development level?
 
 From the very beginning there was a lack of communication and coordination amongst the developers. There was an intense lack of planning; the developers seemed to be trying to improvise their way through most of the game, a lead programmer was not made aware of the entire scope of the game or even what it was at its core, and they went over budget time and time again.

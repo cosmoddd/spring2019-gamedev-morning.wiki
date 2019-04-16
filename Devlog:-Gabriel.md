@@ -1,14 +1,14 @@
 ### ***Devlog pt. 1: reflect on your project, ~100 words***
-## **1) other than the giant Git mess this week, how else are you feeling?**
+#### **1) other than the giant Git mess this week, how else are you feeling?**
 I'm feeling like our group is ahead of the curve. We've managed to complete a lot of the core systems for Doom such as the UI, pickups, basic movement, and enemy AI. There are still some big hurdles ahead, getting the enemy AI to work nicely with the maps and levels, working out projectiles, and etc. but I feel like we're in a good place. 
 
-## **2) what are you working on this week? is there anything you don't know how to do?**
+#### **2) what are you working on this week? is there anything you don't know how to do?**
 This week I'm going to work on spreading out some of my scripts so that they're more specialized and clean. I'm also going to work out the projectiles script and design my obligatory model for the game.
 
 ### ***Read this article on Microprose's Ill-Fated [Darklands](https://www.filfre.net/2019/03/darklands/)***
-## **3) Where did Darklands fall apart at the development level?** 
+#### **3) Where did Darklands fall apart at the development level?** 
 "It was plagued by poor communication and outright confusion from beginning to end, as Arnold Hendrick and his colleagues improvised like mad in the process of making a game that was like nothing any of them had ever tried to make before."
-## **4) If you were in charge of Darklands' development team, what would you cut from its design?   What would you keep?  And why?**
+#### **4) If you were in charge of Darklands' development team, what would you cut from its design?   What would you keep?  And why?**
 
 ***
 ### ***Comments on a 3d modeling thread***

@@ -1,8 +1,20 @@
 HW 10
 
 >Other than the giant Git mess this week, how else are you feeling?
+
+I'm feeling alright, Git hasn't been so horrible and I think our group is chugging along at a good pace. We've got a lot of the core mechanics of the game working for the most part, aside from a few small bugs or problems, but those aren't unsolvable.  
+
 >What are you working on this week? is there anything you don't know how to do?
 
+This week I've been working on getting the catapult to work and having the hole move with the mouse cursor as opposed to keyboard control. I've been fairly on top of how to do everything so far, at least in getting things working in their most simple form. Its debugging and getting things polished that has been a bit of a challenge.
+
+>Where did Darklands fall apart at the development level?
+
+The Darklands development team fell apart when it came to communication and planning. The team did a horrible job talking to one another about what the game would actually be. The lead programmer didn't even know what the game was going to be.
+
+>If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?
+
+I would cut the over complicated systems in favor for more tight, solid systems that make sense. The randomly generated world and story was very cool, but I fear it made the game overly complicated and nebulous in narrative. I would opt for a set story and try to incorporate randomly generated world and story elements. 
 
 HW 9
 

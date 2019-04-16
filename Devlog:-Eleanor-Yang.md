@@ -1,3 +1,29 @@
+### Week 10_190416
+**- other than the giant Git mess this week, how else are you feeling?**
+
+I kept working on the Cinemachine system over the weekend to achieve a smooth transition for most of the cameras. I fixed the issue where the player sometimes would walk towards the camera instead of walking forward. Also, I spend some time making my models as well.
+
+
+** -what are you working on this week? is there anything you don't know how to do?**
+
+Keep working on modeling and animation. I'll try to remember how to do rigging for skin weight painting.
+
+
+
+**- Where did Darklands fall apart at the development level?**
+
+The over-complexity of systems, lack of communications, and over-ambition for scope. MicroProse was too optimistic about the project that they were not familiar with, and they were too pushy for complex systems and simulations. The character-generation system, real-time combat system, procedural narrative, and alchemical crafting all overlap upon one another arbitrarily, without smoothly blending together. Also, it seems like the development team does not have a clear vision about the game they were making during the design process, neither did they know what kinds of experience they wanted to emphasize and let the players perceive. There is clearly some communication and scoping issue within the team.
+
+
+**- If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?**
+
+I would first cut off the procedural narrative and replaced it with a handcrafted storyline. Since Darklands want to achieve in-depth simulation via complex systems, it is crucial for its narrative to control the pace that player encounter these new systems. Also, doing hand design narrative could help incredibly with balancing problems, and probably saving some times for the project to be actually finished.
+
+
+
+---
+
+
 ### Week 9_190408
 **- what type of prototype is example 2, and why? what type of prototype is example 10, and why?**
 

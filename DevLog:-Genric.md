@@ -1,3 +1,13 @@
+**Devlog 10: Reflection**
+
+Over the past few weeks, it was interesting to budget time on this project. Because of the fact that work is split between teams, as well as the workload the other classes have, I find myself working mainly during classes on a lot of the scripts. I also have to wait for things to pull together before going to far. If I work on something for too long, I risk creating an asset that doesn't work out with the group, thus wasting everyone's time.
+
+For this week, it is all about sliding. There is a bunch of tutorials on youtube I just need to sit down and stare at in order to get the essence of sliding down for this remake. Rilee provided some hard math, but I am wondering if there is anything else that can work for the project? Perhaps forcing a push when a player touches a slope of a certain limit could work.
+
+_The Darklands_
+
+Besides Stealey's general disinterest in the genre of the title, his ambitious yet hands-off approach was very damning to the game's development. It was also the first of its kind as well, having too many mechanics that were new to the developers to create. If it were up to me, I'd scale down the production to focus on one new mechanic and work from there instead. That way, the game can still be wildly unique from other CRPGs but not be too different to alienate an audience. Having new mechanics would be awesome, especially in what seems like an age in where the Tolkein fantasy genre was so prominent thanks to D&D.
+
 **Devlog 9: Protoman**
 
 _what type of prototype is example 2, and why? what type of prototype is example 10, and why? what kind of prototype are you making for the final project, and why?_

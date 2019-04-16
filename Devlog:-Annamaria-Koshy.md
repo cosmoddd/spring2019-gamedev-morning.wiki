@@ -1,4 +1,19 @@
+### 4/9/2019
+**DEVLOG 10 - _project reflections & darklands_**
+>Other than the giant Git mess this week, how else are you feeling?
 
+I'm feeling pretty good about our project. We've been making good progress, and though we still don't have all the mechanics implemented, a lot of the core stuff is there. Our hole works, the catapults launches things out, you can move the hole around. We're all getting a lot of work done and at a good pace.
+>What are you working on this week? is there anything you don't know how to do?
+
+This week I've been working on getting our start menu working, helping out a little with the mouse movement of the hole, and fixing bugs. I worked a little on learning how to get the lighting right and started implementing the water launcher as well.
+--
+>Where did Darklands fall apart at the development level?
+
+From the very beginning there was a lack of communication and coordination amongst the developers. There was an intense lack of planning; the developers seemed to be trying to improvise their way through most of the game, a lead programmer was not made aware of the entire scope of the game or even what it was at its core, and they went over budget time and time again.
+>If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?
+
+I would keep the generated world, scale down the character creation, and cut the complicated menus of locations and streamline that. The number of passages a system like that creates weighs down the development incredibly, and often leads to just worse writing in general. The generated world is really an interesting and unusual manner of creating a world for this style of game, and could really stand out if worked on further. The character creation is a really fun concept, but I think for practicality's sake should be at least, in part, scaled down. A lengthy character creation process can weigh down a game immensely.
+***
 ### 4/9/2019
 **DEVLOG 9 - _what do prototypes prototype_**
 > What type of prototype is example 2, and why?

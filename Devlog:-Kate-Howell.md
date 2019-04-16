@@ -1,3 +1,15 @@
+## Homework Week Ten- Reflect and Darklands
+### other than the giant Git mess this week, how else are you feeling?
+behind sums it up in one word but you seem to want more. I made a schedule but it doesnt seem like something we can achieve. I guess I'm just worried about 3D models, the game has so much. And the background music? can I get a How To: ? 
+### what are you working on this week? is there anything you don't know how to do?
+I fully don't understand how they achieve the projector in the game. This week I made a narration script(like not code, actual script) in hopes to expedite the recording process. Were not sure whos going to do the voice acting, everyone in the group is supposed to record a couple of lines to test.  I also worked an achievement system. I made a class of achievements so it's easy for us to add to it but I had problems implementing it that I need to solve this week. 
+
+### Where did Darklands fall apart at the development level?
+it fell apart in the beginning when the group was given complete control with no oversight, and the people in charge were lacking experience. They had a grand idea and didn't fully understand what they were getting into with a massive CRPG at that time. 
+### If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?
+it could obviously use some UI upgrades but the game was way too complex for its time period, which the article mentions. It needed to be more casual. And the magical elements should've been more related to the storyline in explaining why all these mechanics existed. If youre going to add a complex magic system, it should influence the game more than just a style of combat.
+
+
 ## Homework Week Nine - What do Prototypes do?
 ### what type of prototype is example 2, and why? what type of prototype is example 10, and why? what kind of prototype are you making for the final project, and why?
 

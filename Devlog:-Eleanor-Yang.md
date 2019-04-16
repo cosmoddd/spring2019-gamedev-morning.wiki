@@ -4,7 +4,7 @@
 I kept working on the Cinemachine system over the weekend to achieve a smooth transition for most of the cameras. I fixed the issue where the player sometimes would walk towards the camera instead of walking forward. Also, I spend some time making my models as well.
 
 
-** -what are you working on this week? is there anything you don't know how to do?**
+**- what are you working on this week? is there anything you don't know how to do?**
 
 Keep working on modeling and animation. I'll try to remember how to do rigging for skin weight painting.
 

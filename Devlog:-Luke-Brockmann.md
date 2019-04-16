@@ -1,7 +1,8 @@
-Week 8 Homework
+Week 9 Homework
 ---------------------
 1. I have to say, I'm very concerned about this assignment. The problem is unlike some other projects this one seems exceedingly easy until it isn't. And it's impossible to know at what point it will cease to be simple but I can see it coming and I'm not quite how to prepare for that. For example the level generation and getting the audio lines perfect will certainly be colossal tasks, however, we just aren't there yet. Basically, things are smooth sailing as it but soon that won't be the case and I can't work out what I can do now to stop that from happening. 
 2. This week I'm mainly working on compiling. Adding triggers where they're supposed to be, setting up prefabs and organizing game objects. It's mainly just busy work that somebody has to do so it's not all too difficult. The thing I constantly fret over is whether or not I should be tinkering with other's codes and if me moving this or deleting that will ruin the git. 
+
 Week 8 Homework
 ---------------------
 1. Example two is primarily a look and feel prototype as it's designed to explore how a user would interact with a specific object. It doesn't take into account the greater role of the application or how it would be executed within a greater program, instead, it purely focuses on making a singular interaction easy and intuitive. 

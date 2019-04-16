@@ -1,3 +1,9 @@
+HW 10
+
+>Other than the giant Git mess this week, how else are you feeling?
+>What are you working on this week? is there anything you don't know how to do?
+
+
 HW 9
 
 Example 2 is a 3D look and feel prototype which was made for 3D space-planning and test a user interface featuring a constrained set of manipulations. Example 10 is a rough look and feel prototype of an architect's laptop using a pizza box. This prototype was made to test how the architects would hold their laptops and what other sorts of items they carried with them along with it.

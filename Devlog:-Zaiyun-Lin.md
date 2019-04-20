@@ -1,3 +1,26 @@
+DEVLOG 10: 
+other than the giant Git mess this week, how else are you feeling?
+I am feeling pretty good this week since I have contributed a lot of works to my team. I am especially proud of my replication of the main menu screen of Stanley Parable. I figured out the way to recreate the "camera trick" in that screen.   
+
+what are you working on this week? is there anything you don't know how to do?
+This week I am working on fixing bugs in the previous script and producing more 3D models. I don't know how to create/make textures, like the textures of a stained wall.
+
+Where did Darklands fall apart at the development level?
+From the beginning of the project, the developers failed to communicate. There was lack of planning and lack of the understanding of the scope of the project.
+
+If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?
+I would cut the randomly generated map and simplify the character creation.
+
+DEVLOG 09：
+
+what type of prototype is example 2, and why? 
+Example 2 is Look and feel prototype. The purpose of Example 2 was to get feedback from
+users as quickly as possible as to whether the look and feel of the handle box user interface was promising.  
+what type of prototype is example 10, and why?
+Example 10 is also a look and feel prototype. It focused on " what form would be appropriate for their users" and the feel of the product by observing "how he carried the box."
+
+We are making an integration prototype for our final. The prototype should visually be identical with the actual game, and also the feeling of the game should be as close as possible to the Stanley Parable. We are trying to recreate a complete experience of the original game in our protorype.
+
 DEVLOG 08:
 
 For me, Perl port seems like can yield the best result especially when using Unicode characters.

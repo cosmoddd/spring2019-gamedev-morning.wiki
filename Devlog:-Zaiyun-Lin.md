@@ -9,7 +9,8 @@ Where did Darklands fall apart at the development level?
 From the beginning of the project, the developers failed to communicate. There was lack of planning and lack of the understanding of the scope of the project.
 
 If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?
-I would cut the randomly generated map and simplify the character creation.
+
+I would cut the randomly generated map and simplify the character creation. Because I believe a well-designed map could provide a far more enjoyable experience than a randomly generated map.
 
 DEVLOG 09：
 

@@ -1,3 +1,11 @@
+## WEEK 11 homework, due April 23rd
+Be ready to playtest again.  You should REALLY have your core figured out by now
+
+devlog 11: project check-in
+* how did code review go? did you learn / realize anything about any part of your project, or workflow?
+* talk about one thing you are doing well
+* talk about one thing you need to improve; how are you going to improve at it?
+
 ## WEEK 10 homework, due April 16th
 ### PRELIMINARY PLAYTEST
 

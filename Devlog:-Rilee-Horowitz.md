@@ -1,3 +1,13 @@
+HW 11
+>how did code review go? did you learn / realize anything about any part of your project, or workflow?
+It went well, we all seem to be on the same page when it comes to our workflow.
+
+>talk about one thing you are doing well
+I'm doing modelling well, according to Annamaria. I think that my models are very similar to the models from the game.
+
+>talk about one thing you need to improve; how are you going to improve at it?
+Modelling faster and commenting my code. I take a lot of time to model things from reference, and I feel that I am too slow. Also I am trying to be more conscious of code commenting.
+
 HW 10
 
 >Other than the giant Git mess this week, how else are you feeling?

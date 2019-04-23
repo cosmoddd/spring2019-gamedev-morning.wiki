@@ -1,4 +1,4 @@
-**Devlog 11*
+**Devlog 11**
 
 _*how did code review go? did you learn / realize anything about any part of your project, or workflow?_
 

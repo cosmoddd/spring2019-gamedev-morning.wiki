@@ -10,7 +10,7 @@ I'm doing my tasks well, I suppose. I did a bit more modelling than I did coding
 
 >talk about one thing you need to improve; how are you going to improve at it?
 
-I think one thing I can improve is being more confident on the project and taking initiative for myself. Sometimes I feel too hesitant when working on assignments.
+I think one thing I can improve is being more confident on the project and taking initiative for myself. Sometimes I feel too hesitant when working on assignments.  **Embrace the unknown - this is the time to really go for it.  No need to hold back.**
 
 ## Week 7: 10 Print Introduction & Port to Other Platforms
 

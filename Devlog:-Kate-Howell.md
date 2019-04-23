@@ -1,6 +1,13 @@
+## Homework Week Eleven- Project Update
+### how did code review go? did you learn/realize anything about any part of your project, or workflow?
+well, I realized that you cant add a sprite to a class object very easily. I found a  way around it. I continue to learn more about source tree. Hope we didn't break it again this week. 
+### talk about one thing you are doing well
+I think I'm finding ways to implement all the different scripts well. I'm also doing a lot of project organization to make it easier for everyone else. I took photos of all the models and wrote the scripts, wrote out audio cues and all the different possible levels. I did this to help everyone else so we can potentially meet the deadline. 
+### talk about one thing you need to improve; how are you going to improve at it?
+I think we all code a little differently so I wanna work on understanding other peoples view of a problem. I have a set way in my head, but it's often not to the best way to do it. I need to make time to talk to everyone about their code in depth, and mine to ensure our different scripts work well. This will be more important in a week or two when we have more scripts working together. 
 ## Homework Week Ten- Reflect and Darklands
 ### other than the giant Git mess this week, how else are you feeling?
-behind sums it up in one word but you seem to want more. I made a schedule but it doesnt seem like something we can achieve. I guess I'm just worried about 3D models, the game has so much. And the background music? can I get a How To: ? 
+behind sums it up in one word but you seem to want more. I made a schedule but it doesn't seem like something we can achieve. I guess I'm just worried about 3D models, the game has so much. And the background music? can I get a How To: ? 
 ### what are you working on this week? is there anything you don't know how to do?
 I fully don't understand how they achieve the projector in the game. This week I made a narration script(like not code, actual script) in hopes to expedite the recording process. Were not sure whos going to do the voice acting, everyone in the group is supposed to record a couple of lines to test.  I also worked an achievement system. I made a class of achievements so it's easy for us to add to it but I had problems implementing it that I need to solve this week. 
 

@@ -1,3 +1,19 @@
+### Week 11_190423
+**- how did code review go? did you learn / realize anything about any part of your project, or workflow?**
+
+The core code of our group is quite complete functional-wise. We haven't start actually building the level, but we basically have all the parts that we need to build up the gameplay. I feel like we are in good progress if we can finish all functional code by this weekend and start working on modeling and visuals.
+
+**- talk about one thing you are doing well**
+
+I am pretty happy with my Mario model. I have re-topologized the entire mesh, uv mapped and textured the hat, and finished cutting seams for the rest of the mesh. I went through some tutorials as a recap for rigging and skin binding. I am planning to work on the rig first and texture it later.
+
+**- talk about one thing you need to improve; how are you going to improve at it?**
+
+I should have started re-topology right away after I finished sculpting, instead of trusting Zbrush's auto ZRemesh and realizing it totally messed up my intended edges for uv seams.  
+
+
+---
+
 ### Week 10_190416
 **- other than the giant Git mess this week, how else are you feeling?**
 

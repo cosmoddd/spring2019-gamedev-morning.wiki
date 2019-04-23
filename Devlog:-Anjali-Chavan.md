@@ -1,3 +1,11 @@
+**Devlog 11*
+
+_*how did code review go? did you learn / realize anything about any part of your project, or workflow?_
+
+_*talk about one thing you are doing well_
+
+_*talk about one thing you need to improve; how are you going to improve at it?_
+
 **Devlog 10**
 
 _*other than the giant Git mess this week, how else are you feeling?_

@@ -2,9 +2,15 @@
 
 _*how did code review go? did you learn / realize anything about any part of your project, or workflow?_
 
+While  I am still very inexperienced with programming, I have gotten miles better since intro to game dev. I have gotten better at figuring things out in less steps and combining scripts when it makes sense to. I am also no longer afraid to try out more advanced ways to program things. That being said, my code is not very organized and definitely has more variables than necessary. 
+
 _*talk about one thing you are doing well_
 
+2D asset creation has always been something I enjoy doing, so I feel that all of the UI elements I am working on look nice. I also think that I am doing well figuring out how to code things even when I can't find a clear tutorial on something. 
+
 _*talk about one thing you need to improve; how are you going to improve at it?_
+
+I need to improve my speed, and probably my priorities. I have spent so much time fine tuning the parts that I have been working on, that I haven't started certain other elements that I need to finish within a couple of weeks. 
 
 **Devlog 10**
 

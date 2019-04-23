@@ -1,3 +1,22 @@
+## 4/23/2019:
+
+Dev Log 11:
+
+> how did code review go? did you learn/realize anything about any part of your project, or workflow?
+
+Yep. Before I have never thought that I could've done that much with coding. However, as time passes by, I feel that I have learned so much from not only coding but working on a project as a team. 
+
+> talk about one thing you are doing well
+
+I feel like I can turn some insignificant stuff into something other people really like. For example, in our project, the jumping gives Mario some characteristics and energy. With the old jumping style, those characteristics would not be shown. 
+
+> talk about one thing you need to improve; how are you going to improve at it?
+
+I feel like I need to improve on many things. Especially task managing. I need to tell myself to put something on priority, not just focus on something and work on it non-stop. I need to tell myself to finish something important first, and leave other businesses aside. 
+
+
+
+
 ## 4/16/2019:
 
 Dev Log 10:

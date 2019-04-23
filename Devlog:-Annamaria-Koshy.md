@@ -1,4 +1,16 @@
-### 4/9/2019
+### 4/23/2019
+**DEVLOG 11 - _project check in_**
+>How did code review go? Did you learn / realize anything about any part of your project, or workflow?
+
+Code review went well; everyone was on track and was getting things done. Models are getting done at a good pace, no new scripts (or rather, no functional new scripts) had been made, so there wasn't much else to look at other than implementation of new shading techniques, a polishing of the movement, and some minor bug fixes (ie. having raycasting the hole to a point ignore objects that weren't the ground).
+>Talk about one thing you are doing well.
+
+I think I'm doing a well at realizing the mechanics of the original game and getting a similar overall fee, as well as trying out new techniques to make assets; ie. I tried making a sound effect for when the hole grew.
+>Talk about one thing you need to improve; how are you going to improve at it?
+
+I need to work more on my skills in terms of developing as a team. I forget to comment code often, I sometimes start working on things in my scenes without letting other people know, and I forget that to check in with my team often. I'm going to improve at it by trying to be more communicative from now on.
+***
+### 4/16/2019
 **DEVLOG 10 - _project reflections & darklands_**
 >Other than the giant Git mess this week, how else are you feeling?
 

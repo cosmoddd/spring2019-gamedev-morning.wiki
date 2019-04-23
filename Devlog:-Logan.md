@@ -1,3 +1,17 @@
+## Week 11: Project Progress
+
+>how did code review go? did you learn / realize anything about any part of your project, or workflow?
+
+I think it went alright, although I guess I didn't really learn too much about the project. Well, I guess I learned how making levels worked and what not. We seem to be ahead of schedule, but perhaps we shouldn't get ahead of ourselves.
+
+>talk about one thing you are doing well
+
+I'm doing my tasks well, I suppose. I did a bit more modelling than I did coding so far, so I guess I'm doing modelling pretty well. I made the first room in the first level, which wasn't much, but it felt pretty nice.
+
+>talk about one thing you need to improve; how are you going to improve at it?
+
+I think one thing I can improve is being more confident on the project and taking initiative for myself. Sometimes I feel too hesitant when working on assignments.
+
 ## Week 7: 10 Print Introduction & Port to Other Platforms
 
 ### Introduction

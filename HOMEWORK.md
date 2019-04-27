@@ -1,5 +1,5 @@
 ## WEEK 12 homework, due April 30rd
-Be ready to playtest for BFOD.  Basic gameplay should be working and visual representation should be there, even if it's not 100%  I will be checking all git commits to see that all individual team members have submitted work to the project since this past week.
+Be ready to playtest for BFOD.  Basic gameplay should be working and visual representation should be there, even if it's not 100%.  I will be checking all git commits to see that all individual team members have submitted work to the project since this past week.
 
 devlog 12: project check-in
 * emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?

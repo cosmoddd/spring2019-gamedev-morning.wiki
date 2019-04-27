@@ -1,3 +1,10 @@
+## WEEK 12 homework, due April 30rd
+Be ready to playtest for BFOD.  Things should be working.  I will be checking all git commits to see that all individual team members have submitted work to the project.
+
+devlog 12: project check-in
+* emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
+* talk about one specific problem that happened with the project, and how the group fixed it
+
 ## WEEK 11 homework, due April 23rd
 Be ready to playtest again.  You should REALLY have your core figured out by now
 

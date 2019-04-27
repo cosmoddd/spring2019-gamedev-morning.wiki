@@ -22,4 +22,24 @@
      - how should you scope this project?
 3. discuss: the scope of your project (which levels to clone? which mechanics to clone? what systems? what is doable in the next 5 weeks?)
 
-**I want to see everyone having coded at last one basic piece of gameplay.  It can be very simple or more complex, but everyone must code some piece of gameplay for me to fully count the homework this week.**  Anything we've covered so far in class, from audio to UI raycasting to instantiation to movement -- is fair game.
+
+## PART C FINAL PROJECT DELIVERABLES, due May 14 at 3PM EST
+
+### 1. itch.io page (1 per group)
+- webgl build or standalone download
+- 1 paragraph description with 2+ screenshots
+- link to game footage on youtube or whatever
+	- hint: get OBS, build your game, set Window Source to your game, click "Start Recording", play for a few minutes, then upload the file to youtube... [tutorials here](https://www.google.com/search?q=how+to+record+a+game+with+obs)
+- **PASTE A LINK TO THE FINAL PROJECT ITCH IO PAGE BELOW!**
+
+### 2. documentation (1 per person), submit via Slack DM to me
+- 1 link to some code you wrote on GitHub... this should be something substantial and shipped in the game; if you need to explain your authorship, please write a sentence or two; if I find out you copy-and-pasted rando code without any modification or understanding, then I will lower your grade
+- 1 image of a model you made in Blender, with wireframe overlay enabled
+- 1 link to a page on your final project github wiki -- documentation that you wrote!
+	- 150+ words about how 1 "system" or feature of your game works
+        - try to explain as if someone else had to recreate your system without seeing your code or scene; be detailed and specific and use plain language
+	- examples: "how does damage work?", "how does this NPC AI work?", "how does movement work", "how does it know when to play X sound", "how does the intro cutscene work", etc.
+	- it doesn't have to be about something you coded or built personally, it can be any game system or feature made by your team
+***
+link to your final project itch io page below here, one link per group:
+

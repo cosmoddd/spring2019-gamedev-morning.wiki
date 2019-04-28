@@ -1,3 +1,12 @@
+### ***WEEK 12 homework, due April 30rd***
+#### **emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?**
+#### **talk about one specific problem that happened with the project, and how the group fixed it**
+
+### ***WEEK 11 homework, due April 23rd***
+#### **how did code review go? did you learn / realize anything about any part of your project, or workflow?**
+#### **talk about one thing you are doing well**
+#### **talk about one thing you need to improve; how are you going to improve at it?**
+
 ### ***Devlog pt. 1: reflect on your project, ~100 words***
 #### **1) other than the giant Git mess this week, how else are you feeling?**
 I'm feeling like our group is ahead of the curve. We've managed to complete a lot of the core systems for Doom such as the UI, pickups, basic movement, and enemy AI. There are still some big hurdles ahead, getting the enemy AI to work nicely with the maps and levels, working out projectiles, and etc. but I feel like we're in a good place. 

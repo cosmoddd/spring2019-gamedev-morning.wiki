@@ -1,3 +1,9 @@
+**Devlog 12: Oops**
+
+I feel a mix of emotions right now concerning this project! I love Mario a lot. I love working in Unity a lot, and my team is pretty awesome in how we put our minds together in solving general problems and git stuff. Yet, I am quite tired of everything so far. This is not really due to the project at all, but mostly due to the usual end of school year workload that invades our lives so suddenly. Quite honestly, I could be putting a lot more into this project, but sometimes other stuff gets in the way too.
+
+For problems, we are (and still trying) to fix our camera system. The danger of trying to all fix it at once was making sure we don't mess up with the scripts or anything, so it was like conducting a surgery, except my hands are always shaky. Still, communicating with the team in person to fix this problem was the best way to go. Jay managed to get something working, and although it created a bit more problems, it was at least one less thing to worry about.
+
 **Devlog 10: Reflection**
 
 Over the past few weeks, it was interesting to budget time on this project. Because of the fact that work is split between teams, as well as the workload the other classes have, I find myself working mainly during classes on a lot of the scripts. I also have to wait for things to pull together before going to far. If I work on something for too long, I risk creating an asset that doesn't work out with the group, thus wasting everyone's time.

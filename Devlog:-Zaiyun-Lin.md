@@ -1,19 +1,26 @@
 DEVLOG 12:
 
 **emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?...and why do you feel that way?**
+
 I am excited about the final presentation of this project, and I extremely enjoyed the development process especially because there is no pressure game design wise, and no pressure from team cooperation cause we have a great team! We are not perfectly along with the schedule, but we are making steady progress. 
 
-talk about one specific problem that happened with the project, and how the group fixed it
+**talk about one specific problem that happened with the project, and how the group fixed it**
+
 I haven't encountered major problems personally, but as a team, we got some trouble with Sourcetree. It is abstract and non-intuitive, and we always got all kind of errors when merging our branches. We fixed those problems by asking Greg, the person who fixes everything. 
 
 
 DEVLOG 11:
 
-**how did code review go? did you learn / realize anything about any part of your project, or workflow?**
+****how did code review go? did you learn / realize anything about any part of your project, or workflow?****
+
 I definitely learn new stuff from the review of code. I realize that there are many systems can actually be implemented using more succinct and advanced functions.  
+
 **talk about one thing you are doing well**
+
 I am making 3D models at full speed and so far encounter almost no problems or obstacles. 
+
 **talk about one thing you need to improve; how are you going to improve at it?**
+
 I need to improve my programming skill, I feel like I was using way too much if statement and those simple codes instead of using the more efficient function. I know how some of the advanced functions work, I am just lazy to employ them to my actual project.
 
 DEVLOG 10: 

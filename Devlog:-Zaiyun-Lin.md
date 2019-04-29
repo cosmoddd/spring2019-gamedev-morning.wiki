@@ -1,4 +1,13 @@
+DEVLOG 11:
+how did code review go? did you learn / realize anything about any part of your project, or workflow?
+I definitely learn new stuff from the review of code. I realize that there are many systems can actually be implemented using more succinct and advanced functions.  
+talk about one thing you are doing well
+I am making 3D models at full speed and so far encounter almost no problems or obstacles. 
+talk about one thing you need to improve; how are you going to improve at it?
+I need to improve my programming skill, I feel like I was using way too much if statement and those simple codes instead of using the more efficient function. I know how some of the advanced functions work, I am just lazy to employ them to my actual project.
+
 DEVLOG 10: 
+
 other than the giant Git mess this week, how else are you feeling?
 I am feeling pretty good this week since I have contributed a lot of works to my team. I am especially proud of my replication of the main menu screen of Stanley Parable. I figured out the way to recreate the "camera trick" in that screen.   
 

@@ -1,3 +1,13 @@
+## Week 12: Project Progress
+
+>emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
+
+I'm starting to feel very nervous for the project, mainly because there's still work to be done and I personally don't know if we have the time to finish it. It doesn't help that other classes have their own end-of-the-year demands that we all have to work on. I'm also really nervous about how I'm doing as a team mate. Sometimes I feel like I'm lacking or falling behind the rest of the team. This week wasn't really the best for me work-wise, either, so I know I need to improve.
+
+>talk about one specific problem that happened with the project, and how the group fixed it
+
+There was one point where the code wasn't working on my project. The enemy wasn't taking damage, even though I was firing at them. The problem was fixed after I merged with another branch, however.
+
 ## Week 11: Project Progress
 
 >how did code review go? did you learn / realize anything about any part of your project, or workflow?

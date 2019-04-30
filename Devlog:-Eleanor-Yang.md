@@ -5,6 +5,7 @@
 I am actually a little concerned about our group since the movement script has not made much progress over the last week. Partially because although I have set up the Cinemachine and trigger system very early in the process, my team members are not familiar with that system, and cooperating camera move using scripts and plugins takes time. I am pretty confident that I'll get my character model and animation part done soon since I have the rig ready, and I have the run cycle (the most important animation) done and imported, but I am worried about the level models since no one has started it. I am going to bring it up during the lab session and probably try to have some sort of draft implemented by the end of the lab session. 
 
 **- talk about one specific problem that happened with the project, and how the group fixed it**
+
 One problem that we had and are still having is that we have very different habits of programming, and working on the same script using different methods is time-consuming both for implementing and for debugging. We are using more comments now and that significantly helped us understand each other's code. 
 
 

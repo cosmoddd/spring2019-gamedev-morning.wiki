@@ -2,9 +2,10 @@
 
 _*emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?_
 
-
+I am optimistic about the project right now. I feel that we all know exactly what we have to get done before the final class. The only thing that slightly worries me is I am a bit behind on modeling, and will likely have to re-learn a lot of techniques since I haven't modeled in a while. 
 
 _*talk about one specific problem that happened with the project, and how the group fixed it_
+
 
 
 **Devlog 11**

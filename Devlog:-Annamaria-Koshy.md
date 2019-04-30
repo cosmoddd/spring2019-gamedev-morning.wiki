@@ -1,3 +1,12 @@
+### 4/30/2019
+**DEVLOG 12 - _project check in_**
+>emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
+
+I'm optimistic, but a little stressed. We've got most of the central mechanics together, but modeling is a lot, and we haven't been doing as much of it as needed; models like the castle and main characters have taken longer than anticipated. I think we'll get it done on time, though, I'm just going to feel a little worried until we get done with it. 
+>talk about one specific problem that happened with the project, and how the group fixed it
+
+We're having trouble with some of the triggers; the water and catapult mechanics wouldn't always trigger the triggers we need or if they did, the physics wouldn't work this way. We fine tuned our collider and triggers to get them to work more reliably, and moved away from using the physics system and into a more scripted movement set - it allows us to control the objects a lot more carefully.
+***
 ### 4/23/2019
 **DEVLOG 11 - _project check in_**
 >How did code review go? Did you learn / realize anything about any part of your project, or workflow?

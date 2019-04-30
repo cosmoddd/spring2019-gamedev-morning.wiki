@@ -1,11 +1,24 @@
+HW 12
+>emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
+
+I'm feeling a bit unmotivated and simultaneously a bit overwhelmed. I feel that there's going to be a lot of work we still need to do, but I think we can get it done if we focus our efforts. The real issue here is balancing work on this projects with all other final projects. Prioritizing the vital parts of this game will be extremely important moving forwards.
+
+>talk about one specific problem that happened with the project, and how the group fixed it
+
+There were a few issues with the Mira model. Getting it rigged was a struggle, as some strange things were happening with extruding bones and having an entire armature be connected. Then there was repainting the weight, as the automatic weight was not working very well at all. Then, importing that model into unity, there were issues with face normals not going the right direction. Through communication with the rest of the team, we got it working mostly, but there are still some face normal issues.
+
+
 HW 11
 >how did code review go? did you learn / realize anything about any part of your project, or workflow?
+
 It went well, we all seem to be on the same page when it comes to our workflow.
 
 >talk about one thing you are doing well
-I'm doing modelling well, according to Annamaria. I think that my models are very similar to the models from the game.
+
+I'm doing modeling well, according to Annamaria. I think that my models are very similar to the models from the game.
 
 >talk about one thing you need to improve; how are you going to improve at it?
+
 Modelling faster and commenting my code. I take a lot of time to model things from reference, and I feel that I am too slow. Also I am trying to be more conscious of code commenting.
 
 HW 10

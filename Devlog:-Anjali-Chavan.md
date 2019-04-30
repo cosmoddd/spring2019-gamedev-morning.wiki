@@ -1,3 +1,12 @@
+**Devlog 12**
+
+_*emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?_
+
+
+
+_*talk about one specific problem that happened with the project, and how the group fixed it_
+
+
 **Devlog 11**
 
 _*how did code review go? did you learn / realize anything about any part of your project, or workflow?_

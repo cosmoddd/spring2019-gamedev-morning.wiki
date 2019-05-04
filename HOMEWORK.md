@@ -1,3 +1,14 @@
+## WEEK 13 homework, due May 7th (last HW assignment of class)
+
+### Optional playtest on Tuesday May 7th
+### Mandatory playtest on Thursday May 9th (last day of class)
+### FINAL Devlog
+update your taskboard / TO DO!!
+Devlog 13
+* talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? 
+* was anything surprisingly difficult or tricky?
+* talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?
+
 ## WEEK 12 homework, due April 30th
 Be ready to playtest for BFOD.  Basic gameplay should be working and visual representation should be there, even if it's not 100%.  I will be checking all git commits to see that all individual team members have submitted work to the project since this past week.
 

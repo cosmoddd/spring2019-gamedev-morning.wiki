@@ -1,3 +1,16 @@
+
+### 5/6/2019
+**DEVLOG 13 - _final project check in_**
+>talk about one task you completed, and how long it took -- it probably took longer than you predicted... why?
+
+Creating the hole seemed surprisingly easy at first; after a bit of research, it became clear that cutting a hole in meshes wouldn't be ideal and that instead using shaders and physics layers to fake it would be better. The movement was also pretty simple initially - just a basic transform.position. However, after testing things out and realizing the full functionality needed for the hole, it became abundantly apparent that although our manner of faking it did make things easier in some manners, it made movement more complicated than we initially expected. In order to collide with things, for example, we had to recode the entire movement system and add another physics layer for hole collisions in order to set up certain boundaries.
+>was anything surprisingly difficult or tricky?
+
+Again, the movement was surprisingly difficult, but the issues we had with colliders were probably the most surprisingly complicated. We'd assumed it would be a pretty simple trigger script, but that ended up being rather convoluted. 
+>talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?
+
+A misunderstanding we had was about how we would go about texturing the project. I'd assumed it would be some kind of special lighting effect, and we started working on that for a while. I read tutorials on Unity's lighting system, looked up interviews with Esposito, etc. I only realized when we talked to Francesca that lighting effects are more typically controlled by shaders and the vast amount you can do with them.
+***
 ### 4/30/2019
 **DEVLOG 12 - _project check in_**
 >emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?

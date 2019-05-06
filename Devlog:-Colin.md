@@ -1,3 +1,10 @@
+One task I completed was the pickup script, this took roughly an hour and wasn't overly complex. one problem that complicated it was how the character had changed from collisions to triggers.
+
+Modeling a map in blender was more challenging than anticipated but pro-builder got me back on track.
+
+One mistake I made was clinging on too long to blender since I thought that my modeling contribution had to be in blender.
+I realized this mistake when I started doing the U.I. Another was trying to use sprites in textmeshPro for the UI score count elements, to fix it I just made a font.
+
 Feeling okay going into making the mesh for this level since i've never made a mesh of that scale before. 
 I Feel like i may not know how to interpolate the physics of the sliding on the mesh.
 

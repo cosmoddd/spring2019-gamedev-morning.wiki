@@ -6,11 +6,16 @@ Coding the UI was somewhat of a challenge until I gave up on trying to have vari
 #### *talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?*
 The main issue I had with this project is fairly minor, and revolved around the organization of the groups files in the unity project. We didn't do a good job of labeling our work to make it clear what the purpose of a script was or what scenes were important to keep. I ended up taking 30 minutes during class to finally organize everything and place them into sensible nested folders.
 
+***
+
 ### ***WEEK 12 homework, due April 30rd***
 #### **emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?**
 I'm feeling like things are going pretty well. We have all the core systems designed like the UI, the pickups, the movement, the gunplay, ammo tracking, player control, etc. The only major thing left to do now is the modeling and artwork for the levels and designing the environments themselves, and my teammates have been doing amazing work on that front. I'm not worried all about this project going into the last leg of the semester.
 #### **talk about one specific problem that happened with the project, and how the group fixed it**
 We had a bit of an organizational issue with our unity project last week. We had created a folder for people to put their test scenes, but then everyone began making their own folders for their test scenes to store the assets and scripts that they were playing around with in them. I made copy's of scripts to develop in my test scene to make sure that I didn't mess with anyone else's stuff, and that ended up being somewhat confusing for my teammates. I took a couple hours last week though alongside the group to organize all the content into different folders, figure out what we didn't need to keep around, and set things up nicely. 
+
+***
+
 ### ***WEEK 11 homework, due April 23rd***
 #### **how did code review go? did you learn / realize anything about any part of your project, or workflow?**
 Honestly I feel like we're on a pretty good track. The last big hurdle is designing the levels and making sure the enemy AI works properly inside it, but I trust Parker to do a great job with that. I feel like our workflow may not have been the most efficient in terms of broad organization, but we did a good job breaking the project down into manageable tasks and distributing those across the group.
@@ -18,6 +23,8 @@ Honestly I feel like we're on a pretty good track. The last big hurdle is design
 Scripting. Our scripts are on point and I feel really good about how clean, organized, and functional it all is.
 #### **talk about one thing you need to improve; how are you going to improve at it?**
 Modeling and artwork isn't developed yet so... we need to develop it.
+
+***
 
 ### ***Devlog pt. 1: reflect on your project, ~100 words***
 #### **1) other than the giant Git mess this week, how else are you feeling?**
@@ -33,6 +40,7 @@ This week I'm going to work on spreading out some of my scripts so that they're 
 Honestly I don't know where to start. This is possibly the most bloated design I've seen in a game from this era. It's a bit hard to answer this question without first-hand experience with the game, since I have to take this reviewers word for the merits of different systems. The "generative narrative" seems interesting, but it needs a much tighter design surrounding it.
 
 ***
+
 ### ***Comments on a 3d modeling thread***
 Link: https://polycount.com/discussion/208295/ue4-wip-sword-shrine
 

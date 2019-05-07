@@ -1,3 +1,16 @@
+### Week13_190507
+ _I know this is pretty late... But I managed to fix a major bug with our code!_
+
+**- talk about one task you completed, and how long it took -- it probably took longer than you predicted... why?
+was anything surprisingly difficult or tricky?**
+
+I finally made our Mario be able to slide constantly off along the slide, as well as controllable with scripts to turn its direction, with animation playing. I was actually pretty frustrated to find out how long it took to make a good icy level, while my first couple of bad movement examples in earlier projects are about that icy feeling. It is way harder than I thought to make something controllable even if it seems pretty similar to the effect I achieved with simple Rigidbody, and now we are using a completely new method to just make it slightly more controllable. 
+
+**- talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?**
+
+Probably underestimated how much the slide level will take? But once it's done, we are in a good position, since most of the animation and sound FX is done, and the textureing for the level isn't too hard. I am glad we have another week to finalize everything.
+
+---
 
 ### Week12_190430
 **- emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?**

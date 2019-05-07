@@ -1,3 +1,11 @@
+**Devlog 13**
+
+_*talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?_
+
+Creating the pause screen has taken much longer than expected. While creating the visuals was relatively quick, I do not have much experience with interactive canvases. On top of this, Donut County has so many fine details and moving parts in every aspect of the gameplay, so it was important for me to keep track of them all. I am still in the process of finishing the pause screen and there are still a couple of things, the distorted background animation for one, that I still need to figure out how to do. 
+
+_*talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?_
+
 **Devlog 12**
 
 _*emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?_

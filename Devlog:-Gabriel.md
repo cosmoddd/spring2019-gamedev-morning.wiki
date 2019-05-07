@@ -1,3 +1,11 @@
+###WEEK 13 homework, due May 7th (last HW assignment of class)
+#### *talk about one task you completed, and how long it took -- it probably took longer than you predicted... why?*
+Scripting the player controller and getting it to work properly took surprisingly long for how complicated (or uncomplicated, rather) the code was. The main hurdle was just incorporating everybody's changes as they came and making sure it all worked together.
+#### *was anything surprisingly difficult or tricky?*
+Coding the UI was somewhat of a challenge until I gave up on trying to have variable aspect ratios and accepted the game will run at 1200x800. A good decision, in my mind.
+#### *talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?*
+The main issue I had with this project is fairly minor, and revolved around the organization of the groups files in the unity project. We didn't do a good job of labeling our work to make it clear what the purpose of a script was or what scenes were important to keep. I ended up taking 30 minutes during class to finally organize everything and place them into sensible nested folders.
+
 ### ***WEEK 12 homework, due April 30rd***
 #### **emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?**
 I'm feeling like things are going pretty well. We have all the core systems designed like the UI, the pickups, the movement, the gunplay, ammo tracking, player control, etc. The only major thing left to do now is the modeling and artwork for the levels and designing the environments themselves, and my teammates have been doing amazing work on that front. I'm not worried all about this project going into the last leg of the semester.

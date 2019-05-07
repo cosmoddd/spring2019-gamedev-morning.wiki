@@ -1,4 +1,4 @@
-###WEEK 13 homework, due May 7th (last HW assignment of class)
+### WEEK 13 homework, due May 7th (last HW assignment of class)
 #### *talk about one task you completed, and how long it took -- it probably took longer than you predicted... why?*
 Scripting the player controller and getting it to work properly took surprisingly long for how complicated (or uncomplicated, rather) the code was. The main hurdle was just incorporating everybody's changes as they came and making sure it all worked together.
 #### *was anything surprisingly difficult or tricky?*

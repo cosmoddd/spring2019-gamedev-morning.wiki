@@ -47,6 +47,9 @@ public IEnumerator newScene(float MenuLoadPercent)
 Essentially, this is a menu loader randomizer. It begins with creating a random int between 1 and 100. There are several if statements which are essentially gates that load different scenes based on the random number loaded. This is set up the way it is for two purposes; firstly it means if we don't want a scene to be loaded twice, it is easily implemented, and secondly because we can finely tune the exact probability of each scene loading.
 
 **Model:**
+
+
+
 ![](https://66.media.tumblr.com/7e4885e9023923431049b4bc01fc7c6b/tumblr_prd7k4E4RR1yn8x1no1_500.png)
 
 cute right?

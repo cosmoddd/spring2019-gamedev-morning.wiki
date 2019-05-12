@@ -1,3 +1,65 @@
+Final Write-Ups
+---------------------
+**Code I wrote:**
+ 
+public IEnumerator newScene(float MenuLoadPercent)
+    {
+        //MenuLoadPercent = (float)Random.Range(0.0f, 100.0f);
+
+        if (gM.paperOrdered && !gM.paperReceived)
+        {
+            gM.paperReceived = true;
+            SceneManager.LoadScene("Package");
+        }else if (MenuLoadPercent < 30)
+        {
+            Startcoroutine("newScene"());
+        }
+        else if (MenuLoadPercent < 50)
+        {
+            SceneManager.LoadScene("Flip");
+        }
+        else if (MenuLoadPercent < 65)
+        {
+            SceneManager.LoadScene("Paper");
+        }
+        else if (MenuLoadPercent < 75)
+        {
+            if (!gM.phoneCall)
+            {
+                SceneManager.LoadScene("Phone");
+            }
+        }
+        else if (MenuLoadPercent < 80)
+        {
+            SceneManager.LoadScene("Blue");   
+        }else if (MenuLoadPercent < 90)
+        {
+            SceneManager.LoadScene("BlueHall");   
+        }else
+        {
+            SceneManager.LoadScene("Hall");   
+        }
+
+
+        return null;
+    }
+
+Essentially, this is a menu loader randomizer. It begins with creating a random int between 1 and 100. There are several if statements which are essentially gates that load different scenes based on the random number loaded. This is set up the way it is for two purposes; firstly it means if we don't want a scene to be loaded twice, it is easily implemented, and secondly because we can finely tune the exact probability of each scene loading.
+
+**Model:**
+![](https://66.media.tumblr.com/7e4885e9023923431049b4bc01fc7c6b/tumblr_prd7k4E4RR1yn8x1no1_500.png)
+
+cute right?
+
+**System Explanation:**
+Probably the most vital system of our game is also the simplest; four prefabs for almost anything we would need: Door open, door close, audio trigger and audio stay trigger. Door open and door close was simple scripts written by Kate and implemented by me, they would access a door hinge of a specific door and close or open it on trigger enter. They would then destroy themselves. The audio triggers work almost identically, instead simply changing the audio clip currently on the audio source child-ed to the player mover. The normal audio trigger would change once then destroy itself, whilst the stay trigger would have a timer counting up, triggering audio if the player stayed inside long enough. 
+
+Essentially, whilst the trigger (which was the size of the room) detected an object with the player tag within it, a float would go up at the rate of 1*Time.deltaTime. Once this timer was greater than the first gate, it would play the first audio clip (set through a public audio clip) and then flip a bool as to not repeatedly play the same clip. If the player leaves the box, the timer is reset to zero but the bools are not so the player will have to wait through the same period of time without ever hearing the same audio twice. The timer caps are public so the same script could be reused over and over whilst we continually adjusted the timers for each instance.
+
+Originally, these audio triggers worked by playing a one-shot, however, this lead to problems as we needed to interrupt the audio playing in certain situations or prevent the same clip from playing over and over in a cacophonous audio hellscape. The solution was to change this to a set audio clip to whatever and then play, less elegant in code but more useful overall. Then all I needed to do was position them throughout the level, set the correct audio clips, door frames and timer ints and we had a large portion of the game finished (This task was far more daunting than I realized, but we got there eventually.) Essentially, these prefabs are made for ease, they can even be seen within the scene view. There is no audio manager, just lots of tiny baby scripts repeated all accessing the same audio source.
+
+
+
 Week (I don't know what week it is anymore)
 ---------------------
 1. A task that was surprisingly easy was coding the "stay in room" triggers. I felt from the start that I knew how to approach the issue, and whilst there were a series of frustrating bugs from pure misclicks, it didn't take too long in the end. The same goes for "The Scope" endings, I had an idea and it worked perfectly. It took very little time to execute the idea, and only took 30 minutes or so of tinkering to make the rest of the world (i.e doors) to work along with the look.

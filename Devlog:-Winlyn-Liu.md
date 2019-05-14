@@ -1,3 +1,18 @@
+Devlog 13:
+
+I finished the standing presentation whiteboard model.  I don’t know exactly how long it took because I worked on it on and off but it definitely felt like it took much longer than most of the other models I’ve made.
+  
+I struggled with the frame/tripod part that the whiteboard sits on.  It had more small parts and details than most of the things i had to make so far.  
+
+Devlog 10:
+
+Other than all the git stuff (which quite frankly is still very confusing and a little scary), I’m feeling alright! 
+ This week I’ve been working on 3D modeling.  I finished the desk model.  I had some issues with normals being flipped and it took me a while to fix those issues.  In terms of things I don’t know, I think overall I’m still learning a lot of the various ins and outs of blender.  
+
+Darklands fell apart due to lack of both communication and management.  Upper management wasn’t even totally clear about the scope of the game and the game ended up going very over in time and budget.
+
+I would definitely cut the procedurally generated narrative.  As mentioned in the article, quests got very repetitive and didn’t really contribute to the story as a whole.  
+
 Devlog 09:
 
 Example 2 is a look and feel prototype, because its purpose is to get feedback about the look and feel of the handle box.  It was intended for quick feedback and users were encouraged to move the chair around the room, and the experience was limited to mostly just that so they could focus on that specific aspect. 
